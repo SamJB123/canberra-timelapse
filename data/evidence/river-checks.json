@@ -1,0 +1,274 @@
+{
+  "pageCount": 738,
+  "sharedEdges": 1170,
+  "spacing": 4,
+  "order": [
+    "Combined historic Molonglo sample",
+    "Dairy Flat",
+    "Dam tail",
+    "Jerrabomberra Creek"
+  ],
+  "checks": [
+    {
+      "year": 1800,
+      "stage": 538,
+      "traces": [
+        {
+          "dry": 0,
+          "components": 1
+        },
+        {
+          "dry": 0,
+          "components": 1
+        },
+        {
+          "dry": 0,
+          "components": 1
+        },
+        {
+          "dry": 0,
+          "components": 1
+        }
+      ],
+      "largestWetPatchesM2": [
+        1926080,
+        79584,
+        69648,
+        32720,
+        14784
+      ]
+    },
+    {
+      "year": 1960.78,
+      "stage": 538,
+      "traces": [
+        {
+          "dry": 0,
+          "components": 1
+        },
+        {
+          "dry": 0,
+          "components": 1
+        },
+        {
+          "dry": 0,
+          "components": 1
+        },
+        {
+          "dry": 0,
+          "components": 1
+        }
+      ],
+      "largestWetPatchesM2": [
+        1954544,
+        79584,
+        69648,
+        32720,
+        14784
+      ]
+    },
+    {
+      "year": 1961.6,
+      "stage": 538,
+      "traces": [
+        {
+          "dry": 0,
+          "components": 2
+        },
+        {
+          "dry": 0,
+          "components": 1
+        },
+        {
+          "dry": 0,
+          "components": 1
+        },
+        {
+          "dry": 0,
+          "components": 1
+        }
+      ],
+      "largestWetPatchesM2": [
+        1077152,
+        971008,
+        79584,
+        69648,
+        32720
+      ]
+    },
+    {
+      "year": 1962.13,
+      "stage": 538,
+      "traces": [
+        {
+          "dry": 3,
+          "components": 2
+        },
+        {
+          "dry": 0,
+          "components": 1
+        },
+        {
+          "dry": 0,
+          "components": 1
+        },
+        {
+          "dry": 56,
+          "components": 1
+        }
+      ],
+      "largestWetPatchesM2": [
+        1077152,
+        977936,
+        79584,
+        69648,
+        32720
+      ]
+    },
+    {
+      "year": 1963.59,
+      "stage": 538,
+      "traces": [
+        {
+          "dry": 12,
+          "components": 2
+        },
+        {
+          "dry": 47,
+          "components": 1
+        },
+        {
+          "dry": 0,
+          "components": 1
+        },
+        {
+          "dry": 56,
+          "components": 1
+        }
+      ],
+      "largestWetPatchesM2": [
+        1077152,
+        960608,
+        79584,
+        69648,
+        32720
+      ]
+    },
+    {
+      "year": 1963.9,
+      "stage": 547.4,
+      "traces": [
+        {
+          "dry": 9,
+          "components": 2
+        },
+        {
+          "dry": 47,
+          "components": 1
+        },
+        {
+          "dry": 0,
+          "components": 1
+        },
+        {
+          "dry": 56,
+          "components": 1
+        }
+      ],
+      "largestWetPatchesM2": [
+        1316672,
+        1077152,
+        79584,
+        69648,
+        32720
+      ]
+    },
+    {
+      "year": 1964.3,
+      "stage": 554.35,
+      "traces": [
+        {
+          "dry": 6,
+          "components": 2
+        },
+        {
+          "dry": 47,
+          "components": 1
+        },
+        {
+          "dry": 0,
+          "components": 1
+        },
+        {
+          "dry": 56,
+          "components": 1
+        }
+      ],
+      "largestWetPatchesM2": [
+        5838064,
+        1077152,
+        79584,
+        69648,
+        32720
+      ]
+    },
+    {
+      "year": 1964.32,
+      "stage": 555.73,
+      "traces": [
+        {
+          "dry": 6,
+          "components": 2
+        },
+        {
+          "dry": 47,
+          "components": 1
+        },
+        {
+          "dry": 0,
+          "components": 1
+        },
+        {
+          "dry": 56,
+          "components": 1
+        }
+      ],
+      "largestWetPatchesM2": [
+        6903296,
+        1077152,
+        79584,
+        69648,
+        32720
+      ]
+    },
+    {
+      "year": 2026,
+      "stage": 555.93,
+      "traces": [
+        {
+          "dry": 19,
+          "components": 2
+        },
+        {
+          "dry": 458,
+          "components": 1
+        },
+        {
+          "dry": 0,
+          "components": 1
+        },
+        {
+          "dry": 504,
+          "components": 1
+        }
+      ],
+      "largestWetPatchesM2": [
+        7176480,
+        1076848,
+        104832,
+        19248,
+        17424
+      ]
+    }
+  ]
+}

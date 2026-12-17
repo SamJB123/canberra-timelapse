@@ -1,0 +1,3866 @@
+{
+ "edition": "2026-12-13",
+ "projection": "MGA2020 zone 55. x = E - 693000, z = 6092000 - N. Authoring units are metres.",
+ "terms": "/evidence.html#credits",
+ "database": "Derived OSM and Overture building and street data are available under ODbL 1.0. Other source terms as linked. This does not include audio.",
+ "data": [
+  {
+   "url": "/data/capital.bin.gz",
+   "bytes": 115124,
+   "sha256": "d25503f38e1e1287c4c60252c56d1d33ff62f8231d848cd958032a39add96d05",
+   "role": "capital layer or register"
+  },
+  {
+   "url": "/data/centre.bin.gz",
+   "bytes": 1712145,
+   "sha256": "fa20455fbf6145a962c74b680ca7baf8434c597ac54b463c5147801f7e5fb161",
+   "role": "centre layer or register"
+  },
+  {
+   "url": "/data/decks.json.gz",
+   "bytes": 49926,
+   "sha256": "606cf9717ef5755583acd3ba601e9cc4c462832200ab1e58684da83ec261e058",
+   "role": "decks layer or register"
+  },
+  {
+   "url": "/data/district-lakes.bin.gz",
+   "bytes": 350757,
+   "sha256": "b33be0e0a44b40fd431efe73ac8264dcf7f95e8d445e2ea4586e0c75a7930ec4",
+   "role": "district-lakes layer or register"
+  },
+  {
+   "url": "/data/ecology-hd.bin.gz",
+   "bytes": 7366961,
+   "sha256": "ba469c284b538cebba6965c9c8748f410088100d2ddc82065e0edf05fce749ee",
+   "role": "ecology-hd layer or register"
+  },
+  {
+   "url": "/data/ecology.bin.gz",
+   "bytes": 2468084,
+   "sha256": "045bedfa466a03dd31697a81b3b6a708d72d5ee8e5d708b982b27fbfd5561d9b",
+   "role": "ecology layer or register"
+  },
+  {
+   "url": "/data/extras.json.gz",
+   "bytes": 63337,
+   "sha256": "b58ce07c0bc96e71e16d3b2b35424467dcfb771afc86b5889cc1b8521b1efdd3",
+   "role": "extras layer or register"
+  },
+  {
+   "url": "/data/groves.json",
+   "bytes": 5719,
+   "sha256": "d1224d2a73e48b253b23ae7f726a49da4f8862bfa4e0a244adccf21dee65f498",
+   "role": "groves layer or register"
+  },
+  {
+   "url": "/data/groves/-1_-1.gz",
+   "bytes": 310380,
+   "sha256": "2f347185460fe0f2fe05166ea79193f3d4f4428178c9992eeb5eec8389e4d13c",
+   "role": "Tree positions, crowns and chronology"
+  },
+  {
+   "url": "/data/groves/-1_-2.gz",
+   "bytes": 219541,
+   "sha256": "65aff201e7c339cea246398000a1caf10ced6ebda37da88fcd6d53df5eb50206",
+   "role": "Tree positions, crowns and chronology"
+  },
+  {
+   "url": "/data/groves/-1_-3.gz",
+   "bytes": 199302,
+   "sha256": "cccebe9f141ef7d823a7d7a9dd48fe6d78616b285233845c9682012b59995c48",
+   "role": "Tree positions, crowns and chronology"
+  },
+  {
+   "url": "/data/groves/-1_-4.gz",
+   "bytes": 178982,
+   "sha256": "28c45f975a81994e5f6aa4bf2a736b341400475e1d7ac5bcab4419b386e74493",
+   "role": "Tree positions, crowns and chronology"
+  },
+  {
+   "url": "/data/groves/-1_-5.gz",
+   "bytes": 215597,
+   "sha256": "f852b4e08a943574109eb9ead4e247b6ebb19ee878796a4febb758df23594ab5",
+   "role": "Tree positions, crowns and chronology"
+  },
+  {
+   "url": "/data/groves/-1_-6.gz",
+   "bytes": 95319,
+   "sha256": "e20523c233ee2234e127c4c71d60c1f8c38f3149b145ae7c7c3ddd2238d2c2e6",
+   "role": "Tree positions, crowns and chronology"
+  },
+  {
+   "url": "/data/groves/-1_0.gz",
+   "bytes": 150275,
+   "sha256": "816b6fcf1df5c2657823e676ed7f4b879360bc09d5ecc49177258938316c78bc",
+   "role": "Tree positions, crowns and chronology"
+  },
+  {
+   "url": "/data/groves/-1_1.gz",
+   "bytes": 223400,
+   "sha256": "b1301f01f942a29e344d689ec96e38a8c2da45f7cc33a2857e0a5178a0b051a6",
+   "role": "Tree positions, crowns and chronology"
+  },
+  {
+   "url": "/data/groves/-1_2.gz",
+   "bytes": 240602,
+   "sha256": "4a1eb95aa68b921b4edc93175cf8a3b0c638960f65103bb818e440833c8632c2",
+   "role": "Tree positions, crowns and chronology"
+  },
+  {
+   "url": "/data/groves/-1_3.gz",
+   "bytes": 255391,
+   "sha256": "d5e203dad23987a9de9e32f67791c1ef3bc756dc7c70f659a5f48949598e0365",
+   "role": "Tree positions, crowns and chronology"
+  },
+  {
+   "url": "/data/groves/-1_4.gz",
+   "bytes": 251539,
+   "sha256": "db657c5d99d89c33eb483b61d0d24e2f09a538cfe2d9b1d05b5fce2602458984",
+   "role": "Tree positions, crowns and chronology"
+  },
+  {
+   "url": "/data/groves/-1_5.gz",
+   "bytes": 244131,
+   "sha256": "5b849d9b1199c987164d399be4fd2ff9c27cc2e553c3966952d93ace64b3d767",
+   "role": "Tree positions, crowns and chronology"
+  },
+  {
+   "url": "/data/groves/-1_6.gz",
+   "bytes": 226524,
+   "sha256": "7efd6228da73c0371ef46733b86889527edbab8dc8485d9a923a941985f90745",
+   "role": "Tree positions, crowns and chronology"
+  },
+  {
+   "url": "/data/groves/-1_7.gz",
+   "bytes": 75099,
+   "sha256": "532664c2018d2fdd7404f48a962692f19efd1a7d46f0d9b759d8ffbd3e680be0",
+   "role": "Tree positions, crowns and chronology"
+  },
+  {
+   "url": "/data/groves/-2_-1.gz",
+   "bytes": 139792,
+   "sha256": "d2994f29b2989f35d73ce8c613dcfaecd0a5131b7d23914e0d6875cb5bb363d9",
+   "role": "Tree positions, crowns and chronology"
+  },
+  {
+   "url": "/data/groves/-2_-2.gz",
+   "bytes": 208271,
+   "sha256": "272017eb36fc5b4683ce24560a60cad77aeb8cea86711f54d77ab4dcc475182a",
+   "role": "Tree positions, crowns and chronology"
+  },
+  {
+   "url": "/data/groves/-2_-3.gz",
+   "bytes": 209998,
+   "sha256": "f8ff1e5c048d761808b49c787ef55dba8bfdb427c389ac02b52aab826afb71c4",
+   "role": "Tree positions, crowns and chronology"
+  },
+  {
+   "url": "/data/groves/-2_-4.gz",
+   "bytes": 185734,
+   "sha256": "f70dcfa7fb5269939d3083a6e810989c90fd0d35fd15892e305800c442edf2c0",
+   "role": "Tree positions, crowns and chronology"
+  },
+  {
+   "url": "/data/groves/-2_-5.gz",
+   "bytes": 79557,
+   "sha256": "1197fc1a3f34b29945ea66b3a6ee7742048974e94082f09f7a8cd292d3e2e376",
+   "role": "Tree positions, crowns and chronology"
+  },
+  {
+   "url": "/data/groves/-2_-6.gz",
+   "bytes": 45311,
+   "sha256": "dee91fd40bc77ca44819870bf7016b6727044b08f98ba0cd18e5265819025503",
+   "role": "Tree positions, crowns and chronology"
+  },
+  {
+   "url": "/data/groves/-2_0.gz",
+   "bytes": 98740,
+   "sha256": "92f6643886fa328c3cd8b98a2c6332993ffbf5b95a5317d9e33753184834862c",
+   "role": "Tree positions, crowns and chronology"
+  },
+  {
+   "url": "/data/groves/-2_1.gz",
+   "bytes": 184564,
+   "sha256": "21a5682aca7296a8b581a1cb5937f0f3faeef445fe7012f627eb70bfd2528072",
+   "role": "Tree positions, crowns and chronology"
+  },
+  {
+   "url": "/data/groves/-2_2.gz",
+   "bytes": 249451,
+   "sha256": "13e14692f5dea66032129d6fb283e3b9efdf98e7428e2e1b3247c9a73cbb85b7",
+   "role": "Tree positions, crowns and chronology"
+  },
+  {
+   "url": "/data/groves/-2_3.gz",
+   "bytes": 271053,
+   "sha256": "259b9da75fcba249b8d8b81518665766013d11f37e23bb1a28d0bf4cdbbc57da",
+   "role": "Tree positions, crowns and chronology"
+  },
+  {
+   "url": "/data/groves/-2_4.gz",
+   "bytes": 142444,
+   "sha256": "ed6ee39f453fb75edc294ad0332d95a48b9d901d8e3e395c7ee77b58045f687d",
+   "role": "Tree positions, crowns and chronology"
+  },
+  {
+   "url": "/data/groves/-2_5.gz",
+   "bytes": 79856,
+   "sha256": "113da8f5826b053046d48417e8f0b9ea914c1ad752f427dfb945a102502f11bc",
+   "role": "Tree positions, crowns and chronology"
+  },
+  {
+   "url": "/data/groves/-2_6.gz",
+   "bytes": 61792,
+   "sha256": "86a86f7a5df83feaab4553a6117b71aeb3ed83f35cdfd7a0d00ec85423695527",
+   "role": "Tree positions, crowns and chronology"
+  },
+  {
+   "url": "/data/groves/-2_7.gz",
+   "bytes": 47261,
+   "sha256": "1c61431bc146ef6bf24f47dfcbd9b89bfaa4670198870155740d316f296110b3",
+   "role": "Tree positions, crowns and chronology"
+  },
+  {
+   "url": "/data/groves/-3_-1.gz",
+   "bytes": 59849,
+   "sha256": "1e4f41b545db64f8f29a8db41bd33bd6bb4fb35e12db0901fb11a91babd11586",
+   "role": "Tree positions, crowns and chronology"
+  },
+  {
+   "url": "/data/groves/-3_-2.gz",
+   "bytes": 118424,
+   "sha256": "325aa729134209c4b217fc4e419671c37663ba03fcdf845e4a9147aabf245db8",
+   "role": "Tree positions, crowns and chronology"
+  },
+  {
+   "url": "/data/groves/-3_-3.gz",
+   "bytes": 195975,
+   "sha256": "7a123b9856e1c157a276d048a69f2587821b383b26958340c2062b59f6214598",
+   "role": "Tree positions, crowns and chronology"
+  },
+  {
+   "url": "/data/groves/-3_-4.gz",
+   "bytes": 80107,
+   "sha256": "0f76d1172faee311bec75518ad728c1418060b18b3336d1c9cb95ce240d2ec73",
+   "role": "Tree positions, crowns and chronology"
+  },
+  {
+   "url": "/data/groves/-3_-5.gz",
+   "bytes": 45496,
+   "sha256": "811aa9c362a6295866e55510f4034a926a63ebe437f0a1775b74d43ef90f2acd",
+   "role": "Tree positions, crowns and chronology"
+  },
+  {
+   "url": "/data/groves/-3_-6.gz",
+   "bytes": 43601,
+   "sha256": "4eef5f7bd0344578e397d71b176120e466d3226174b490d513e7b44d6ab56239",
+   "role": "Tree positions, crowns and chronology"
+  },
+  {
+   "url": "/data/groves/-3_0.gz",
+   "bytes": 150422,
+   "sha256": "6d9083f5fab605caee8be613ec6aad1dca197fcf2316c7e06f427515ae7ea996",
+   "role": "Tree positions, crowns and chronology"
+  },
+  {
+   "url": "/data/groves/-3_1.gz",
+   "bytes": 156042,
+   "sha256": "e83a8d5b716df1dd7a9cca670d0fb90fee73d4291c027f722ca3a016ae081090",
+   "role": "Tree positions, crowns and chronology"
+  },
+  {
+   "url": "/data/groves/-3_2.gz",
+   "bytes": 145013,
+   "sha256": "72b8f0323eadf36ad8aa7ca7944eb8405a54559d7d45b0c73006fe4de0862300",
+   "role": "Tree positions, crowns and chronology"
+  },
+  {
+   "url": "/data/groves/-3_3.gz",
+   "bytes": 105437,
+   "sha256": "5050299d806daa1754f0e935b18e58c33579ba72244e83a87011f0f7efccfb67",
+   "role": "Tree positions, crowns and chronology"
+  },
+  {
+   "url": "/data/groves/-3_4.gz",
+   "bytes": 172045,
+   "sha256": "db89292b2d050e46c07cb8dd1d2419283dfb9c0f128af45f290553f938efe6c1",
+   "role": "Tree positions, crowns and chronology"
+  },
+  {
+   "url": "/data/groves/-3_5.gz",
+   "bytes": 176634,
+   "sha256": "3ca001b5589a36c6c88cbbea417b04838dc90ddb711dcdb1a881771f4fde441d",
+   "role": "Tree positions, crowns and chronology"
+  },
+  {
+   "url": "/data/groves/-3_6.gz",
+   "bytes": 126127,
+   "sha256": "78b0c1a395942bdab3f7bbf3589f31e6df4208e3724f0219efb4c6f30dc12cea",
+   "role": "Tree positions, crowns and chronology"
+  },
+  {
+   "url": "/data/groves/-3_7.gz",
+   "bytes": 45463,
+   "sha256": "2db99e43e2e518f4a87fb8a97dc754bed17771abb614366b629df33fbd88716b",
+   "role": "Tree positions, crowns and chronology"
+  },
+  {
+   "url": "/data/groves/-4_-1.gz",
+   "bytes": 53041,
+   "sha256": "c945170a2263f4874b69b62bfdc1695f39b92ecdb7220dfa16c66a17dbd1338d",
+   "role": "Tree positions, crowns and chronology"
+  },
+  {
+   "url": "/data/groves/-4_-2.gz",
+   "bytes": 71531,
+   "sha256": "964cda7800139c6f8cc78c9aea22adc0664997448b7b5fa0a02642c05944f081",
+   "role": "Tree positions, crowns and chronology"
+  },
+  {
+   "url": "/data/groves/-4_-3.gz",
+   "bytes": 53688,
+   "sha256": "763bc5b1deadd4f09af0ae204975cd659b080a538b95b7519eef08d8c3806a8d",
+   "role": "Tree positions, crowns and chronology"
+  },
+  {
+   "url": "/data/groves/-4_-4.gz",
+   "bytes": 36772,
+   "sha256": "896b86cb5531bd3106956d58b9d5bc19432af7aaa15fad2080f1e17b68d9e0dc",
+   "role": "Tree positions, crowns and chronology"
+  },
+  {
+   "url": "/data/groves/-4_-5.gz",
+   "bytes": 26417,
+   "sha256": "80943af0b8cbf4e029e78e46e0aabc5a354de58bfebf17f78e27301a1cc13663",
+   "role": "Tree positions, crowns and chronology"
+  },
+  {
+   "url": "/data/groves/-4_-6.gz",
+   "bytes": 6948,
+   "sha256": "e48b8b28388c81e98235e030fcd49896e50924226d2bf1c59acef1fcee0569da",
+   "role": "Tree positions, crowns and chronology"
+  },
+  {
+   "url": "/data/groves/-4_0.gz",
+   "bytes": 70064,
+   "sha256": "08c2c97ff685e308d9cca6504dcb057dce0fa6a68eaab6299160130278d9d601",
+   "role": "Tree positions, crowns and chronology"
+  },
+  {
+   "url": "/data/groves/-4_1.gz",
+   "bytes": 113559,
+   "sha256": "f228e88b32e55f3fe7e704c6daad8464d67aa2ec2e764e929f544b66d8a672a0",
+   "role": "Tree positions, crowns and chronology"
+  },
+  {
+   "url": "/data/groves/-4_2.gz",
+   "bytes": 62792,
+   "sha256": "42fb21c1140a3a25182d49e44909c8736a6eba19788a88c521bc0794bdc60f59",
+   "role": "Tree positions, crowns and chronology"
+  },
+  {
+   "url": "/data/groves/-4_3.gz",
+   "bytes": 197941,
+   "sha256": "f44ef244239ec542509ed91953a742fc435c776eb13c27ea4db5de42b8a95afb",
+   "role": "Tree positions, crowns and chronology"
+  },
+  {
+   "url": "/data/groves/-4_4.gz",
+   "bytes": 262534,
+   "sha256": "28c74d25395ddc8cff74186d3155d5a7e5748ad1c4694c1dd4fd9a988a637f00",
+   "role": "Tree positions, crowns and chronology"
+  },
+  {
+   "url": "/data/groves/-4_5.gz",
+   "bytes": 158823,
+   "sha256": "924af230f9c9eeefdf3413c75712411aba656f6022d4e9e58d58d92d599712c2",
+   "role": "Tree positions, crowns and chronology"
+  },
+  {
+   "url": "/data/groves/-4_6.gz",
+   "bytes": 77106,
+   "sha256": "f6c66d7bba2f5147efa708e4a37e4e51b6ce80b79c02905880390c0555169bed",
+   "role": "Tree positions, crowns and chronology"
+  },
+  {
+   "url": "/data/groves/-4_7.gz",
+   "bytes": 15801,
+   "sha256": "f3df25c489517c525347f9171bf900bb547954aa661bfe32be6ea5c9bb6430b2",
+   "role": "Tree positions, crowns and chronology"
+  },
+  {
+   "url": "/data/groves/-5_-1.gz",
+   "bytes": 62276,
+   "sha256": "c3fc4e5a22c240f55d549ba6347d8cf1001b2a1e76a978c6e49a390127a8dbf6",
+   "role": "Tree positions, crowns and chronology"
+  },
+  {
+   "url": "/data/groves/-5_-2.gz",
+   "bytes": 43147,
+   "sha256": "398dc9823b15e0f4aee14ba185be6f7a0660ce53129571450da7fdf12b832d8b",
+   "role": "Tree positions, crowns and chronology"
+  },
+  {
+   "url": "/data/groves/-5_-3.gz",
+   "bytes": 28886,
+   "sha256": "ef090384df3c987a163cc52c12bd559a7586715ab0b0ae3d848344c0e852315e",
+   "role": "Tree positions, crowns and chronology"
+  },
+  {
+   "url": "/data/groves/-5_-4.gz",
+   "bytes": 19087,
+   "sha256": "73736aaf91fb9f736adac7bd79cd29d00a50e772162ac3ca26ca09400b346cba",
+   "role": "Tree positions, crowns and chronology"
+  },
+  {
+   "url": "/data/groves/-5_-5.gz",
+   "bytes": 6323,
+   "sha256": "7a293068f69185adc989c8d26a056d71275f23703aa28fbc2f44662fdb5f3b8a",
+   "role": "Tree positions, crowns and chronology"
+  },
+  {
+   "url": "/data/groves/-5_0.gz",
+   "bytes": 104630,
+   "sha256": "a617a6a5d841630a23a0c56d348a9fde9ee5d9a3be54d378e05027a336262dc4",
+   "role": "Tree positions, crowns and chronology"
+  },
+  {
+   "url": "/data/groves/-5_1.gz",
+   "bytes": 118829,
+   "sha256": "e3ae30583326709686f0b1b289c55f62fba631f9cf5db26c623191d1681116ec",
+   "role": "Tree positions, crowns and chronology"
+  },
+  {
+   "url": "/data/groves/-5_2.gz",
+   "bytes": 230142,
+   "sha256": "e51915e64f503791cc1a6dc4fed87947918b22b03dc7b8dd5b4ed052e0115b5e",
+   "role": "Tree positions, crowns and chronology"
+  },
+  {
+   "url": "/data/groves/-5_3.gz",
+   "bytes": 183864,
+   "sha256": "53a014a06fa080fe172563ceb6f2c429a7f5fa88a014cd7916adb2822e8d99e8",
+   "role": "Tree positions, crowns and chronology"
+  },
+  {
+   "url": "/data/groves/-5_4.gz",
+   "bytes": 100203,
+   "sha256": "e48d0a2b7ee49bf2e07ba547341c787b3c4fb52d93b38503a8b58af9be1796e1",
+   "role": "Tree positions, crowns and chronology"
+  },
+  {
+   "url": "/data/groves/-5_5.gz",
+   "bytes": 95399,
+   "sha256": "8c97214a18520ab8b5f49f421514c616cab2d62351f1c41983b09dea83711ba8",
+   "role": "Tree positions, crowns and chronology"
+  },
+  {
+   "url": "/data/groves/-5_6.gz",
+   "bytes": 180154,
+   "sha256": "403961f85f3d6dad8077b7397ff9a22e3b59b7ebdbd22d8ac5705d2bb4bb49ba",
+   "role": "Tree positions, crowns and chronology"
+  },
+  {
+   "url": "/data/groves/-5_7.gz",
+   "bytes": 190450,
+   "sha256": "4658b8075f7cfb1c7382a823e081384d955ee5f7712b409ea0a22c53444947d1",
+   "role": "Tree positions, crowns and chronology"
+  },
+  {
+   "url": "/data/groves/-6_-1.gz",
+   "bytes": 29958,
+   "sha256": "f554dfb9de4f38ac68a7d1f19833032b2477f2e59e1148f32308c797efe38a8e",
+   "role": "Tree positions, crowns and chronology"
+  },
+  {
+   "url": "/data/groves/-6_-2.gz",
+   "bytes": 38137,
+   "sha256": "92195f4f640ddaa96c56e87c0a908c3889226de07bc5184ee3de46641a39556f",
+   "role": "Tree positions, crowns and chronology"
+  },
+  {
+   "url": "/data/groves/-6_-3.gz",
+   "bytes": 24503,
+   "sha256": "cc832c8a1b5aaed057a9defaa28a1db68c41448162e2f757d99fbc91f599c345",
+   "role": "Tree positions, crowns and chronology"
+  },
+  {
+   "url": "/data/groves/-6_-4.gz",
+   "bytes": 5968,
+   "sha256": "1730e2425246de1b0a9e9f2dfeadd4eea27d72f0159786ac76dd42658cabdc67",
+   "role": "Tree positions, crowns and chronology"
+  },
+  {
+   "url": "/data/groves/-6_0.gz",
+   "bytes": 58662,
+   "sha256": "d7f6287b923023baed7b4ba405d3483400d050b0e8d63a1828835e7aef8504ab",
+   "role": "Tree positions, crowns and chronology"
+  },
+  {
+   "url": "/data/groves/-6_1.gz",
+   "bytes": 52558,
+   "sha256": "572e00d9e08613bf21e50748478dd3200e48d272c90de3b4397f282c1afbf1ba",
+   "role": "Tree positions, crowns and chronology"
+  },
+  {
+   "url": "/data/groves/-6_2.gz",
+   "bytes": 144592,
+   "sha256": "c272c1bcc2c551ddcf91d6dbf971574b5a63ab61dd4157c894cf3770f83771c1",
+   "role": "Tree positions, crowns and chronology"
+  },
+  {
+   "url": "/data/groves/-6_3.gz",
+   "bytes": 149259,
+   "sha256": "a7d3dd8bc79f307d304e475e0acd33b814c402ce3c9c05806840433b412db88a",
+   "role": "Tree positions, crowns and chronology"
+  },
+  {
+   "url": "/data/groves/-6_4.gz",
+   "bytes": 94235,
+   "sha256": "d71342f518434334732083ee51dceb8f45c9c9b22f33c465db75a4cc623a3769",
+   "role": "Tree positions, crowns and chronology"
+  },
+  {
+   "url": "/data/groves/-6_5.gz",
+   "bytes": 23453,
+   "sha256": "ea68f961d25935555d7c5ebc346488aa47d3a5592e28cc4e2c19330a1e3d766c",
+   "role": "Tree positions, crowns and chronology"
+  },
+  {
+   "url": "/data/groves/-6_6.gz",
+   "bytes": 72725,
+   "sha256": "635eb9e30287482628682d3cd1f17c1e48786e63ac5bfffb3042db87b0026ac9",
+   "role": "Tree positions, crowns and chronology"
+  },
+  {
+   "url": "/data/groves/-6_7.gz",
+   "bytes": 69205,
+   "sha256": "3a4e21ce13e9c0bc14e7f6861862e8f51cc936b16384afdc257cfc7471c7815d",
+   "role": "Tree positions, crowns and chronology"
+  },
+  {
+   "url": "/data/groves/0_-1.gz",
+   "bytes": 198359,
+   "sha256": "59b8bd8e10d2dfc8d6ddb19c43f760e71cf8ae87a5ae65de9b8cbdd19e4008d1",
+   "role": "Tree positions, crowns and chronology"
+  },
+  {
+   "url": "/data/groves/0_-2.gz",
+   "bytes": 186856,
+   "sha256": "39f31ba0723e89891c1c0f8b83e09b3fe4cceb856611f034dbb53fbccc656f67",
+   "role": "Tree positions, crowns and chronology"
+  },
+  {
+   "url": "/data/groves/0_-3.gz",
+   "bytes": 165360,
+   "sha256": "5891adfe2692a095850eaeaaf021a32360483118b9459a27a27c57e1555322c4",
+   "role": "Tree positions, crowns and chronology"
+  },
+  {
+   "url": "/data/groves/0_-4.gz",
+   "bytes": 203554,
+   "sha256": "4e8c35366a8d27b84c169e66d7ec21f2f463ee278b1719bb2807b489c3896244",
+   "role": "Tree positions, crowns and chronology"
+  },
+  {
+   "url": "/data/groves/0_-5.gz",
+   "bytes": 243606,
+   "sha256": "9a8d0bb9600d1ab5ebe8ded533a631d36c9e44b3ac4d6fdbee2389afa0934df5",
+   "role": "Tree positions, crowns and chronology"
+  },
+  {
+   "url": "/data/groves/0_-6.gz",
+   "bytes": 178265,
+   "sha256": "57e800e59f82f13a30bf91b1bda8fc016bf644afb329ccbdbf807b3bb5c95f92",
+   "role": "Tree positions, crowns and chronology"
+  },
+  {
+   "url": "/data/groves/0_0.gz",
+   "bytes": 117668,
+   "sha256": "bf51617600be6613fb583cccd6556afcdf8bf641075637d304afbbd01d9c5b28",
+   "role": "Tree positions, crowns and chronology"
+  },
+  {
+   "url": "/data/groves/0_1.gz",
+   "bytes": 224277,
+   "sha256": "ef2ca2ada3d9c51042945613e3e4b20571e13795d3eba6272de83402223d6e8a",
+   "role": "Tree positions, crowns and chronology"
+  },
+  {
+   "url": "/data/groves/0_2.gz",
+   "bytes": 253422,
+   "sha256": "2e9e8d5566153fa2783fd343ca2172d99e52eb639304462d2e9ceb35383fbd76",
+   "role": "Tree positions, crowns and chronology"
+  },
+  {
+   "url": "/data/groves/0_3.gz",
+   "bytes": 271340,
+   "sha256": "87d1c6bd1541f492a70c013d13a10bf211023ff31c7becc063d1efc5562f48c4",
+   "role": "Tree positions, crowns and chronology"
+  },
+  {
+   "url": "/data/groves/0_4.gz",
+   "bytes": 278414,
+   "sha256": "9830ab926faeeffacae7f011ce468589550b9d68d0419f0f2a0c63169f6312a7",
+   "role": "Tree positions, crowns and chronology"
+  },
+  {
+   "url": "/data/groves/0_5.gz",
+   "bytes": 270225,
+   "sha256": "e2038bd1a9bdb1d1aa590fd63de8f69ce15daa4b38cf077f68ddd57f768aea95",
+   "role": "Tree positions, crowns and chronology"
+  },
+  {
+   "url": "/data/groves/0_6.gz",
+   "bytes": 219057,
+   "sha256": "ee0fa10c689fc287f0ab7625fba491113ce6a64e84d94755856abe41bc8df18b",
+   "role": "Tree positions, crowns and chronology"
+  },
+  {
+   "url": "/data/groves/0_7.gz",
+   "bytes": 152567,
+   "sha256": "d4f41707a67c9ea981f914ea35a24c628f65d3d0fedf955bb6f8b4b62cd2aef9",
+   "role": "Tree positions, crowns and chronology"
+  },
+  {
+   "url": "/data/groves/1_-1.gz",
+   "bytes": 256405,
+   "sha256": "8c022bceedb8fc5a8a391e36ec2be81183ffcba12b11ccbfdaa09b6d2fd8bc60",
+   "role": "Tree positions, crowns and chronology"
+  },
+  {
+   "url": "/data/groves/1_-2.gz",
+   "bytes": 182885,
+   "sha256": "cd9566b2750ec5d95a75409395dc8d4c8b695e856d7c1ac4d50fbd76ec919247",
+   "role": "Tree positions, crowns and chronology"
+  },
+  {
+   "url": "/data/groves/1_-3.gz",
+   "bytes": 129867,
+   "sha256": "e0c89e694cb3df378814827d810900bac90191d9c399a8d122d2a502072c7a33",
+   "role": "Tree positions, crowns and chronology"
+  },
+  {
+   "url": "/data/groves/1_-4.gz",
+   "bytes": 203386,
+   "sha256": "72032aa8cd569833ead678ca041ce99f9bef7bb182a8f1fd176b81bd28c372ed",
+   "role": "Tree positions, crowns and chronology"
+  },
+  {
+   "url": "/data/groves/1_-5.gz",
+   "bytes": 255200,
+   "sha256": "20361162f9440cd3ef6baf82b16316ac63b90bbdd8118b0ddfe844f248095231",
+   "role": "Tree positions, crowns and chronology"
+  },
+  {
+   "url": "/data/groves/1_-6.gz",
+   "bytes": 123333,
+   "sha256": "a1b50fabb3c4e3daac4a13108a330ffd64d86e1c55574cddef6eab7db0664fe3",
+   "role": "Tree positions, crowns and chronology"
+  },
+  {
+   "url": "/data/groves/1_0.gz",
+   "bytes": 145760,
+   "sha256": "72d49597933c1dd4d2235db06c5cb7db6ca705d519a03742820de7afffa8b6c1",
+   "role": "Tree positions, crowns and chronology"
+  },
+  {
+   "url": "/data/groves/1_1.gz",
+   "bytes": 133036,
+   "sha256": "57d908e2ad1fdcddb7248c0716c83ab00dfca3cef35eaa766b2289c4756fb22f",
+   "role": "Tree positions, crowns and chronology"
+  },
+  {
+   "url": "/data/groves/1_2.gz",
+   "bytes": 96238,
+   "sha256": "dfac435a0409e362fc9a8a1082641511c76052aca47ce9977984ea5d2ea598dc",
+   "role": "Tree positions, crowns and chronology"
+  },
+  {
+   "url": "/data/groves/1_3.gz",
+   "bytes": 132659,
+   "sha256": "4fe4ace02ab76f534a3fcf0c8324ce8213e4033a359da64f0a1e720511150aa0",
+   "role": "Tree positions, crowns and chronology"
+  },
+  {
+   "url": "/data/groves/1_4.gz",
+   "bytes": 126532,
+   "sha256": "c8cb7f750231afd6acab3ca4c7d87dd8c9785a73f9ec38e734231a47ba30b42a",
+   "role": "Tree positions, crowns and chronology"
+  },
+  {
+   "url": "/data/groves/1_5.gz",
+   "bytes": 111822,
+   "sha256": "c30c9f8501a5678fbe1ae208b875c59a2482a90fa9eb148076ff75552eb981b1",
+   "role": "Tree positions, crowns and chronology"
+  },
+  {
+   "url": "/data/groves/1_6.gz",
+   "bytes": 105107,
+   "sha256": "6888afa133f6784c6e1747e8bd16d28be6b5456e40f48b09921e521e235e0211",
+   "role": "Tree positions, crowns and chronology"
+  },
+  {
+   "url": "/data/groves/1_7.gz",
+   "bytes": 37937,
+   "sha256": "c702395f529c9922e0161f444243c7bf8e6805ff4f60c6105e2dabbfab75b675",
+   "role": "Tree positions, crowns and chronology"
+  },
+  {
+   "url": "/data/groves/2_-1.gz",
+   "bytes": 96858,
+   "sha256": "b431f3acf0232c4f5a72d64d7500fad250b2c93403ca06e5c55b3b67fe80ec62",
+   "role": "Tree positions, crowns and chronology"
+  },
+  {
+   "url": "/data/groves/2_-2.gz",
+   "bytes": 223326,
+   "sha256": "39429a7b3ef99b939fa414efe5af75161b9e0bc13f2c174725f2dc2659037d2a",
+   "role": "Tree positions, crowns and chronology"
+  },
+  {
+   "url": "/data/groves/2_-3.gz",
+   "bytes": 187082,
+   "sha256": "13afa745a6f919b9570bc8820cc9418abd7d1cabdefa381861c66914cdfc6310",
+   "role": "Tree positions, crowns and chronology"
+  },
+  {
+   "url": "/data/groves/2_-4.gz",
+   "bytes": 137051,
+   "sha256": "5f042fc095a82d1bbc088d5d07526e37db7eba21b98682e072fe8aaa4dd394ae",
+   "role": "Tree positions, crowns and chronology"
+  },
+  {
+   "url": "/data/groves/2_-5.gz",
+   "bytes": 115445,
+   "sha256": "55177d93b7d8cfb6285e2f9ce89599f100667693bdb2e263a7931411bbfaac19",
+   "role": "Tree positions, crowns and chronology"
+  },
+  {
+   "url": "/data/groves/2_-6.gz",
+   "bytes": 64080,
+   "sha256": "da258fa98b5252f143632341b929ae9fac319213a26cdd3c6fd5464721fdc1a8",
+   "role": "Tree positions, crowns and chronology"
+  },
+  {
+   "url": "/data/groves/2_0.gz",
+   "bytes": 41350,
+   "sha256": "c6ebade6876fa1b9a3cb1943dee483f7752f4437296ac7bd44f59f71492bca20",
+   "role": "Tree positions, crowns and chronology"
+  },
+  {
+   "url": "/data/groves/2_1.gz",
+   "bytes": 62330,
+   "sha256": "3561b2d1609e1d176f66c4e94b51fe18a260cde4ea60150b0be45939601c8e11",
+   "role": "Tree positions, crowns and chronology"
+  },
+  {
+   "url": "/data/groves/2_2.gz",
+   "bytes": 65902,
+   "sha256": "3b231a5ff4005e6f792441f7f2e90518c0021e86d9e9292aa4c49c6d86477ae5",
+   "role": "Tree positions, crowns and chronology"
+  },
+  {
+   "url": "/data/groves/2_3.gz",
+   "bytes": 63445,
+   "sha256": "06e1c77370cbd812b12bfead73c618c61acafd369e7b284ab936697909413dfe",
+   "role": "Tree positions, crowns and chronology"
+  },
+  {
+   "url": "/data/groves/2_4.gz",
+   "bytes": 96621,
+   "sha256": "984b041fa2b21859e198dda57f9231cac549238d1c60de85c6241dbb65d8b052",
+   "role": "Tree positions, crowns and chronology"
+  },
+  {
+   "url": "/data/groves/2_5.gz",
+   "bytes": 110845,
+   "sha256": "116992ef2ae884f27e0c902688c80d6cae977b6e59a8d30fc590973d955de887",
+   "role": "Tree positions, crowns and chronology"
+  },
+  {
+   "url": "/data/groves/2_6.gz",
+   "bytes": 107408,
+   "sha256": "c021869e9c6f05a61bb78bff9997ba78e9a5945b9c431117eb32eb7400466434",
+   "role": "Tree positions, crowns and chronology"
+  },
+  {
+   "url": "/data/groves/2_7.gz",
+   "bytes": 25973,
+   "sha256": "949fcb90843d05109489957e6e9579c16812e54e9b0ed4a09694c815211845d8",
+   "role": "Tree positions, crowns and chronology"
+  },
+  {
+   "url": "/data/groves/3_-1.gz",
+   "bytes": 131910,
+   "sha256": "a761b1cd171a72a1d83d5b90541d3e9c147444ae9a67fbda7c48d3aeb720b45f",
+   "role": "Tree positions, crowns and chronology"
+  },
+  {
+   "url": "/data/groves/3_-2.gz",
+   "bytes": 281976,
+   "sha256": "4ee679afce2c811ff0364c57b0a2a1c06cbebbffa7d6b24fa995fd80c5030408",
+   "role": "Tree positions, crowns and chronology"
+  },
+  {
+   "url": "/data/groves/3_-3.gz",
+   "bytes": 144112,
+   "sha256": "e9819ea3116ae2543a7371c4a82233069a9c28a3e2f1d306e9b5dccd2ff19454",
+   "role": "Tree positions, crowns and chronology"
+  },
+  {
+   "url": "/data/groves/3_-4.gz",
+   "bytes": 97720,
+   "sha256": "5290f9879980dc6ce470c69d24c36f497912b03f4a8cc9baadec9f4a0b3a6f5b",
+   "role": "Tree positions, crowns and chronology"
+  },
+  {
+   "url": "/data/groves/3_-5.gz",
+   "bytes": 92010,
+   "sha256": "e0962fa3605035f932db8ecce1d2f1a719c28b78295d19d0c6cfdf4906aee5ba",
+   "role": "Tree positions, crowns and chronology"
+  },
+  {
+   "url": "/data/groves/3_-6.gz",
+   "bytes": 60619,
+   "sha256": "cf2b38626f6fd8b1792b488ce878574f743c00f28cae51f1619af533217aea39",
+   "role": "Tree positions, crowns and chronology"
+  },
+  {
+   "url": "/data/groves/3_0.gz",
+   "bytes": 150181,
+   "sha256": "bf1882804ace4d81cf607e2e84411a52388e4a5caa216ecbbaf507698eff849b",
+   "role": "Tree positions, crowns and chronology"
+  },
+  {
+   "url": "/data/groves/3_1.gz",
+   "bytes": 146528,
+   "sha256": "1da643f94fc21eb1962ee7e0b3bf63dc839dc3ed5ce07b25b3bf132021126e9e",
+   "role": "Tree positions, crowns and chronology"
+  },
+  {
+   "url": "/data/groves/3_2.gz",
+   "bytes": 58860,
+   "sha256": "18ea72b8e57cff3f78d0b5715ac7291c3f9d9edb20b4652ae5c0eda5dfdf100f",
+   "role": "Tree positions, crowns and chronology"
+  },
+  {
+   "url": "/data/groves/3_3.gz",
+   "bytes": 87690,
+   "sha256": "e0300553ac6bcb9e84541f307520d4d23414d9c8403dc42492472b9b330695ca",
+   "role": "Tree positions, crowns and chronology"
+  },
+  {
+   "url": "/data/groves/3_4.gz",
+   "bytes": 108208,
+   "sha256": "4ac8ec809a7c0c14825b4c2010dd4de28743b72c0c28f36f7721781c83945b72",
+   "role": "Tree positions, crowns and chronology"
+  },
+  {
+   "url": "/data/groves/3_5.gz",
+   "bytes": 107431,
+   "sha256": "a9ed30b7f04ef5f30acd0b72805ab9e8e06882d37954fc3b10373db6ad008513",
+   "role": "Tree positions, crowns and chronology"
+  },
+  {
+   "url": "/data/groves/3_6.gz",
+   "bytes": 86312,
+   "sha256": "7fed6233a9c86a38fba6ed8021382bcd5d43381d870672c33b0189c25294dcd9",
+   "role": "Tree positions, crowns and chronology"
+  },
+  {
+   "url": "/data/groves/3_7.gz",
+   "bytes": 620,
+   "sha256": "b5272ca7dbb8d5930d31b0fdc33869d495d8b9362ff6d71e39bfb78128198464",
+   "role": "Tree positions, crowns and chronology"
+  },
+  {
+   "url": "/data/groves/4_-1.gz",
+   "bytes": 289948,
+   "sha256": "59429a70459cb678f80c98639de35e29f08cd9ed0db95fd5a99f7d553b23f02c",
+   "role": "Tree positions, crowns and chronology"
+  },
+  {
+   "url": "/data/groves/4_-2.gz",
+   "bytes": 150188,
+   "sha256": "59b2af165f15dda99c77ee0737a926976744f460808c08256a8d28d81d47481e",
+   "role": "Tree positions, crowns and chronology"
+  },
+  {
+   "url": "/data/groves/4_-3.gz",
+   "bytes": 107306,
+   "sha256": "8da5bd20c3f4693cfaffe47b9c085055ee5cda3e94ffa474aece927c83658ee6",
+   "role": "Tree positions, crowns and chronology"
+  },
+  {
+   "url": "/data/groves/4_-4.gz",
+   "bytes": 86164,
+   "sha256": "621be096c8808a140bf2c27c20a2536a96fc0e63d0ae14436c53a3a811237077",
+   "role": "Tree positions, crowns and chronology"
+  },
+  {
+   "url": "/data/groves/4_-5.gz",
+   "bytes": 66391,
+   "sha256": "441cf86a7d871cc22acf6d51fbf468a8a636a495bf1aebfc380c2c34086fc0f9",
+   "role": "Tree positions, crowns and chronology"
+  },
+  {
+   "url": "/data/groves/4_-6.gz",
+   "bytes": 18296,
+   "sha256": "13fecd3bbd75a875135ab9afd2ddb6786ff3319ff44394cc6c540e4c444082cd",
+   "role": "Tree positions, crowns and chronology"
+  },
+  {
+   "url": "/data/groves/4_0.gz",
+   "bytes": 254769,
+   "sha256": "f90187f8b0e7383f9d8bba5bfb0a7c9fe1e6037577187e50e0d062dbaaaa1859",
+   "role": "Tree positions, crowns and chronology"
+  },
+  {
+   "url": "/data/groves/4_1.gz",
+   "bytes": 234654,
+   "sha256": "27119c01d8766d02679d166b97cbd7189617f2d8507f0302ea429835f222f5fa",
+   "role": "Tree positions, crowns and chronology"
+  },
+  {
+   "url": "/data/groves/4_2.gz",
+   "bytes": 91775,
+   "sha256": "7026c05e5bdd87b2ea5290adf9467649fe2bc8ec0002b1d62c0cc9d520ce01a3",
+   "role": "Tree positions, crowns and chronology"
+  },
+  {
+   "url": "/data/groves/4_3.gz",
+   "bytes": 82241,
+   "sha256": "79eaa517deaf5f3deacb7e017429156551cf657e052e8b36bd21a25a1918c1b6",
+   "role": "Tree positions, crowns and chronology"
+  },
+  {
+   "url": "/data/groves/4_4.gz",
+   "bytes": 91992,
+   "sha256": "645a196ff6fee590a58e223701f1a95f67ad99001541f164de0b8e65f3562d54",
+   "role": "Tree positions, crowns and chronology"
+  },
+  {
+   "url": "/data/groves/4_5.gz",
+   "bytes": 96554,
+   "sha256": "172e8a2f2d22076fef610ea7c26f82cbaa5d3a78eb96b2dafebfee70c2877250",
+   "role": "Tree positions, crowns and chronology"
+  },
+  {
+   "url": "/data/groves/4_6.gz",
+   "bytes": 28048,
+   "sha256": "cb7c1c50d8c5627e5a3bc554f90a8c64f852966d47348996b5da6962ff9df871",
+   "role": "Tree positions, crowns and chronology"
+  },
+  {
+   "url": "/data/groves/5_-1.gz",
+   "bytes": 139652,
+   "sha256": "5b5f7430f068536e4227a6efbd9143f3e8ff5e5fb0038a8bfefe45a3d64103e5",
+   "role": "Tree positions, crowns and chronology"
+  },
+  {
+   "url": "/data/groves/5_-2.gz",
+   "bytes": 109669,
+   "sha256": "489b9210f96c7d2dd02a94fca2499c1f4a566c901646823531c2002d58a4f9e7",
+   "role": "Tree positions, crowns and chronology"
+  },
+  {
+   "url": "/data/groves/5_-3.gz",
+   "bytes": 100754,
+   "sha256": "80aa4ee7be755e06ed1f1492d86424d7f5154bd820c9f07ec9ff7d8f073c43b8",
+   "role": "Tree positions, crowns and chronology"
+  },
+  {
+   "url": "/data/groves/5_-4.gz",
+   "bytes": 91663,
+   "sha256": "bedd5290c23937135b8e6658f09f9208c297bb7b425b7fd70a8a487d4f8cfe2f",
+   "role": "Tree positions, crowns and chronology"
+  },
+  {
+   "url": "/data/groves/5_-5.gz",
+   "bytes": 43184,
+   "sha256": "ce61c6d5b9e2491cef89e36add24504163680087a6f7fe91ae03073ca693a09e",
+   "role": "Tree positions, crowns and chronology"
+  },
+  {
+   "url": "/data/groves/5_0.gz",
+   "bytes": 188702,
+   "sha256": "dd8851e965acec45571ec5e1dc966d1436cd85858b72b6bf0f9833b67cdfd7d2",
+   "role": "Tree positions, crowns and chronology"
+  },
+  {
+   "url": "/data/groves/5_1.gz",
+   "bytes": 187702,
+   "sha256": "7b4575e5dbaa6297cac2d66222653e51a65eb5994e3eccb669350aadcd47d57e",
+   "role": "Tree positions, crowns and chronology"
+  },
+  {
+   "url": "/data/groves/5_2.gz",
+   "bytes": 112706,
+   "sha256": "0b7bb8d1c240392c27ae7bd57b27f960bb04296d80f7fabe3affc63afb41fb43",
+   "role": "Tree positions, crowns and chronology"
+  },
+  {
+   "url": "/data/groves/5_3.gz",
+   "bytes": 108950,
+   "sha256": "361c0c00a4ec78add71850029273abf7362a81b322f88188b1b4ca021a1d4ecd",
+   "role": "Tree positions, crowns and chronology"
+  },
+  {
+   "url": "/data/groves/5_4.gz",
+   "bytes": 104965,
+   "sha256": "ec72bb4dfe96b3ae705b1e85ec778be65662584b4a0407eea1489c6fb0c83ce2",
+   "role": "Tree positions, crowns and chronology"
+  },
+  {
+   "url": "/data/groves/5_5.gz",
+   "bytes": 44431,
+   "sha256": "d433fe1d2a7ce464fbe817b6d72ff7573a67834a7715e6a55cb846ce8a46d307",
+   "role": "Tree positions, crowns and chronology"
+  },
+  {
+   "url": "/data/groves/6_-1.gz",
+   "bytes": 91190,
+   "sha256": "c831582b93f4cd7377f6332955656b910c02a670f72c685d267cdca7e3fe025a",
+   "role": "Tree positions, crowns and chronology"
+  },
+  {
+   "url": "/data/groves/6_-2.gz",
+   "bytes": 93410,
+   "sha256": "c74460e5825e7d10923ccca56300a9ed9c775406d132051b3125eec9fb0a29f1",
+   "role": "Tree positions, crowns and chronology"
+  },
+  {
+   "url": "/data/groves/6_-3.gz",
+   "bytes": 86392,
+   "sha256": "c9a1b526993a3b20dde4be5054944696531fd76f91e59bddf0acf5a2738d831e",
+   "role": "Tree positions, crowns and chronology"
+  },
+  {
+   "url": "/data/groves/6_-4.gz",
+   "bytes": 32262,
+   "sha256": "735fd9004ba7afa67fae184179875ad5c1499dba32e67a107a4b740f647e02a5",
+   "role": "Tree positions, crowns and chronology"
+  },
+  {
+   "url": "/data/groves/6_0.gz",
+   "bytes": 100537,
+   "sha256": "3d0e05510d46e97541a54fb2440d5350a70c6905509fabda777e79f4d70bbcd0",
+   "role": "Tree positions, crowns and chronology"
+  },
+  {
+   "url": "/data/groves/6_1.gz",
+   "bytes": 99245,
+   "sha256": "dbbe13ee5ce7b97fc00cc94679ddf6719f5bd44ffe4e1da558221a6f04870a10",
+   "role": "Tree positions, crowns and chronology"
+  },
+  {
+   "url": "/data/groves/6_2.gz",
+   "bytes": 91336,
+   "sha256": "671b02027136b94d07fedbe6045d8011fc86385b5d043618cb03d76c51ad26db",
+   "role": "Tree positions, crowns and chronology"
+  },
+  {
+   "url": "/data/groves/6_3.gz",
+   "bytes": 88828,
+   "sha256": "5461e1098eeea1be6901b1dcf622413ce34632ee5520bf7cd3f47b3b9dfeae63",
+   "role": "Tree positions, crowns and chronology"
+  },
+  {
+   "url": "/data/groves/6_4.gz",
+   "bytes": 30019,
+   "sha256": "5202ec6076c6fea73025bb175c968a37fa0e1bf0c18630633a3823e85dc58a3d",
+   "role": "Tree positions, crowns and chronology"
+  },
+  {
+   "url": "/data/kerbs/-1_-1.gz",
+   "bytes": 21261,
+   "sha256": "06a9571ed3cd991bd1cf8f8035232597cc6b3fb802b96ac5cbbad0c33f58375e",
+   "role": "Linework, lighting and paths"
+  },
+  {
+   "url": "/data/kerbs/-1_-2.gz",
+   "bytes": 79653,
+   "sha256": "5ff70c8e62ce093bce1f31030ed9a6f4c82fdffb90d547a4589d868f480d7fb9",
+   "role": "Linework, lighting and paths"
+  },
+  {
+   "url": "/data/kerbs/-1_-3.gz",
+   "bytes": 71449,
+   "sha256": "e59733cf87b04ba8421323594359306f6c63e6ddd0d7e7c9626e5260fcde1b6a",
+   "role": "Linework, lighting and paths"
+  },
+  {
+   "url": "/data/kerbs/-1_-4.gz",
+   "bytes": 44415,
+   "sha256": "58178e4b4280642f06bef11f96a61cfdf745b986bba2623f27a13f4bab447a49",
+   "role": "Linework, lighting and paths"
+  },
+  {
+   "url": "/data/kerbs/-1_-5.gz",
+   "bytes": 34665,
+   "sha256": "a7df59cfe0f7c1248a4c9500be306a29f64f24f248c25226299b64afbf59e4fe",
+   "role": "Linework, lighting and paths"
+  },
+  {
+   "url": "/data/kerbs/-1_-6.gz",
+   "bytes": 1275,
+   "sha256": "01905cef2ae033f36556d1c71e4d7b6c55b761e0c0c38f692dbcd2ad553d374e",
+   "role": "Linework, lighting and paths"
+  },
+  {
+   "url": "/data/kerbs/-1_0.gz",
+   "bytes": 32259,
+   "sha256": "f4c9831133d03d9712ba755b2cc0633d68aa47954f377b3956a806f121512351",
+   "role": "Linework, lighting and paths"
+  },
+  {
+   "url": "/data/kerbs/-1_1.gz",
+   "bytes": 70957,
+   "sha256": "d31ab53fb2afe4c4fec28ce6307057a2d4486dd29b578a0be3d7e8b6041a0a02",
+   "role": "Linework, lighting and paths"
+  },
+  {
+   "url": "/data/kerbs/-1_2.gz",
+   "bytes": 104655,
+   "sha256": "ef06c7a50ba9faf695c9ae4c731961205f9f3137560cc644b6b250cfee7d51c7",
+   "role": "Linework, lighting and paths"
+  },
+  {
+   "url": "/data/kerbs/-1_3.gz",
+   "bytes": 51060,
+   "sha256": "fd12884892cf9c5d26405d15039ee192aa54298e26a96c37ff0c43418e9949ae",
+   "role": "Linework, lighting and paths"
+  },
+  {
+   "url": "/data/kerbs/-1_4.gz",
+   "bytes": 88444,
+   "sha256": "49a2a2debda030298abf742e4f0ad8422a18e22c8361d0dc166a98a96c68e48a",
+   "role": "Linework, lighting and paths"
+  },
+  {
+   "url": "/data/kerbs/-1_5.gz",
+   "bytes": 63586,
+   "sha256": "ae2b616e72dbd921da3cd886520d9fb12cf790193eba9739d618eeefca3ed7f3",
+   "role": "Linework, lighting and paths"
+  },
+  {
+   "url": "/data/kerbs/-1_6.gz",
+   "bytes": 59773,
+   "sha256": "91536d498394eb8c6e0cdf61d21db7f29f63789fabfcf366fddc6eb73e1de75e",
+   "role": "Linework, lighting and paths"
+  },
+  {
+   "url": "/data/kerbs/-1_7.gz",
+   "bytes": 907,
+   "sha256": "46b8fc772c5e1fbefaf9015f3205d34cfee81080d25e43a06fdb16e6cbd67c13",
+   "role": "Linework, lighting and paths"
+  },
+  {
+   "url": "/data/kerbs/-2_-1.gz",
+   "bytes": 32353,
+   "sha256": "8c00dd11bbe02a7a093141eb73903d958ee7cd0ee43db0ed7520412f434f0a28",
+   "role": "Linework, lighting and paths"
+  },
+  {
+   "url": "/data/kerbs/-2_-2.gz",
+   "bytes": 101711,
+   "sha256": "8c0b619ed40cc6d9f6b07cb66c7ea6404bc152a2e54acbb82b88847507697ccc",
+   "role": "Linework, lighting and paths"
+  },
+  {
+   "url": "/data/kerbs/-2_-3.gz",
+   "bytes": 97591,
+   "sha256": "d1e664e1745f59fca2ef147a2e92c65a4de12831599d47000eedb8d2566084dd",
+   "role": "Linework, lighting and paths"
+  },
+  {
+   "url": "/data/kerbs/-2_-4.gz",
+   "bytes": 38578,
+   "sha256": "e6ac095386e4fd0ee9434c478e73b8d6673b9daf780f7b2b8acc6430e50d9f89",
+   "role": "Linework, lighting and paths"
+  },
+  {
+   "url": "/data/kerbs/-2_-5.gz",
+   "bytes": 1228,
+   "sha256": "dcd9af123820f73a87118f77d803e3203fa6abd4b1b533cd64004bbabc5ee989",
+   "role": "Linework, lighting and paths"
+  },
+  {
+   "url": "/data/kerbs/-2_0.gz",
+   "bytes": 1904,
+   "sha256": "1e19e21764bd076fb1713b4ba1afbf076c6858973a3d3abd21ba8a00cc6d0d53",
+   "role": "Linework, lighting and paths"
+  },
+  {
+   "url": "/data/kerbs/-2_1.gz",
+   "bytes": 67853,
+   "sha256": "9625b8bc1df76726ba4d1bca859a74cbab31b5318808d5aa16656a3b67272bb1",
+   "role": "Linework, lighting and paths"
+  },
+  {
+   "url": "/data/kerbs/-2_2.gz",
+   "bytes": 70276,
+   "sha256": "02c47f78c2a946fa4eeb0a7045b3c9c395c7190abe28c46919648886447de0a8",
+   "role": "Linework, lighting and paths"
+  },
+  {
+   "url": "/data/kerbs/-2_3.gz",
+   "bytes": 67196,
+   "sha256": "f20b6f4b93581118f8f6f6edc66bc4a74edcd6b59bcea973429dc65313c8ebcf",
+   "role": "Linework, lighting and paths"
+  },
+  {
+   "url": "/data/kerbs/-2_4.gz",
+   "bytes": 42200,
+   "sha256": "756cf47bdb2e55e73614bb09b90ef314324b74726a7da9f46a8104ffd30e5954",
+   "role": "Linework, lighting and paths"
+  },
+  {
+   "url": "/data/kerbs/-2_5.gz",
+   "bytes": 8722,
+   "sha256": "a89b2427566f90ae0127ee3ffed9e5889a00483a3cfce7ff0977c8596db9c331",
+   "role": "Linework, lighting and paths"
+  },
+  {
+   "url": "/data/kerbs/-2_6.gz",
+   "bytes": 833,
+   "sha256": "5933eb2f7cf951f1a8f5cbb5cb5caba5fafc21b2c9d9e0847c76a1ed7b3f7b20",
+   "role": "Linework, lighting and paths"
+  },
+  {
+   "url": "/data/kerbs/-2_7.gz",
+   "bytes": 679,
+   "sha256": "fef724ca3caa659c11005c8e8446130ae912c2b0da86a109ea0f1937a682d98e",
+   "role": "Linework, lighting and paths"
+  },
+  {
+   "url": "/data/kerbs/-2_8.gz",
+   "bytes": 23,
+   "sha256": "22f189930cdac426e0332fa34a6588f1ff85f38c50d396b87175f92b5fd3ff16",
+   "role": "Linework, lighting and paths"
+  },
+  {
+   "url": "/data/kerbs/-3_-1.gz",
+   "bytes": 7872,
+   "sha256": "1cf836ba786a1e7981d59975b8dc5577e4a5231c296ce8a44ff7d7c2b3b2bd3f",
+   "role": "Linework, lighting and paths"
+  },
+  {
+   "url": "/data/kerbs/-3_-2.gz",
+   "bytes": 25952,
+   "sha256": "018e1bf70d39f8d03a45bd16b25a9863343d1b8e0d649592b02ac8e815ac03c3",
+   "role": "Linework, lighting and paths"
+  },
+  {
+   "url": "/data/kerbs/-3_-3.gz",
+   "bytes": 86521,
+   "sha256": "b862fb055b3de2e37371184159f0d6ada634ccf774b9dae93d7fec10a2d475c8",
+   "role": "Linework, lighting and paths"
+  },
+  {
+   "url": "/data/kerbs/-3_-4.gz",
+   "bytes": 34258,
+   "sha256": "808816b2fbd89119995ce222e314b2095a60550bd7702536cc49f67c7511b9a5",
+   "role": "Linework, lighting and paths"
+  },
+  {
+   "url": "/data/kerbs/-3_0.gz",
+   "bytes": 45784,
+   "sha256": "4713acbc1bc56181437fa6ad96d76e7aef550a5153224cb28300604022764efa",
+   "role": "Linework, lighting and paths"
+  },
+  {
+   "url": "/data/kerbs/-3_1.gz",
+   "bytes": 39387,
+   "sha256": "9967315f4cbf84e7ddebb2ce2cc248062abb82419d01f835183ef4190ddfb8fc",
+   "role": "Linework, lighting and paths"
+  },
+  {
+   "url": "/data/kerbs/-3_2.gz",
+   "bytes": 16990,
+   "sha256": "c2cf99c3a022799001494d94076b12920e0a6f96340df6f26bf849c7856dee9d",
+   "role": "Linework, lighting and paths"
+  },
+  {
+   "url": "/data/kerbs/-3_3.gz",
+   "bytes": 2340,
+   "sha256": "d7a19935ed7560b08e61a2f0344da57849eed34a1cde58c8702ef12010ec925f",
+   "role": "Linework, lighting and paths"
+  },
+  {
+   "url": "/data/kerbs/-3_4.gz",
+   "bytes": 790,
+   "sha256": "08339d11d19b7b166f874a4692fe34a6df673ce22f4dca14c0c4bce9e5fe87ef",
+   "role": "Linework, lighting and paths"
+  },
+  {
+   "url": "/data/kerbs/-3_5.gz",
+   "bytes": 23,
+   "sha256": "22f189930cdac426e0332fa34a6588f1ff85f38c50d396b87175f92b5fd3ff16",
+   "role": "Linework, lighting and paths"
+  },
+  {
+   "url": "/data/kerbs/-3_6.gz",
+   "bytes": 1005,
+   "sha256": "bb186e791ccc47a6c930a54f515ee522e0440ada67db44f68e14720300ea017f",
+   "role": "Linework, lighting and paths"
+  },
+  {
+   "url": "/data/kerbs/-3_7.gz",
+   "bytes": 23,
+   "sha256": "22f189930cdac426e0332fa34a6588f1ff85f38c50d396b87175f92b5fd3ff16",
+   "role": "Linework, lighting and paths"
+  },
+  {
+   "url": "/data/kerbs/-4_-1.gz",
+   "bytes": 271,
+   "sha256": "cfb30dc3de504bbb69902822a25bcccccda073247c59ad892566d6c4b0a0ce27",
+   "role": "Linework, lighting and paths"
+  },
+  {
+   "url": "/data/kerbs/-4_-2.gz",
+   "bytes": 7694,
+   "sha256": "27459e5a0c04f359a152b12b1d85efd27586b00b5375c89adc762c4d9cf79847",
+   "role": "Linework, lighting and paths"
+  },
+  {
+   "url": "/data/kerbs/-4_-3.gz",
+   "bytes": 26102,
+   "sha256": "0e50c8ae256ce5e48c4a6787b0c3be418a079e9b02dcf6222ecb9dd74f2e235e",
+   "role": "Linework, lighting and paths"
+  },
+  {
+   "url": "/data/kerbs/-4_0.gz",
+   "bytes": 659,
+   "sha256": "77de9fbaf562d96aa15812411cc27729d058eac672e04e07d1cdbfff73802413",
+   "role": "Linework, lighting and paths"
+  },
+  {
+   "url": "/data/kerbs/-4_1.gz",
+   "bytes": 1368,
+   "sha256": "6be630dcd14705c52989f1824d93907ab726ee633b3a25752bedd13161845dfb",
+   "role": "Linework, lighting and paths"
+  },
+  {
+   "url": "/data/kerbs/-4_4.gz",
+   "bytes": 23,
+   "sha256": "22f189930cdac426e0332fa34a6588f1ff85f38c50d396b87175f92b5fd3ff16",
+   "role": "Linework, lighting and paths"
+  },
+  {
+   "url": "/data/kerbs/-4_5.gz",
+   "bytes": 194,
+   "sha256": "54d4678569762df9859c1348cc1770786a6527b69dff0cefe13f5cd19daf1bfd",
+   "role": "Linework, lighting and paths"
+  },
+  {
+   "url": "/data/kerbs/-4_6.gz",
+   "bytes": 683,
+   "sha256": "3b00f04db95c738aaf6e6fed714b612d50ce243d41a49ccd0daf406945b11982",
+   "role": "Linework, lighting and paths"
+  },
+  {
+   "url": "/data/kerbs/-4_7.gz",
+   "bytes": 23,
+   "sha256": "22f189930cdac426e0332fa34a6588f1ff85f38c50d396b87175f92b5fd3ff16",
+   "role": "Linework, lighting and paths"
+  },
+  {
+   "url": "/data/kerbs/-5_-1.gz",
+   "bytes": 359,
+   "sha256": "2c86b12d6243f106c595279633b63a68c11674ededc827d771e1c9983185a1b0",
+   "role": "Linework, lighting and paths"
+  },
+  {
+   "url": "/data/kerbs/-5_-2.gz",
+   "bytes": 1806,
+   "sha256": "ed87612cb6197068d5fd86955d0ea20c357bbb318fdae9d01197b0a86b9d2e98",
+   "role": "Linework, lighting and paths"
+  },
+  {
+   "url": "/data/kerbs/-5_0.gz",
+   "bytes": 1171,
+   "sha256": "9c9001c55b7d0d2689e4dad8c94480094d065250127908dd61a3088a76fb9e74",
+   "role": "Linework, lighting and paths"
+  },
+  {
+   "url": "/data/kerbs/-5_1.gz",
+   "bytes": 2625,
+   "sha256": "8730cced85e85e9e3ce75d10d7c980166ae808ac54fec962b806b7bddecba015",
+   "role": "Linework, lighting and paths"
+  },
+  {
+   "url": "/data/kerbs/-5_2.gz",
+   "bytes": 1191,
+   "sha256": "62e5dadce626d05b614836ecd44981f318167e806b96f686e77c19089fb430b7",
+   "role": "Linework, lighting and paths"
+  },
+  {
+   "url": "/data/kerbs/-5_3.gz",
+   "bytes": 806,
+   "sha256": "4c82cc8d2d4e2ba7b1b8ac7a2e14d1f78fb68a225ba8238f2a7a8525655d3a0d",
+   "role": "Linework, lighting and paths"
+  },
+  {
+   "url": "/data/kerbs/-5_4.gz",
+   "bytes": 646,
+   "sha256": "57c0e8b5b5ae2b5e69c60a73e5630ee4313ee720565d1bea1ab9145082357cd6",
+   "role": "Linework, lighting and paths"
+  },
+  {
+   "url": "/data/kerbs/-5_5.gz",
+   "bytes": 1213,
+   "sha256": "f4f532bb5cbcbb8b030216a84406ed9e27fc2483a52f4dbf80ea4fd9164bd830",
+   "role": "Linework, lighting and paths"
+  },
+  {
+   "url": "/data/kerbs/-5_6.gz",
+   "bytes": 582,
+   "sha256": "c5d48bb93943804d5dca37a2dd9227d0642ce14d9c0acecb7d5740a76b49e727",
+   "role": "Linework, lighting and paths"
+  },
+  {
+   "url": "/data/kerbs/-5_7.gz",
+   "bytes": 262,
+   "sha256": "48436798650f998e373e4379635f371e98d517eb2e775c74efbd2edef2ac5679",
+   "role": "Linework, lighting and paths"
+  },
+  {
+   "url": "/data/kerbs/-6_-1.gz",
+   "bytes": 348,
+   "sha256": "6ef689cb13f3186d9575b9fc6dc2c3d039339d408cf1a35ede6bc9e9407fd654",
+   "role": "Linework, lighting and paths"
+  },
+  {
+   "url": "/data/kerbs/-6_-2.gz",
+   "bytes": 23,
+   "sha256": "22f189930cdac426e0332fa34a6588f1ff85f38c50d396b87175f92b5fd3ff16",
+   "role": "Linework, lighting and paths"
+  },
+  {
+   "url": "/data/kerbs/-6_0.gz",
+   "bytes": 547,
+   "sha256": "8d73bb93ccef00069878d2b47df9a613086adff87db447a870d61dc9da66dfa5",
+   "role": "Linework, lighting and paths"
+  },
+  {
+   "url": "/data/kerbs/-6_1.gz",
+   "bytes": 409,
+   "sha256": "a988a35854dcab50958eee08b6c01ca9bf74bb48ee20da0ffe72fb2c81f17e76",
+   "role": "Linework, lighting and paths"
+  },
+  {
+   "url": "/data/kerbs/-6_2.gz",
+   "bytes": 348,
+   "sha256": "9b48042cced371dbab2c61ab6618ac0508b618690e5b48032bff9742c5e559db",
+   "role": "Linework, lighting and paths"
+  },
+  {
+   "url": "/data/kerbs/-6_3.gz",
+   "bytes": 23,
+   "sha256": "22f189930cdac426e0332fa34a6588f1ff85f38c50d396b87175f92b5fd3ff16",
+   "role": "Linework, lighting and paths"
+  },
+  {
+   "url": "/data/kerbs/-6_4.gz",
+   "bytes": 23,
+   "sha256": "22f189930cdac426e0332fa34a6588f1ff85f38c50d396b87175f92b5fd3ff16",
+   "role": "Linework, lighting and paths"
+  },
+  {
+   "url": "/data/kerbs/-6_5.gz",
+   "bytes": 23,
+   "sha256": "22f189930cdac426e0332fa34a6588f1ff85f38c50d396b87175f92b5fd3ff16",
+   "role": "Linework, lighting and paths"
+  },
+  {
+   "url": "/data/kerbs/-6_6.gz",
+   "bytes": 258,
+   "sha256": "8a5c375e12b8e7662d862c47d9ca63b1d39b4c244b7a7565cc53d4a9ce124396",
+   "role": "Linework, lighting and paths"
+  },
+  {
+   "url": "/data/kerbs/-6_7.gz",
+   "bytes": 1063,
+   "sha256": "534b832293472bd975142d631b19ec41f978fdfac8f0714544b97cc426858cee",
+   "role": "Linework, lighting and paths"
+  },
+  {
+   "url": "/data/kerbs/-6_8.gz",
+   "bytes": 44,
+   "sha256": "83c8706d8b6fc465b373c3c92fbd08f2c5014e9b7ca2cdd461878be3a7f1ae2f",
+   "role": "Linework, lighting and paths"
+  },
+  {
+   "url": "/data/kerbs/0_-1.gz",
+   "bytes": 89119,
+   "sha256": "7b8f7d5d0a031458ebcd2b120b642c47cd3fdee34a47725b75e1ae947a36a081",
+   "role": "Linework, lighting and paths"
+  },
+  {
+   "url": "/data/kerbs/0_-2.gz",
+   "bytes": 52502,
+   "sha256": "c23e1ca4f04942047f9623264a145c0984e25599aef4ac953f0922204c677610",
+   "role": "Linework, lighting and paths"
+  },
+  {
+   "url": "/data/kerbs/0_-3.gz",
+   "bytes": 43060,
+   "sha256": "6c9972eaafec843ca1496d6f509372314d2cd3dc73989461ccc32ec38007ac31",
+   "role": "Linework, lighting and paths"
+  },
+  {
+   "url": "/data/kerbs/0_-4.gz",
+   "bytes": 103265,
+   "sha256": "4a35c76e2599fe0dbd7447b3aa2b1381860fdb8938736ededf2b7258aefb611e",
+   "role": "Linework, lighting and paths"
+  },
+  {
+   "url": "/data/kerbs/0_-5.gz",
+   "bytes": 128607,
+   "sha256": "59bec7da197985603d1ec843192acf6079db4bb565810fb95c4a1a366d107a5c",
+   "role": "Linework, lighting and paths"
+  },
+  {
+   "url": "/data/kerbs/0_-6.gz",
+   "bytes": 5506,
+   "sha256": "6305ead18f11b9c61a496b54c73298daf73728c00d8ff5bd8d40906b451c6e6b",
+   "role": "Linework, lighting and paths"
+  },
+  {
+   "url": "/data/kerbs/0_0.gz",
+   "bytes": 31289,
+   "sha256": "c480dc030c1e9504b8e4c8d7ccfd439e978572971f22c272d19c287b7c3d174b",
+   "role": "Linework, lighting and paths"
+  },
+  {
+   "url": "/data/kerbs/0_1.gz",
+   "bytes": 56670,
+   "sha256": "89205d58c54037e1e1812d4d5366660faa565033acbafc3a41ca04089f3c7e90",
+   "role": "Linework, lighting and paths"
+  },
+  {
+   "url": "/data/kerbs/0_2.gz",
+   "bytes": 25090,
+   "sha256": "227514f3cee153ca322501971344cfc02692c7c0b255e6c9c7cf06718f5de239",
+   "role": "Linework, lighting and paths"
+  },
+  {
+   "url": "/data/kerbs/0_3.gz",
+   "bytes": 16592,
+   "sha256": "8efdcfe4b0e7b6db958d2bc82b8f096a81f90b5894a0d75e4138489ec7321b08",
+   "role": "Linework, lighting and paths"
+  },
+  {
+   "url": "/data/kerbs/0_4.gz",
+   "bytes": 60761,
+   "sha256": "98580822e2a7d49cb6b04f4fea280a2b7832650cb0a743b2527eff2d31995174",
+   "role": "Linework, lighting and paths"
+  },
+  {
+   "url": "/data/kerbs/0_5.gz",
+   "bytes": 43865,
+   "sha256": "ce38e8331f02e2f1f0aaa497d3be5549ac36d699eb657098b7f483177c76b8ff",
+   "role": "Linework, lighting and paths"
+  },
+  {
+   "url": "/data/kerbs/0_6.gz",
+   "bytes": 8552,
+   "sha256": "a7e19dc8e4b1dcb5132a37dd7ff65b7e3832c65637175246cff4e27bbcffd7e8",
+   "role": "Linework, lighting and paths"
+  },
+  {
+   "url": "/data/kerbs/0_7.gz",
+   "bytes": 23,
+   "sha256": "22f189930cdac426e0332fa34a6588f1ff85f38c50d396b87175f92b5fd3ff16",
+   "role": "Linework, lighting and paths"
+  },
+  {
+   "url": "/data/kerbs/1_-1.gz",
+   "bytes": 28185,
+   "sha256": "191eb55a4d9e4f57f30199d6cff6ba66f9e6a3f5f84c3ffcd3962fb5cc111078",
+   "role": "Linework, lighting and paths"
+  },
+  {
+   "url": "/data/kerbs/1_-2.gz",
+   "bytes": 58842,
+   "sha256": "5643cf4c1eb03e9a00f7a5495172a219d34a04d372142defbc4cb479364f7a6b",
+   "role": "Linework, lighting and paths"
+  },
+  {
+   "url": "/data/kerbs/1_-3.gz",
+   "bytes": 45220,
+   "sha256": "6b55b8d19ef39f3baaf9776e259ed1c005dfe75675fc71b2959a8738276af1df",
+   "role": "Linework, lighting and paths"
+  },
+  {
+   "url": "/data/kerbs/1_-4.gz",
+   "bytes": 83867,
+   "sha256": "f4ebc3afbbe7b2ef4db7d60450b36e97c0994ce9ab31d61c6d5c57715c0023a4",
+   "role": "Linework, lighting and paths"
+  },
+  {
+   "url": "/data/kerbs/1_-5.gz",
+   "bytes": 51149,
+   "sha256": "e268eb6afc02e543645ffe117bd0a53e406e6be66bfb8fdebf7ecbfc632d0e88",
+   "role": "Linework, lighting and paths"
+  },
+  {
+   "url": "/data/kerbs/1_0.gz",
+   "bytes": 25208,
+   "sha256": "5ed87bf556b8f421441cea638005f456488bd3d444b9a11de552c8e50b143341",
+   "role": "Linework, lighting and paths"
+  },
+  {
+   "url": "/data/kerbs/1_1.gz",
+   "bytes": 62278,
+   "sha256": "f500377c86a905315105a1f007c3b9d2106ac3f22af76c22a96d8566244ff299",
+   "role": "Linework, lighting and paths"
+  },
+  {
+   "url": "/data/kerbs/1_2.gz",
+   "bytes": 10505,
+   "sha256": "b8bf26492f1944d3455cc614a29e9a3f34965edda60566061aab924962e54d4c",
+   "role": "Linework, lighting and paths"
+  },
+  {
+   "url": "/data/kerbs/1_3.gz",
+   "bytes": 3879,
+   "sha256": "2d931b92a4c7c268899cb85f2d2b9413859e64371b2c6bbfe2a4fbdbf07f1c75",
+   "role": "Linework, lighting and paths"
+  },
+  {
+   "url": "/data/kerbs/1_4.gz",
+   "bytes": 7724,
+   "sha256": "10644629df5d1f99997fb56c0eb66a65358e69827ffdcd138f7e154510a0cdc3",
+   "role": "Linework, lighting and paths"
+  },
+  {
+   "url": "/data/kerbs/1_5.gz",
+   "bytes": 23,
+   "sha256": "22f189930cdac426e0332fa34a6588f1ff85f38c50d396b87175f92b5fd3ff16",
+   "role": "Linework, lighting and paths"
+  },
+  {
+   "url": "/data/kerbs/1_7.gz",
+   "bytes": 329,
+   "sha256": "367b9e8007c8eeae1560582a67cf460fb3ccde93f97e1ed92aac43fe20b7b02d",
+   "role": "Linework, lighting and paths"
+  },
+  {
+   "url": "/data/kerbs/2_-1.gz",
+   "bytes": 1214,
+   "sha256": "cecc296be9258f266fe9e845d254d13d838b1d70bb841e705ec4bff1f888294d",
+   "role": "Linework, lighting and paths"
+  },
+  {
+   "url": "/data/kerbs/2_-2.gz",
+   "bytes": 4627,
+   "sha256": "9a502b520fa4d21831a9e4e8b79251b9bd854d2c002abb1093f60e07a2da9cc1",
+   "role": "Linework, lighting and paths"
+  },
+  {
+   "url": "/data/kerbs/2_-3.gz",
+   "bytes": 7503,
+   "sha256": "8faac4cb847a8ea1f37a7b3cecc285b37a4ddf4c40f12dea383235449cbc5686",
+   "role": "Linework, lighting and paths"
+  },
+  {
+   "url": "/data/kerbs/2_0.gz",
+   "bytes": 20650,
+   "sha256": "64b981ba5c09c9821746f85b09641397a72a69046dc29c300dbad196d50fe51a",
+   "role": "Linework, lighting and paths"
+  },
+  {
+   "url": "/data/kerbs/2_1.gz",
+   "bytes": 14025,
+   "sha256": "7674f959836aee1a2f4ce2e1e23152288cd03bd1a7e2836c45f8d498d27b103d",
+   "role": "Linework, lighting and paths"
+  },
+  {
+   "url": "/data/kerbs/2_2.gz",
+   "bytes": 6754,
+   "sha256": "fbb8dbe45f3390a93edcea4cbf893fe4309a9d6f555152e0dbd4bafc9e1f83cc",
+   "role": "Linework, lighting and paths"
+  },
+  {
+   "url": "/data/kerbs/2_3.gz",
+   "bytes": 745,
+   "sha256": "ad7b8f3bda17fbcde7a05cb852f63b1789eef70c61ae208ddfa242e91e745fb4",
+   "role": "Linework, lighting and paths"
+  },
+  {
+   "url": "/data/kerbs/3_-2.gz",
+   "bytes": 23,
+   "sha256": "22f189930cdac426e0332fa34a6588f1ff85f38c50d396b87175f92b5fd3ff16",
+   "role": "Linework, lighting and paths"
+  },
+  {
+   "url": "/data/kerbs/3_0.gz",
+   "bytes": 306,
+   "sha256": "5b0931272083216ba7f65c520e6c32a829e18a5013f416cf6dbdc8bbb6123eab",
+   "role": "Linework, lighting and paths"
+  },
+  {
+   "url": "/data/kerbs/3_1.gz",
+   "bytes": 2497,
+   "sha256": "cd8f022b95bcfeba3c1b3cfe890e755ab2fcff342ed98ba799f824f7dea29d3b",
+   "role": "Linework, lighting and paths"
+  },
+  {
+   "url": "/data/kerbs/3_2.gz",
+   "bytes": 3567,
+   "sha256": "d0a37b5fd3a48b5f95888c02e46497b34a8574b6a851559fef739afd3d0024c6",
+   "role": "Linework, lighting and paths"
+  },
+  {
+   "url": "/data/kerbs/4_-1.gz",
+   "bytes": 587,
+   "sha256": "e54b0d11df8813f1d4b6ea2b24344ddcbea2fb44ff2076133d396887d7cb9a84",
+   "role": "Linework, lighting and paths"
+  },
+  {
+   "url": "/data/kerbs/4_0.gz",
+   "bytes": 687,
+   "sha256": "692f06ef62bb900fc23ad92e028dae37fdeb6ff95b47cb41e6d4bed04f0c634e",
+   "role": "Linework, lighting and paths"
+  },
+  {
+   "url": "/data/kerbs/4_1.gz",
+   "bytes": 1159,
+   "sha256": "c50c6ee0fb736660fb042ae33151f846218f6cfb3deb6492df3c4b229b1e8254",
+   "role": "Linework, lighting and paths"
+  },
+  {
+   "url": "/data/kerbs/5_-1.gz",
+   "bytes": 159,
+   "sha256": "a7bb40dc4a3c87ccc9f477ffd8d07aab89d1a45b39368f8fc42635330247b4da",
+   "role": "Linework, lighting and paths"
+  },
+  {
+   "url": "/data/kerbs/5_0.gz",
+   "bytes": 1439,
+   "sha256": "5f6cc38d15cee8873a8038ce73fb7d76448d628f08840ef2f36ba323f2441312",
+   "role": "Linework, lighting and paths"
+  },
+  {
+   "url": "/data/kerbs/5_1.gz",
+   "bytes": 23,
+   "sha256": "22f189930cdac426e0332fa34a6588f1ff85f38c50d396b87175f92b5fd3ff16",
+   "role": "Linework, lighting and paths"
+  },
+  {
+   "url": "/data/kerbs/6_0.gz",
+   "bytes": 387,
+   "sha256": "b59605deb858316a4ef67a8232d6f9036c3791cac37bd6ffec41ab88c72ec93a",
+   "role": "Linework, lighting and paths"
+  },
+  {
+   "url": "/data/kerbs/6_1.gz",
+   "bytes": 1228,
+   "sha256": "59435eeb4a5284466164a4e46fe6418c9b458afce654ebff8baa4d42d3a1a138",
+   "role": "Linework, lighting and paths"
+  },
+  {
+   "url": "/data/kerbs/6_2.gz",
+   "bytes": 23,
+   "sha256": "22f189930cdac426e0332fa34a6588f1ff85f38c50d396b87175f92b5fd3ff16",
+   "role": "Linework, lighting and paths"
+  },
+  {
+   "url": "/data/models/approaches.json",
+   "bytes": 2566,
+   "sha256": "971b2c3bd065ede5c75a694ad9d3a61c99816f75d3d68fa4c66b7434525376ef",
+   "role": "Bridge approach centrelines, local to x = -7560, z = -1369.5 at -47.55 degrees."
+  },
+  {
+   "url": "/data/models/chambers.json",
+   "bytes": 77954,
+   "sha256": "a159481648937a3071253a7394a879f6d9dc61e9d56b4c1f446dfa66234b8311",
+   "role": "Parliament House solids with inferred parts. Local origin x = 143.6, z = 1290.7, rotated 37.26 degrees."
+  },
+  {
+   "url": "/data/models/commonwealth.json",
+   "bytes": 298,
+   "sha256": "0e44e279ed98e2427941039c2bdb2c858b1759aec639b8e58933f4b452dcad0e",
+   "role": "Fitted Commonwealth Avenue Bridge profile coefficients and interpreted spans."
+  },
+  {
+   "url": "/data/models/coppins.json",
+   "bytes": 1922,
+   "sha256": "0d9377362a06bc84dd4299358a248cb930ac6f0deade2d9e6be171291109b26f",
+   "role": "Two alignments of Coppins Crossing Road. Coordinates in model metres."
+  },
+  {
+   "url": "/data/models/hill.json",
+   "bytes": 1783,
+   "sha256": "6dcb7c51fb3e09a17e0364a24748633b3e14ffed5fd4ae1eb99864ed007e8036",
+   "role": "Interpreted commencement and hostel positions from ACT Detail Series J7C."
+  },
+  {
+   "url": "/data/precincts.json.gz",
+   "bytes": 240279,
+   "sha256": "1291fa452b0eb8ad0c500582a545f656270d064fc2977b4af7a30f5d6a6c6df1",
+   "role": "precincts layer or register"
+  },
+  {
+   "url": "/data/roofs/-1_-1.gz",
+   "bytes": 29495,
+   "sha256": "b176fa0ff924095fe76f4003b20a85fa7ea82fd655441c99a69279190ad1445b",
+   "role": "Roof and facade attributes and ridge geometry"
+  },
+  {
+   "url": "/data/roofs/-1_-2.gz",
+   "bytes": 79328,
+   "sha256": "e548c1a9192744595637f82734f46e0d9f7f56b2a98b1fc2cef8df4d37533150",
+   "role": "Roof and facade attributes and ridge geometry"
+  },
+  {
+   "url": "/data/roofs/-1_-3.gz",
+   "bytes": 75459,
+   "sha256": "2d804bdee71d5b4ee8d2d9da803b514ed0731b268ac812ca78219294dec16494",
+   "role": "Roof and facade attributes and ridge geometry"
+  },
+  {
+   "url": "/data/roofs/-1_-4.gz",
+   "bytes": 60502,
+   "sha256": "38b791e9b5b8b62775fde93baeb9e19dc9590fa80047a5e496c4dec011520e20",
+   "role": "Roof and facade attributes and ridge geometry"
+  },
+  {
+   "url": "/data/roofs/-1_-5.gz",
+   "bytes": 27739,
+   "sha256": "2bec777938a81b21c30878a39f45f3f60d56e01ac37e9281f3268c49684573bd",
+   "role": "Roof and facade attributes and ridge geometry"
+  },
+  {
+   "url": "/data/roofs/-1_-6.gz",
+   "bytes": 736,
+   "sha256": "59ce014eb8ad18eeb649603cf19f1b5a0af2a8d5d9903ad026cd909bc12da3ff",
+   "role": "Roof and facade attributes and ridge geometry"
+  },
+  {
+   "url": "/data/roofs/-1_0.gz",
+   "bytes": 43957,
+   "sha256": "4f7c45306d0e033f8788df696719aa0c2c2896080955bf0a668dd96ffaacb872",
+   "role": "Roof and facade attributes and ridge geometry"
+  },
+  {
+   "url": "/data/roofs/-1_1.gz",
+   "bytes": 208278,
+   "sha256": "5fce59ce8348e01d994f31d53673aeecdd1a7a57179ccfb94690c29656831d0f",
+   "role": "Roof and facade attributes and ridge geometry"
+  },
+  {
+   "url": "/data/roofs/-1_2.gz",
+   "bytes": 146753,
+   "sha256": "3b5b0201ba95d9f9fa84e47920b0e48dcd2a927fc2064ab8184c7a80614c04c2",
+   "role": "Roof and facade attributes and ridge geometry"
+  },
+  {
+   "url": "/data/roofs/-1_3.gz",
+   "bytes": 109298,
+   "sha256": "f2fabdf08cda569df7e414ff24e4a3a0d593b7615e80c5ca023eee69c1cc8ef0",
+   "role": "Roof and facade attributes and ridge geometry"
+  },
+  {
+   "url": "/data/roofs/-1_4.gz",
+   "bytes": 205846,
+   "sha256": "969ec428c704fd049c26db779627e85a9d557d5c20b0e5970cf8e0ce8ba2b645",
+   "role": "Roof and facade attributes and ridge geometry"
+  },
+  {
+   "url": "/data/roofs/-1_5.gz",
+   "bytes": 109344,
+   "sha256": "8e7cfae3b9070ad43a5cf833b12193413660866ac2b34c9eb4402a174915ae5a",
+   "role": "Roof and facade attributes and ridge geometry"
+  },
+  {
+   "url": "/data/roofs/-1_6.gz",
+   "bytes": 182914,
+   "sha256": "8deabd8656e50ff612ea1916b2f2be495a9cf73faeb2d0a24998fb8cafc477da",
+   "role": "Roof and facade attributes and ridge geometry"
+  },
+  {
+   "url": "/data/roofs/-1_7.gz",
+   "bytes": 9080,
+   "sha256": "3d7bbd367baf02a478e975d0ef4b1231accf60d44136270a91477038a899dd65",
+   "role": "Roof and facade attributes and ridge geometry"
+  },
+  {
+   "url": "/data/roofs/-2_-1.gz",
+   "bytes": 84384,
+   "sha256": "f90849ad79791adce92ee340eebac5a6f74dacf4c9f90fbc98dc3c45cfeacf49",
+   "role": "Roof and facade attributes and ridge geometry"
+  },
+  {
+   "url": "/data/roofs/-2_-2.gz",
+   "bytes": 256705,
+   "sha256": "7024bdd0fbc3e5789daf5768da1205e26d24c0f58259ef8d6c2677cb6412e6bb",
+   "role": "Roof and facade attributes and ridge geometry"
+  },
+  {
+   "url": "/data/roofs/-2_-3.gz",
+   "bytes": 211880,
+   "sha256": "900f10d7b0a5976275bedfff84a6caee3f89c56a980e5466be047c693866ce77",
+   "role": "Roof and facade attributes and ridge geometry"
+  },
+  {
+   "url": "/data/roofs/-2_-4.gz",
+   "bytes": 48358,
+   "sha256": "542c078e5c7e69408442bf7e58ec22386cecb9dbbee8ae6e8c87b631576af6f9",
+   "role": "Roof and facade attributes and ridge geometry"
+  },
+  {
+   "url": "/data/roofs/-2_-5.gz",
+   "bytes": 3088,
+   "sha256": "78a160daa255aed600f9adfe537c2a7bbf617951906c0e658f1c592d33255820",
+   "role": "Roof and facade attributes and ridge geometry"
+  },
+  {
+   "url": "/data/roofs/-2_0.gz",
+   "bytes": 960,
+   "sha256": "4b9ee9703588d048b392fdd7ea329005aa7d86251679134713902d76cf674c46",
+   "role": "Roof and facade attributes and ridge geometry"
+  },
+  {
+   "url": "/data/roofs/-2_1.gz",
+   "bytes": 76352,
+   "sha256": "c48ef7d5fab6a60c4c62387c1c0d28587de4b32ce4fb7de9ad57b51d93c584b8",
+   "role": "Roof and facade attributes and ridge geometry"
+  },
+  {
+   "url": "/data/roofs/-2_2.gz",
+   "bytes": 119506,
+   "sha256": "375d023cee6ebb1261d617c605a9448b64e5f5b706fd955e3985235433e9b877",
+   "role": "Roof and facade attributes and ridge geometry"
+  },
+  {
+   "url": "/data/roofs/-2_3.gz",
+   "bytes": 77460,
+   "sha256": "87d215269a3672db50350306d3f9c1e379ac73a79d28cbfa390db50673508452",
+   "role": "Roof and facade attributes and ridge geometry"
+  },
+  {
+   "url": "/data/roofs/-2_4.gz",
+   "bytes": 29879,
+   "sha256": "42eef9f721cec9a704d171da2075605893c6b273b3074570d214793dd5af97f8",
+   "role": "Roof and facade attributes and ridge geometry"
+  },
+  {
+   "url": "/data/roofs/-2_5.gz",
+   "bytes": 13862,
+   "sha256": "c956c6f72f031385e88fce7e1a83194c44802d5e25405a24bb8a15da7d25ec05",
+   "role": "Roof and facade attributes and ridge geometry"
+  },
+  {
+   "url": "/data/roofs/-2_6.gz",
+   "bytes": 330,
+   "sha256": "cc1507a65b3e59051ddb0e3657e93948facd1edcfcf514d71c8bd31edf0e956f",
+   "role": "Roof and facade attributes and ridge geometry"
+  },
+  {
+   "url": "/data/roofs/-2_7.gz",
+   "bytes": 344,
+   "sha256": "5e1387ef1d1481ea1a4a1b3b2e7ebfd81379d622fda2de804c14d642b9c553ef",
+   "role": "Roof and facade attributes and ridge geometry"
+  },
+  {
+   "url": "/data/roofs/-3_-1.gz",
+   "bytes": 5869,
+   "sha256": "b59465a822f7cb9b3375728e3836871b8ccfab5f769e165ed64a11573796b351",
+   "role": "Roof and facade attributes and ridge geometry"
+  },
+  {
+   "url": "/data/roofs/-3_-2.gz",
+   "bytes": 92502,
+   "sha256": "7a195fbb300b5030657ef94ba31220e7aa2be0f20f6d35796d324814c0bfe819",
+   "role": "Roof and facade attributes and ridge geometry"
+  },
+  {
+   "url": "/data/roofs/-3_-3.gz",
+   "bytes": 115715,
+   "sha256": "5eba123f2a3efbfd959fcff3b9df673ec94ade2cfb1cd58274b3917418df61e3",
+   "role": "Roof and facade attributes and ridge geometry"
+  },
+  {
+   "url": "/data/roofs/-3_-4.gz",
+   "bytes": 93707,
+   "sha256": "76899689901298111e538ef50ba0dfa570999178d020de4b3139353b7df0e74e",
+   "role": "Roof and facade attributes and ridge geometry"
+  },
+  {
+   "url": "/data/roofs/-3_-5.gz",
+   "bytes": 1216,
+   "sha256": "2f8554ce635515440b1837caf03e1267d8e6c1ad5d97940fce387fd3a71243f2",
+   "role": "Roof and facade attributes and ridge geometry"
+  },
+  {
+   "url": "/data/roofs/-3_0.gz",
+   "bytes": 96265,
+   "sha256": "4d72db2e0b6fb114dae06594a780c3dec8a281be12868c9fc3763ab60010fa91",
+   "role": "Roof and facade attributes and ridge geometry"
+  },
+  {
+   "url": "/data/roofs/-3_1.gz",
+   "bytes": 41927,
+   "sha256": "8e0787c9273a052e9770e5e4d8e011fb40c61b7300508cd6c579c3e0d6f54c23",
+   "role": "Roof and facade attributes and ridge geometry"
+  },
+  {
+   "url": "/data/roofs/-3_2.gz",
+   "bytes": 46132,
+   "sha256": "dd85dce24cf1cdb8460c9c71c67aeebb09cde2336cd09023aad52600187f6acc",
+   "role": "Roof and facade attributes and ridge geometry"
+  },
+  {
+   "url": "/data/roofs/-3_3.gz",
+   "bytes": 15746,
+   "sha256": "f9514982ff4e7226086499ef6c9eafbdea2490bbdf80e6760932dc75a47a17c9",
+   "role": "Roof and facade attributes and ridge geometry"
+  },
+  {
+   "url": "/data/roofs/-3_4.gz",
+   "bytes": 2996,
+   "sha256": "bb09ccb7e12a9042c6f6dc4f5ccc15009a27bca042326fbb6f489626a9547e28",
+   "role": "Roof and facade attributes and ridge geometry"
+  },
+  {
+   "url": "/data/roofs/-3_5.gz",
+   "bytes": 363,
+   "sha256": "b999f4308a22da28e3cabc468099dce76d2e7256b20822851be86fbc5bfcb2ce",
+   "role": "Roof and facade attributes and ridge geometry"
+  },
+  {
+   "url": "/data/roofs/-3_6.gz",
+   "bytes": 404,
+   "sha256": "3cd4896079f10461aae9b8bf8d15f7dbcf02a484cdfc9568c86daa75415b0a0e",
+   "role": "Roof and facade attributes and ridge geometry"
+  },
+  {
+   "url": "/data/roofs/-3_7.gz",
+   "bytes": 157,
+   "sha256": "4466006cf6a32834f2d16170bc72b12b686038fc3a7c22be7cda5f03e20320ea",
+   "role": "Roof and facade attributes and ridge geometry"
+  },
+  {
+   "url": "/data/roofs/-4_-2.gz",
+   "bytes": 19170,
+   "sha256": "97a5618c5649739df29da56fcd5afa3a4a819a39a893c4a9a839f727c5f04529",
+   "role": "Roof and facade attributes and ridge geometry"
+  },
+  {
+   "url": "/data/roofs/-4_-3.gz",
+   "bytes": 88946,
+   "sha256": "6fa62019ae1f64461c928fe3c1562875d860cc786cf8f77b4ae112ea0b1ac75e",
+   "role": "Roof and facade attributes and ridge geometry"
+  },
+  {
+   "url": "/data/roofs/-4_0.gz",
+   "bytes": 23,
+   "sha256": "8e00403843cad49c0991fb46333209b8ce1327b22c59a18ad3e597d7926a990f",
+   "role": "Roof and facade attributes and ridge geometry"
+  },
+  {
+   "url": "/data/roofs/-4_1.gz",
+   "bytes": 1498,
+   "sha256": "5a16889e635406346cd99b9e608752c3d3c5f6e02332bc47ceeab6d32dc3672d",
+   "role": "Roof and facade attributes and ridge geometry"
+  },
+  {
+   "url": "/data/roofs/-4_2.gz",
+   "bytes": 428,
+   "sha256": "197d01c294896257fb320324039598ec1b44d449ca2ede86fd42120620382aa6",
+   "role": "Roof and facade attributes and ridge geometry"
+  },
+  {
+   "url": "/data/roofs/-4_3.gz",
+   "bytes": 283,
+   "sha256": "2223dc4560bcf91ed68e0891ffb4edf6407267d0678b6f6277907dfddff93b0b",
+   "role": "Roof and facade attributes and ridge geometry"
+  },
+  {
+   "url": "/data/roofs/-4_4.gz",
+   "bytes": 1064,
+   "sha256": "b16d42b6e520f44c717e181dfe3bc61a4b807b12a95380335a78917c5df16c53",
+   "role": "Roof and facade attributes and ridge geometry"
+  },
+  {
+   "url": "/data/roofs/-4_5.gz",
+   "bytes": 410,
+   "sha256": "20316a0b355383916fd06956198998de9b13d960678f892e69007749597cb5cd",
+   "role": "Roof and facade attributes and ridge geometry"
+  },
+  {
+   "url": "/data/roofs/-4_6.gz",
+   "bytes": 295,
+   "sha256": "24f8bb02bf2030159ed49ac1a92d284db7f38f2c0d4f853eb4e5c653af603dcf",
+   "role": "Roof and facade attributes and ridge geometry"
+  },
+  {
+   "url": "/data/roofs/-4_7.gz",
+   "bytes": 202,
+   "sha256": "a92cd5583ceec3662a8eceab90b65ed95879b5582e5e81dc20eba146bbbc8861",
+   "role": "Roof and facade attributes and ridge geometry"
+  },
+  {
+   "url": "/data/roofs/-5_-1.gz",
+   "bytes": 23,
+   "sha256": "8e00403843cad49c0991fb46333209b8ce1327b22c59a18ad3e597d7926a990f",
+   "role": "Roof and facade attributes and ridge geometry"
+  },
+  {
+   "url": "/data/roofs/-5_-2.gz",
+   "bytes": 23,
+   "sha256": "8e00403843cad49c0991fb46333209b8ce1327b22c59a18ad3e597d7926a990f",
+   "role": "Roof and facade attributes and ridge geometry"
+  },
+  {
+   "url": "/data/roofs/-5_0.gz",
+   "bytes": 34,
+   "sha256": "4779642eff0b5e5ee9ae12e95e05d97c2784d1ddb638466083416b5ae8dd4c0d",
+   "role": "Roof and facade attributes and ridge geometry"
+  },
+  {
+   "url": "/data/roofs/-5_1.gz",
+   "bytes": 815,
+   "sha256": "d0c25bd360fe95e6211aacd44a023f9d3acae0df8d501bc4eca12546ea83df2c",
+   "role": "Roof and facade attributes and ridge geometry"
+  },
+  {
+   "url": "/data/roofs/-5_2.gz",
+   "bytes": 40,
+   "sha256": "808e8e707f8fd88d18df3a04d43e433eead298a435fa2dbbb6679bb2a59fa394",
+   "role": "Roof and facade attributes and ridge geometry"
+  },
+  {
+   "url": "/data/roofs/-5_3.gz",
+   "bytes": 102,
+   "sha256": "1e9f6c3989c28b46af59d558c5e3beb4088377f896800427f94073f1a9cd381c",
+   "role": "Roof and facade attributes and ridge geometry"
+  },
+  {
+   "url": "/data/roofs/-5_4.gz",
+   "bytes": 104,
+   "sha256": "dbff8c54f10dc4eb28c92a41cdb1a222cb8cac46c2738743fa83cc2ec0b9662f",
+   "role": "Roof and facade attributes and ridge geometry"
+  },
+  {
+   "url": "/data/roofs/-5_5.gz",
+   "bytes": 725,
+   "sha256": "89b487f6a0e05e267d577f138002fe990eea61ad347a7e7c970e3188df4f4886",
+   "role": "Roof and facade attributes and ridge geometry"
+  },
+  {
+   "url": "/data/roofs/-5_6.gz",
+   "bytes": 45,
+   "sha256": "e1279a00925a47e6943bf721887660d321c2be68dd1bc0917edcddfca748f565",
+   "role": "Roof and facade attributes and ridge geometry"
+  },
+  {
+   "url": "/data/roofs/-5_7.gz",
+   "bytes": 23,
+   "sha256": "8e00403843cad49c0991fb46333209b8ce1327b22c59a18ad3e597d7926a990f",
+   "role": "Roof and facade attributes and ridge geometry"
+  },
+  {
+   "url": "/data/roofs/-6_-1.gz",
+   "bytes": 23,
+   "sha256": "8e00403843cad49c0991fb46333209b8ce1327b22c59a18ad3e597d7926a990f",
+   "role": "Roof and facade attributes and ridge geometry"
+  },
+  {
+   "url": "/data/roofs/-6_0.gz",
+   "bytes": 9104,
+   "sha256": "d3b65bd67f48b4b79d0eaa36fa4f3bbf6aa4b06e6ed895d0bca70dec121e1894",
+   "role": "Roof and facade attributes and ridge geometry"
+  },
+  {
+   "url": "/data/roofs/-6_1.gz",
+   "bytes": 23,
+   "sha256": "8e00403843cad49c0991fb46333209b8ce1327b22c59a18ad3e597d7926a990f",
+   "role": "Roof and facade attributes and ridge geometry"
+  },
+  {
+   "url": "/data/roofs/-6_2.gz",
+   "bytes": 23,
+   "sha256": "8e00403843cad49c0991fb46333209b8ce1327b22c59a18ad3e597d7926a990f",
+   "role": "Roof and facade attributes and ridge geometry"
+  },
+  {
+   "url": "/data/roofs/-6_3.gz",
+   "bytes": 23,
+   "sha256": "8e00403843cad49c0991fb46333209b8ce1327b22c59a18ad3e597d7926a990f",
+   "role": "Roof and facade attributes and ridge geometry"
+  },
+  {
+   "url": "/data/roofs/-6_4.gz",
+   "bytes": 23,
+   "sha256": "8e00403843cad49c0991fb46333209b8ce1327b22c59a18ad3e597d7926a990f",
+   "role": "Roof and facade attributes and ridge geometry"
+  },
+  {
+   "url": "/data/roofs/-6_5.gz",
+   "bytes": 23,
+   "sha256": "8e00403843cad49c0991fb46333209b8ce1327b22c59a18ad3e597d7926a990f",
+   "role": "Roof and facade attributes and ridge geometry"
+  },
+  {
+   "url": "/data/roofs/-6_6.gz",
+   "bytes": 23,
+   "sha256": "8e00403843cad49c0991fb46333209b8ce1327b22c59a18ad3e597d7926a990f",
+   "role": "Roof and facade attributes and ridge geometry"
+  },
+  {
+   "url": "/data/roofs/-6_7.gz",
+   "bytes": 23,
+   "sha256": "8e00403843cad49c0991fb46333209b8ce1327b22c59a18ad3e597d7926a990f",
+   "role": "Roof and facade attributes and ridge geometry"
+  },
+  {
+   "url": "/data/roofs/-6_8.gz",
+   "bytes": 23,
+   "sha256": "8e00403843cad49c0991fb46333209b8ce1327b22c59a18ad3e597d7926a990f",
+   "role": "Roof and facade attributes and ridge geometry"
+  },
+  {
+   "url": "/data/roofs/0_-1.gz",
+   "bytes": 114469,
+   "sha256": "52bb6bf4c82483b49654b1f846e5daa6208d3b71882713c2b49f0054c87f7761",
+   "role": "Roof and facade attributes and ridge geometry"
+  },
+  {
+   "url": "/data/roofs/0_-2.gz",
+   "bytes": 127835,
+   "sha256": "3d5771585da235f800bdc4aea2c0b20f5c7caa36f067a76f95c2d45a5329599a",
+   "role": "Roof and facade attributes and ridge geometry"
+  },
+  {
+   "url": "/data/roofs/0_-3.gz",
+   "bytes": 52182,
+   "sha256": "2e7b6081e5f3e6965e4d6ace68a812b73863dd8e023cb1e948bd4c4dae5a15a1",
+   "role": "Roof and facade attributes and ridge geometry"
+  },
+  {
+   "url": "/data/roofs/0_-4.gz",
+   "bytes": 152210,
+   "sha256": "5f5c52eeb57e0602650c964a2dc86f647f9303b59867fda7b7168b6248f33b4d",
+   "role": "Roof and facade attributes and ridge geometry"
+  },
+  {
+   "url": "/data/roofs/0_-5.gz",
+   "bytes": 146213,
+   "sha256": "454d038bb34b064f0dc36efb383cab1f144ee8dfc7a1c4bbd9307cb1d7d78fbc",
+   "role": "Roof and facade attributes and ridge geometry"
+  },
+  {
+   "url": "/data/roofs/0_-6.gz",
+   "bytes": 378,
+   "sha256": "0f8138b1ac927670d8c66bd569758e9271cc7fe26ac91d6f31b550841dbbff34",
+   "role": "Roof and facade attributes and ridge geometry"
+  },
+  {
+   "url": "/data/roofs/0_0.gz",
+   "bytes": 33353,
+   "sha256": "e985e4f1bc752f82c338125064970133b98a001e5d0add370405d2b8fbc7e216",
+   "role": "Roof and facade attributes and ridge geometry"
+  },
+  {
+   "url": "/data/roofs/0_1.gz",
+   "bytes": 167710,
+   "sha256": "ae7c2336a5ccf75e48a43c5ded30a2bad4b7a10398cb1a32b56a95bf0f52b0d8",
+   "role": "Roof and facade attributes and ridge geometry"
+  },
+  {
+   "url": "/data/roofs/0_2.gz",
+   "bytes": 51228,
+   "sha256": "1690e4471267f3146f70e24bff6ca496f9243eb3279190b2b3582c47d616b317",
+   "role": "Roof and facade attributes and ridge geometry"
+  },
+  {
+   "url": "/data/roofs/0_3.gz",
+   "bytes": 33032,
+   "sha256": "73947b94893284b4f9807eb2fea46aae9a75840f3e5b6b50642aac67fa7595a7",
+   "role": "Roof and facade attributes and ridge geometry"
+  },
+  {
+   "url": "/data/roofs/0_4.gz",
+   "bytes": 150359,
+   "sha256": "dfa67ea125c67aa5ee3c8a799025a989acb1611870b6c4d9a53325c234d2c182",
+   "role": "Roof and facade attributes and ridge geometry"
+  },
+  {
+   "url": "/data/roofs/0_5.gz",
+   "bytes": 63585,
+   "sha256": "5d55949d37b2097ed35a2d262bad320acb42dbdd45e66ca5bd59a730fa216068",
+   "role": "Roof and facade attributes and ridge geometry"
+  },
+  {
+   "url": "/data/roofs/0_6.gz",
+   "bytes": 21518,
+   "sha256": "c4ca66da6d7c73b078696157badd6ded723b4dea8535d7bdc8e75a1c763669f1",
+   "role": "Roof and facade attributes and ridge geometry"
+  },
+  {
+   "url": "/data/roofs/1_-1.gz",
+   "bytes": 203233,
+   "sha256": "e25f23d19abda45e25b62fcb64d58e90729e5d2c7c92544bf7e95629b6bed44f",
+   "role": "Roof and facade attributes and ridge geometry"
+  },
+  {
+   "url": "/data/roofs/1_-2.gz",
+   "bytes": 171441,
+   "sha256": "8302f369226d10858d6d959f5ff829a4695325b52542e0723f37298d64c1a233",
+   "role": "Roof and facade attributes and ridge geometry"
+  },
+  {
+   "url": "/data/roofs/1_-3.gz",
+   "bytes": 35986,
+   "sha256": "1b6090200613c99994148b215758ab55b72096a27d8759d1ed9e898f75cb2e6d",
+   "role": "Roof and facade attributes and ridge geometry"
+  },
+  {
+   "url": "/data/roofs/1_-4.gz",
+   "bytes": 137962,
+   "sha256": "26b79dab10f2f8eed6cf3111203f3f96cbbdaaaaba8e95cc8b4120777fc5cde4",
+   "role": "Roof and facade attributes and ridge geometry"
+  },
+  {
+   "url": "/data/roofs/1_-5.gz",
+   "bytes": 267039,
+   "sha256": "a063ecec27cd6b486a1cd650186a90b28dce982f43bd1ad19b7be8c536b5836c",
+   "role": "Roof and facade attributes and ridge geometry"
+  },
+  {
+   "url": "/data/roofs/1_0.gz",
+   "bytes": 107187,
+   "sha256": "334f8f2bfbb1a08adb857fc904ac0b86ef826f20cc6c60640aaf4a7eca7335b3",
+   "role": "Roof and facade attributes and ridge geometry"
+  },
+  {
+   "url": "/data/roofs/1_1.gz",
+   "bytes": 146346,
+   "sha256": "0389b0049c63e600279dc24275dc1a520dff323085fb1b43c91d31432255d1c4",
+   "role": "Roof and facade attributes and ridge geometry"
+  },
+  {
+   "url": "/data/roofs/1_2.gz",
+   "bytes": 16743,
+   "sha256": "140c64e97c9d5df4554e276e1bf317d8f6a44978a340522fb77fe225dffc449c",
+   "role": "Roof and facade attributes and ridge geometry"
+  },
+  {
+   "url": "/data/roofs/1_3.gz",
+   "bytes": 2400,
+   "sha256": "637d0e4556cccb5a2b73d370d39840d778d7817b93b27d6c6899eb22aa5e807a",
+   "role": "Roof and facade attributes and ridge geometry"
+  },
+  {
+   "url": "/data/roofs/1_4.gz",
+   "bytes": 3537,
+   "sha256": "9b9c94b81d8140f13a36998c83c46e985dcc51c5f1c73853797fa70958b70ba6",
+   "role": "Roof and facade attributes and ridge geometry"
+  },
+  {
+   "url": "/data/roofs/1_7.gz",
+   "bytes": 23,
+   "sha256": "8e00403843cad49c0991fb46333209b8ce1327b22c59a18ad3e597d7926a990f",
+   "role": "Roof and facade attributes and ridge geometry"
+  },
+  {
+   "url": "/data/roofs/2_-1.gz",
+   "bytes": 198,
+   "sha256": "aed815177cedb316aa6361f26e9cb66804dd8b014eccd9ae10e501d0b7ea7f9d",
+   "role": "Roof and facade attributes and ridge geometry"
+  },
+  {
+   "url": "/data/roofs/2_-2.gz",
+   "bytes": 23,
+   "sha256": "8e00403843cad49c0991fb46333209b8ce1327b22c59a18ad3e597d7926a990f",
+   "role": "Roof and facade attributes and ridge geometry"
+  },
+  {
+   "url": "/data/roofs/2_-3.gz",
+   "bytes": 367,
+   "sha256": "c22ab15470bd6005e1eb2557588b30e2dfd888e28b7ff56e60b37c344e9f425a",
+   "role": "Roof and facade attributes and ridge geometry"
+  },
+  {
+   "url": "/data/roofs/2_0.gz",
+   "bytes": 6657,
+   "sha256": "99701b1b5a2e6550e9ecea7b7527fe3bec281b06725544eb16d0f86b695f7385",
+   "role": "Roof and facade attributes and ridge geometry"
+  },
+  {
+   "url": "/data/roofs/2_1.gz",
+   "bytes": 4652,
+   "sha256": "8acfd5b69317098650b16405652f660e213498f123f46264010d514e4a30dc0e",
+   "role": "Roof and facade attributes and ridge geometry"
+  },
+  {
+   "url": "/data/roofs/2_2.gz",
+   "bytes": 261,
+   "sha256": "8d4701ffc2584957343df2daca2719f0f7640f58b1734cb1cd976316cfa5f368",
+   "role": "Roof and facade attributes and ridge geometry"
+  },
+  {
+   "url": "/data/roofs/2_3.gz",
+   "bytes": 35,
+   "sha256": "1bedd4d740cc540b35b4b0c4e29be9b59243020eefa864ac091262119bef1228",
+   "role": "Roof and facade attributes and ridge geometry"
+  },
+  {
+   "url": "/data/roofs/3_-2.gz",
+   "bytes": 23,
+   "sha256": "8e00403843cad49c0991fb46333209b8ce1327b22c59a18ad3e597d7926a990f",
+   "role": "Roof and facade attributes and ridge geometry"
+  },
+  {
+   "url": "/data/roofs/3_0.gz",
+   "bytes": 173,
+   "sha256": "50a9c35f8b0fed2931694db4c4cf40636cf731706201dc414aa9a181cf365f38",
+   "role": "Roof and facade attributes and ridge geometry"
+  },
+  {
+   "url": "/data/roofs/3_1.gz",
+   "bytes": 37,
+   "sha256": "1f41f60ed6a02e79278b1f3d2d5f3097e69b5e2f24aee1938c15bfbf6fec3054",
+   "role": "Roof and facade attributes and ridge geometry"
+  },
+  {
+   "url": "/data/roofs/3_2.gz",
+   "bytes": 6324,
+   "sha256": "bd48f9c53bd597b529871d24912266bf294c1055459e20a1ef8db3582db147b9",
+   "role": "Roof and facade attributes and ridge geometry"
+  },
+  {
+   "url": "/data/roofs/4_-1.gz",
+   "bytes": 23,
+   "sha256": "8e00403843cad49c0991fb46333209b8ce1327b22c59a18ad3e597d7926a990f",
+   "role": "Roof and facade attributes and ridge geometry"
+  },
+  {
+   "url": "/data/roofs/4_0.gz",
+   "bytes": 23,
+   "sha256": "8e00403843cad49c0991fb46333209b8ce1327b22c59a18ad3e597d7926a990f",
+   "role": "Roof and facade attributes and ridge geometry"
+  },
+  {
+   "url": "/data/roofs/4_1.gz",
+   "bytes": 23,
+   "sha256": "8e00403843cad49c0991fb46333209b8ce1327b22c59a18ad3e597d7926a990f",
+   "role": "Roof and facade attributes and ridge geometry"
+  },
+  {
+   "url": "/data/roofs/5_-1.gz",
+   "bytes": 23,
+   "sha256": "8e00403843cad49c0991fb46333209b8ce1327b22c59a18ad3e597d7926a990f",
+   "role": "Roof and facade attributes and ridge geometry"
+  },
+  {
+   "url": "/data/roofs/5_0.gz",
+   "bytes": 23,
+   "sha256": "8e00403843cad49c0991fb46333209b8ce1327b22c59a18ad3e597d7926a990f",
+   "role": "Roof and facade attributes and ridge geometry"
+  },
+  {
+   "url": "/data/roofs/6_1.gz",
+   "bytes": 23,
+   "sha256": "8e00403843cad49c0991fb46333209b8ce1327b22c59a18ad3e597d7926a990f",
+   "role": "Roof and facade attributes and ridge geometry"
+  },
+  {
+   "url": "/data/streets.json",
+   "bytes": 5079,
+   "sha256": "d501ad4f6f4933a4d73e9b2bfb631aa21e20e56590adfd5cfc4d799c00dd1801",
+   "role": "streets layer or register"
+  },
+  {
+   "url": "/data/streets/-1_-1.gz",
+   "bytes": 76168,
+   "sha256": "457701f4f8435f2d035db29ad1de7dea3085d4ee5a05119131323af2d6d6cf14",
+   "role": "Road polygons by tile"
+  },
+  {
+   "url": "/data/streets/-1_-2.gz",
+   "bytes": 256461,
+   "sha256": "aa66f67d3c2ee10852832c06ef990b0e69badcce75031c2872a8652ca7ffbf41",
+   "role": "Road polygons by tile"
+  },
+  {
+   "url": "/data/streets/-1_-3.gz",
+   "bytes": 195687,
+   "sha256": "4b23fbe020b1143c467953d427096f2855c15c24427e924824ac33c5a01687be",
+   "role": "Road polygons by tile"
+  },
+  {
+   "url": "/data/streets/-1_-4.gz",
+   "bytes": 163633,
+   "sha256": "d5aeb017ff626cc98fd2b47967b0c84404284f88d4842ccc6e97ae62cf5c5e85",
+   "role": "Road polygons by tile"
+  },
+  {
+   "url": "/data/streets/-1_-5.gz",
+   "bytes": 119132,
+   "sha256": "bf77eb33832a6eebd62bc9d58498bd359d7f4155a93284b2ac8fadd5cc204a62",
+   "role": "Road polygons by tile"
+  },
+  {
+   "url": "/data/streets/-1_-6.gz",
+   "bytes": 3262,
+   "sha256": "253e1fbc78c3fc1b2362c9e5be4ac70476c4d2a52f2bb0c755da9fb722df84d3",
+   "role": "Road polygons by tile"
+  },
+  {
+   "url": "/data/streets/-1_0.gz",
+   "bytes": 84441,
+   "sha256": "bb47958cb744d79796bbca26841abd630841b51d08ec72cf86bc2597c21cf25e",
+   "role": "Road polygons by tile"
+  },
+  {
+   "url": "/data/streets/-1_1.gz",
+   "bytes": 224228,
+   "sha256": "ec5dd1d86dad76cdcacddd0c5f68338b3918601293b7491e73d80831728966f0",
+   "role": "Road polygons by tile"
+  },
+  {
+   "url": "/data/streets/-1_2.gz",
+   "bytes": 350956,
+   "sha256": "11ec34aadd3b71aa769f84175143e7bae354717729fd9e203f0d700b9d3e6dfe",
+   "role": "Road polygons by tile"
+  },
+  {
+   "url": "/data/streets/-1_3.gz",
+   "bytes": 183886,
+   "sha256": "82c1a78196a24295a597e4038fc039b891d7e95174d19e0b47eb733c034bf8e7",
+   "role": "Road polygons by tile"
+  },
+  {
+   "url": "/data/streets/-1_4.gz",
+   "bytes": 303964,
+   "sha256": "c734fc1c36c90f39e00539969aac698f0e6c0cfd4ec522815f25498f5f2928a8",
+   "role": "Road polygons by tile"
+  },
+  {
+   "url": "/data/streets/-1_5.gz",
+   "bytes": 222924,
+   "sha256": "57eb0eb458f52a58eeaadb7ac067f9ac7a00fd1a5182b473e9cbaf354a170317",
+   "role": "Road polygons by tile"
+  },
+  {
+   "url": "/data/streets/-1_6.gz",
+   "bytes": 250166,
+   "sha256": "2be7a5d3399d7185203539ba3e6764be6cd9abc0cd52ebb7bf45ef01377ad595",
+   "role": "Road polygons by tile"
+  },
+  {
+   "url": "/data/streets/-1_7.gz",
+   "bytes": 9288,
+   "sha256": "52be5c3d2fb1f8a07fed8cb1286d54945d3cb1223d23473e16c90f224d790782",
+   "role": "Road polygons by tile"
+  },
+  {
+   "url": "/data/streets/-2_-1.gz",
+   "bytes": 107218,
+   "sha256": "e8513925db43b757b2fb222e46f78a0bcc4094eef0c3e21d261eef3ce8eecd7e",
+   "role": "Road polygons by tile"
+  },
+  {
+   "url": "/data/streets/-2_-2.gz",
+   "bytes": 322865,
+   "sha256": "f7a54b9811e026b26eb6bd1bf7814959803dc6677280894e0e65e9c01bcfab3b",
+   "role": "Road polygons by tile"
+  },
+  {
+   "url": "/data/streets/-2_-3.gz",
+   "bytes": 258109,
+   "sha256": "f0b5f98619c306c84826408829fd103610799ac75cc577f61f42a4472c58e00e",
+   "role": "Road polygons by tile"
+  },
+  {
+   "url": "/data/streets/-2_-4.gz",
+   "bytes": 111450,
+   "sha256": "a2d12fa9303f4e1071a92f6865682604f0d0d124d64cdfd7ff21b1430d38adab",
+   "role": "Road polygons by tile"
+  },
+  {
+   "url": "/data/streets/-2_-5.gz",
+   "bytes": 12327,
+   "sha256": "7e5a3cd7cb61ef1ba27d51370cc65ee13bbc4c5ac9835f04574515e4a2787855",
+   "role": "Road polygons by tile"
+  },
+  {
+   "url": "/data/streets/-2_0.gz",
+   "bytes": 27252,
+   "sha256": "3cc4d602a6a1ad6a5f5fc5ed9941c21ec426c01da1b88823b6268c3a8b199b03",
+   "role": "Road polygons by tile"
+  },
+  {
+   "url": "/data/streets/-2_1.gz",
+   "bytes": 189390,
+   "sha256": "a42e08cfc0befb60f459b8e91d7f3bda6ceb3746943bf60cac8a03cc88629639",
+   "role": "Road polygons by tile"
+  },
+  {
+   "url": "/data/streets/-2_2.gz",
+   "bytes": 237436,
+   "sha256": "f05d83879028acc76f729e7cc7e9c702ae563ae905baf85fd111b710848b339b",
+   "role": "Road polygons by tile"
+  },
+  {
+   "url": "/data/streets/-2_3.gz",
+   "bytes": 204469,
+   "sha256": "c056d90b376f5f95173d1537aa0e62cd6528bbb6b7f9f294842ff07698c581c5",
+   "role": "Road polygons by tile"
+  },
+  {
+   "url": "/data/streets/-2_4.gz",
+   "bytes": 104750,
+   "sha256": "584cf7df692d0876b95350ed178f0950cf37e2cf6d7f6a16093ecd96840e21e3",
+   "role": "Road polygons by tile"
+  },
+  {
+   "url": "/data/streets/-2_5.gz",
+   "bytes": 43514,
+   "sha256": "6a6b71085d96029335e1071c58878f7b9678dcb2a3d901b148dc5c4823e6b6e8",
+   "role": "Road polygons by tile"
+  },
+  {
+   "url": "/data/streets/-2_6.gz",
+   "bytes": 5292,
+   "sha256": "68def770cdd9e8edeaa464365e2bf69545a209759374f56a2aa438398c7bcc44",
+   "role": "Road polygons by tile"
+  },
+  {
+   "url": "/data/streets/-2_7.gz",
+   "bytes": 6220,
+   "sha256": "610002d707c4d1e1305555f166565ac5b223dc9628d794bbadc56c24a41515db",
+   "role": "Road polygons by tile"
+  },
+  {
+   "url": "/data/streets/-2_8.gz",
+   "bytes": 959,
+   "sha256": "6c607d0ff2377e9e90fb1056a55364d1d80889a8b9c1f47be486f59cd97c4b0a",
+   "role": "Road polygons by tile"
+  },
+  {
+   "url": "/data/streets/-3_-1.gz",
+   "bytes": 29063,
+   "sha256": "cce978fa0101258f86c1ab62a93ee794af777a8e9d57dda86227a9aeb16fa084",
+   "role": "Road polygons by tile"
+  },
+  {
+   "url": "/data/streets/-3_-2.gz",
+   "bytes": 92678,
+   "sha256": "b098a9156057662e93d931609873f706318b392610bd410f234996acbf53763d",
+   "role": "Road polygons by tile"
+  },
+  {
+   "url": "/data/streets/-3_-3.gz",
+   "bytes": 273758,
+   "sha256": "3dc93ad0794f4646134285d7758bd309fb19ced3038bff317d798afce7d4740c",
+   "role": "Road polygons by tile"
+  },
+  {
+   "url": "/data/streets/-3_-4.gz",
+   "bytes": 145703,
+   "sha256": "74da76ed9c117b25233dc38c27c045c9ce763fc10d7f7e4e3634185c981553f6",
+   "role": "Road polygons by tile"
+  },
+  {
+   "url": "/data/streets/-3_0.gz",
+   "bytes": 127075,
+   "sha256": "d98249d4e93e113e849deabdb8561cc74369c4cc46c5509bde8ef77e09f248d1",
+   "role": "Road polygons by tile"
+  },
+  {
+   "url": "/data/streets/-3_1.gz",
+   "bytes": 125168,
+   "sha256": "e76a202200cd3927f6bce3ec33c632f5aaef00ca24a30051975a87d85e581393",
+   "role": "Road polygons by tile"
+  },
+  {
+   "url": "/data/streets/-3_2.gz",
+   "bytes": 67342,
+   "sha256": "2a6d5709a2ee317a7b8f3fa0343aad81ff211045a202f9596be7247ef175da17",
+   "role": "Road polygons by tile"
+  },
+  {
+   "url": "/data/streets/-3_3.gz",
+   "bytes": 18250,
+   "sha256": "d33b37607def3741458d2bda919c3c1afae10a544ae78f0dc1b50299cee92269",
+   "role": "Road polygons by tile"
+  },
+  {
+   "url": "/data/streets/-3_4.gz",
+   "bytes": 5796,
+   "sha256": "3b354f4854e504ec7f94191f3f1b93a4ad6b002626975fd735ddbb01b8f2c28c",
+   "role": "Road polygons by tile"
+  },
+  {
+   "url": "/data/streets/-3_5.gz",
+   "bytes": 5865,
+   "sha256": "1131ea0fe3338d4b1d288eedae2748e821377b747779246db2221e6176d38cfb",
+   "role": "Road polygons by tile"
+  },
+  {
+   "url": "/data/streets/-3_6.gz",
+   "bytes": 7915,
+   "sha256": "affeb52b7465fb6763dec8eabb0985d0072b0584dd38536152afbe8c01dd5127",
+   "role": "Road polygons by tile"
+  },
+  {
+   "url": "/data/streets/-3_7.gz",
+   "bytes": 6067,
+   "sha256": "ee371d89ccb3ea245d7d60025ca4734aed906fb264ce9cb0c2b452cb4601a5a3",
+   "role": "Road polygons by tile"
+  },
+  {
+   "url": "/data/streets/-4_-1.gz",
+   "bytes": 2836,
+   "sha256": "e630d270ccdcb2a88f490b6b1004b6a2775648c3e93b75a5377c5cc450638823",
+   "role": "Road polygons by tile"
+  },
+  {
+   "url": "/data/streets/-4_-2.gz",
+   "bytes": 25796,
+   "sha256": "58c5793b0447a2427bce0ad7f6bfc08a3c884b4402a09e549927d8f3633bb85c",
+   "role": "Road polygons by tile"
+  },
+  {
+   "url": "/data/streets/-4_-3.gz",
+   "bytes": 96829,
+   "sha256": "fdd835da202a5797cbe079dae0516951c2a7e6286e58c9c50a4e200c398413c2",
+   "role": "Road polygons by tile"
+  },
+  {
+   "url": "/data/streets/-4_0.gz",
+   "bytes": 4969,
+   "sha256": "52152757452bed0a35c32aad4295933a831d3d79e200d0bc99997385b04dd258",
+   "role": "Road polygons by tile"
+  },
+  {
+   "url": "/data/streets/-4_1.gz",
+   "bytes": 7652,
+   "sha256": "e2df30de90413b63866a3e8206448060102659b516f9bc09076f2bbe1a8792c5",
+   "role": "Road polygons by tile"
+  },
+  {
+   "url": "/data/streets/-4_4.gz",
+   "bytes": 2359,
+   "sha256": "1f9cd6106eac80cebedf4a80d109f86246fea36de1c22808c967be33684c3e05",
+   "role": "Road polygons by tile"
+  },
+  {
+   "url": "/data/streets/-4_5.gz",
+   "bytes": 1492,
+   "sha256": "7c5b79b248fb0f787208d7c5c02308a6911b6d521525a3012eb5086f5c7b863f",
+   "role": "Road polygons by tile"
+  },
+  {
+   "url": "/data/streets/-4_6.gz",
+   "bytes": 4387,
+   "sha256": "36f4d5771cb96c95b5ed360a778c9fc488f197e70927c718391806aa1285c339",
+   "role": "Road polygons by tile"
+  },
+  {
+   "url": "/data/streets/-4_7.gz",
+   "bytes": 5848,
+   "sha256": "7a41e3be3fd9a7a056f94eda1d37a17f24defd7c134873200ecc5309e46365b6",
+   "role": "Road polygons by tile"
+  },
+  {
+   "url": "/data/streets/-5_-1.gz",
+   "bytes": 2875,
+   "sha256": "2359a5a2fa791c12b59e9c3420f647e16d598a681cd0b960e9048abeed5c1375",
+   "role": "Road polygons by tile"
+  },
+  {
+   "url": "/data/streets/-5_-2.gz",
+   "bytes": 11256,
+   "sha256": "1b33c6e772491e16c7e14a4c1fb093b8c6dd4bc50b1cf49927a8961574da7624",
+   "role": "Road polygons by tile"
+  },
+  {
+   "url": "/data/streets/-5_0.gz",
+   "bytes": 4604,
+   "sha256": "14afaaf5b2df73103707e07edfd290fbb69b206f41a207aa430526cf29c54961",
+   "role": "Road polygons by tile"
+  },
+  {
+   "url": "/data/streets/-5_1.gz",
+   "bytes": 15097,
+   "sha256": "5acc69d9014eb0629d5b1a601357eaf83419fa45dd8e9e3c247ace4a061b7ecd",
+   "role": "Road polygons by tile"
+  },
+  {
+   "url": "/data/streets/-5_2.gz",
+   "bytes": 6294,
+   "sha256": "603a1b206a0f0940e782501475e1045f36b47e97da421c2a89f63fc2f28faae0",
+   "role": "Road polygons by tile"
+  },
+  {
+   "url": "/data/streets/-5_3.gz",
+   "bytes": 5176,
+   "sha256": "ec8784eeda29617cd120fdfd649238af63edc8fc60a88768728c3d27a8927988",
+   "role": "Road polygons by tile"
+  },
+  {
+   "url": "/data/streets/-5_4.gz",
+   "bytes": 9321,
+   "sha256": "1677dbf4e03e782cacd3f36fedf36c68e45e953d3a12434477ba36a32e69ccda",
+   "role": "Road polygons by tile"
+  },
+  {
+   "url": "/data/streets/-5_5.gz",
+   "bytes": 9756,
+   "sha256": "4bd7da8ed5d4543e32eb2cc5ebf7b65cff407ea2c62cefdf9c8359e620908769",
+   "role": "Road polygons by tile"
+  },
+  {
+   "url": "/data/streets/-5_6.gz",
+   "bytes": 5999,
+   "sha256": "19d1def1eb59b3725831f2d9ab181b05376f20c2c95964ac71ea180afc4690c9",
+   "role": "Road polygons by tile"
+  },
+  {
+   "url": "/data/streets/-5_7.gz",
+   "bytes": 1026,
+   "sha256": "3c1fbdf0d3c0724f7a7b41f3ef7f5f898f17dfd123ff8907a2796282118f137c",
+   "role": "Road polygons by tile"
+  },
+  {
+   "url": "/data/streets/-6_-1.gz",
+   "bytes": 4079,
+   "sha256": "ad455dde3fc123da6872bad3d9ebc62692dfed8f7ea28ddc41554d7a296248c8",
+   "role": "Road polygons by tile"
+  },
+  {
+   "url": "/data/streets/-6_-2.gz",
+   "bytes": 508,
+   "sha256": "5925c6ea2eca9f1ae71f682ad00338ce7effe669f145a5a5f3e1d3d913ab2bf7",
+   "role": "Road polygons by tile"
+  },
+  {
+   "url": "/data/streets/-6_0.gz",
+   "bytes": 8891,
+   "sha256": "906ddc07392978e69aa505fbfefed102fd1af84c8f901b3935a0fb5ddc1dec62",
+   "role": "Road polygons by tile"
+  },
+  {
+   "url": "/data/streets/-6_1.gz",
+   "bytes": 2986,
+   "sha256": "61466500497a6d16b0ecbef7b4af99f43c4ccc7c78e525f18fa497227fe0331f",
+   "role": "Road polygons by tile"
+  },
+  {
+   "url": "/data/streets/-6_2.gz",
+   "bytes": 3673,
+   "sha256": "ef6455234e9bce404217664e1ea4aefb0ef1ef0359c3421bbec04750527d6e36",
+   "role": "Road polygons by tile"
+  },
+  {
+   "url": "/data/streets/-6_3.gz",
+   "bytes": 5501,
+   "sha256": "b483658a492bb1d3352e0dae3f2885e8b40f00f2d7e9ed1d004a820917206d08",
+   "role": "Road polygons by tile"
+  },
+  {
+   "url": "/data/streets/-6_4.gz",
+   "bytes": 6674,
+   "sha256": "106f8314975a515f86ad7b53df7765436a7f07f15bea56b035e4193e0c52c186",
+   "role": "Road polygons by tile"
+  },
+  {
+   "url": "/data/streets/-6_5.gz",
+   "bytes": 3261,
+   "sha256": "17a8535bd5af053e049207df7d965ad9f8d6b1e63d62fb1b4b7bade3b7240f43",
+   "role": "Road polygons by tile"
+  },
+  {
+   "url": "/data/streets/-6_6.gz",
+   "bytes": 2769,
+   "sha256": "6d89bb9b328453441e7b0dda9c9e1fdfb58a1ebe6c99e2ed58074132247caaa4",
+   "role": "Road polygons by tile"
+  },
+  {
+   "url": "/data/streets/-6_7.gz",
+   "bytes": 6916,
+   "sha256": "80af06bb78c727b420edbd82fd3617e9e126b614a05578252051b0c61621468d",
+   "role": "Road polygons by tile"
+  },
+  {
+   "url": "/data/streets/-6_8.gz",
+   "bytes": 257,
+   "sha256": "6d8c0bd9c0b1c51054494c060d4640fce6d5ef0fc0684c6297a45f499155856c",
+   "role": "Road polygons by tile"
+  },
+  {
+   "url": "/data/streets/0_-1.gz",
+   "bytes": 281114,
+   "sha256": "64583e87c5fe83a776bda63e9ca734d6904e6fcb689aa1fd39fdb52dc600f451",
+   "role": "Road polygons by tile"
+  },
+  {
+   "url": "/data/streets/0_-2.gz",
+   "bytes": 174405,
+   "sha256": "ebdbe21a58609cd727667a12fe1312dfbed6f906c4b289743b5b8c1d0c938b49",
+   "role": "Road polygons by tile"
+  },
+  {
+   "url": "/data/streets/0_-3.gz",
+   "bytes": 142591,
+   "sha256": "a3bb0c5c5d1d9cba1d24d11ef818bf3cccbbd4f367939b9dd220d6e2e40573e6",
+   "role": "Road polygons by tile"
+  },
+  {
+   "url": "/data/streets/0_-4.gz",
+   "bytes": 340352,
+   "sha256": "f798264cfb6fbacabb685369c0842b72f8babea6acf454acedd1a73fb719746b",
+   "role": "Road polygons by tile"
+  },
+  {
+   "url": "/data/streets/0_-5.gz",
+   "bytes": 364731,
+   "sha256": "da3854c91eac32baf3fa712c85c7145cfcb73538897f3be86c1cc7ab4371b38e",
+   "role": "Road polygons by tile"
+  },
+  {
+   "url": "/data/streets/0_-6.gz",
+   "bytes": 14264,
+   "sha256": "e4d92246d1a23cb2d89889553492025c0fc059c40dffe8ec033a174646c5863f",
+   "role": "Road polygons by tile"
+  },
+  {
+   "url": "/data/streets/0_0.gz",
+   "bytes": 160798,
+   "sha256": "25c381e1648e3605689bad038addd4d57cfbc5ee3ca8a10561c87edc800f9f33",
+   "role": "Road polygons by tile"
+  },
+  {
+   "url": "/data/streets/0_1.gz",
+   "bytes": 213209,
+   "sha256": "131bb6fc5ff187012ba4f1475b4208c2cdb67a74fdaf0a957fb7aee492554751",
+   "role": "Road polygons by tile"
+  },
+  {
+   "url": "/data/streets/0_2.gz",
+   "bytes": 112520,
+   "sha256": "0ea26bf9028a69e6f54358cbf35eeb4d89c2699c0c85c3108eec769b838d5e76",
+   "role": "Road polygons by tile"
+  },
+  {
+   "url": "/data/streets/0_3.gz",
+   "bytes": 66421,
+   "sha256": "4093057ebea748b7f786e1a6acdcc37742e27cba844f02fca6842083bd3f9f42",
+   "role": "Road polygons by tile"
+  },
+  {
+   "url": "/data/streets/0_4.gz",
+   "bytes": 183207,
+   "sha256": "da289d9060c872f54ff0b899660fbf274be452175f4fd17d82e5e476e1f1a3a3",
+   "role": "Road polygons by tile"
+  },
+  {
+   "url": "/data/streets/0_5.gz",
+   "bytes": 167300,
+   "sha256": "2e31417fd048ec72bea5e045fb6022a9cedfee24ea242e38ed0a3b1932d0d91f",
+   "role": "Road polygons by tile"
+  },
+  {
+   "url": "/data/streets/0_6.gz",
+   "bytes": 32048,
+   "sha256": "1f678dc39a0b630b54b9f66251b3f09bc99b68b4e9fd60917d472a5b3c68ac47",
+   "role": "Road polygons by tile"
+  },
+  {
+   "url": "/data/streets/0_7.gz",
+   "bytes": 315,
+   "sha256": "7309c5e7e1a7ab9ce691cc41599ad8e40c03e82713296a0a6f76f8d02d1be8e1",
+   "role": "Road polygons by tile"
+  },
+  {
+   "url": "/data/streets/1_-1.gz",
+   "bytes": 126638,
+   "sha256": "23a002507a3653f03dbb0d48dce8c07cacdf7a0a7bab67271787a076e38ffba2",
+   "role": "Road polygons by tile"
+  },
+  {
+   "url": "/data/streets/1_-2.gz",
+   "bytes": 231387,
+   "sha256": "e0ff21b14e4731814c55b86a38097c6fd233552ae4b25962c17e585fe086423d",
+   "role": "Road polygons by tile"
+  },
+  {
+   "url": "/data/streets/1_-3.gz",
+   "bytes": 157657,
+   "sha256": "428dbb0ecf5c57c528a75df67b7f3b43aa03111266d21f5f6177b24b5b71f74c",
+   "role": "Road polygons by tile"
+  },
+  {
+   "url": "/data/streets/1_-4.gz",
+   "bytes": 279628,
+   "sha256": "745b1098947dad8835be6ac9c19fdae80f601d502551d9d303403c2c3fb4e6e8",
+   "role": "Road polygons by tile"
+  },
+  {
+   "url": "/data/streets/1_-5.gz",
+   "bytes": 147520,
+   "sha256": "8573144672f6eb4b55603bd0429d1be5eeeed4a3c76bf3bfffce91737727aa13",
+   "role": "Road polygons by tile"
+  },
+  {
+   "url": "/data/streets/1_0.gz",
+   "bytes": 166943,
+   "sha256": "bc7b21521fb2c1e55f1de40625b5c5b4fe117bc58696735c51613267af54ddff",
+   "role": "Road polygons by tile"
+  },
+  {
+   "url": "/data/streets/1_1.gz",
+   "bytes": 204745,
+   "sha256": "3c471e7251f76cb4ccf230cf60403c9d6ad3649edb3e8257cb13943a83a11b6d",
+   "role": "Road polygons by tile"
+  },
+  {
+   "url": "/data/streets/1_2.gz",
+   "bytes": 55036,
+   "sha256": "b9b425f41ff5ad0673c238bd2259393c3ff7d522c2241f781a46cafcc73d46c6",
+   "role": "Road polygons by tile"
+  },
+  {
+   "url": "/data/streets/1_3.gz",
+   "bytes": 26627,
+   "sha256": "b49ef7de11f95b741be1530275c10473af6f01c22d262298141e1c00184cffa5",
+   "role": "Road polygons by tile"
+  },
+  {
+   "url": "/data/streets/1_4.gz",
+   "bytes": 40899,
+   "sha256": "1c531b224abe9f6cdc4de606e4344d83145a0f3295331d5583a1c4415eba895a",
+   "role": "Road polygons by tile"
+  },
+  {
+   "url": "/data/streets/1_5.gz",
+   "bytes": 697,
+   "sha256": "2f74ab16a1e2dbd171966bb31a3410e516e85fa63bbd95255ebb744e2abb569f",
+   "role": "Road polygons by tile"
+  },
+  {
+   "url": "/data/streets/1_7.gz",
+   "bytes": 3753,
+   "sha256": "1cc9d79a5d2fe18e5f85036a085803da010942b6e0f9e6438c2540c8698ccd7a",
+   "role": "Road polygons by tile"
+  },
+  {
+   "url": "/data/streets/2_-1.gz",
+   "bytes": 10245,
+   "sha256": "82c8f6c7c3265bad8d9bd3f72a8a40218cfe90492c49aa5f8e4f0d857bfa5e6e",
+   "role": "Road polygons by tile"
+  },
+  {
+   "url": "/data/streets/2_-2.gz",
+   "bytes": 26597,
+   "sha256": "72e0a39d0bdd68d1bb464d9faf336c8b21c895b0f625a5fc4c9da253bf3deae9",
+   "role": "Road polygons by tile"
+  },
+  {
+   "url": "/data/streets/2_-3.gz",
+   "bytes": 27941,
+   "sha256": "ec391ebb32304a9dec6b8a763ffea4c373a35edbc43133912827350a77d22fd1",
+   "role": "Road polygons by tile"
+  },
+  {
+   "url": "/data/streets/2_0.gz",
+   "bytes": 72010,
+   "sha256": "51a5c8a8706e80e908d25ea6fdcaf52ab6661d655db294f8151befec9c30537c",
+   "role": "Road polygons by tile"
+  },
+  {
+   "url": "/data/streets/2_1.gz",
+   "bytes": 61608,
+   "sha256": "0411be9b11a87e651644192edf3d1fd15376075f69469cfacfb35e3b1956e892",
+   "role": "Road polygons by tile"
+  },
+  {
+   "url": "/data/streets/2_2.gz",
+   "bytes": 28932,
+   "sha256": "44c2b917eb083e7912e7e689def5973db822870660ecc219dc2442c024643bbe",
+   "role": "Road polygons by tile"
+  },
+  {
+   "url": "/data/streets/2_3.gz",
+   "bytes": 2549,
+   "sha256": "ef9f496fdfb649ee75753aa17be91d01a7a477191f37a2205d4010a08108f80a",
+   "role": "Road polygons by tile"
+  },
+  {
+   "url": "/data/streets/3_-2.gz",
+   "bytes": 2540,
+   "sha256": "36ee809ba40a12a3efab2b4dd568f0b57c4232659655e6d6a5981d7499202b16",
+   "role": "Road polygons by tile"
+  },
+  {
+   "url": "/data/streets/3_0.gz",
+   "bytes": 2141,
+   "sha256": "e429e82589abe636c155ace99e65074bf60bbb995b3782445ff278bfd6ba4018",
+   "role": "Road polygons by tile"
+  },
+  {
+   "url": "/data/streets/3_1.gz",
+   "bytes": 10426,
+   "sha256": "d3a8552ef2fb9dc17ef656a71a33b98e00709942daec87195be9c69b4a7754ec",
+   "role": "Road polygons by tile"
+  },
+  {
+   "url": "/data/streets/3_2.gz",
+   "bytes": 20937,
+   "sha256": "c209a8a7504c5fa71494d876b7ec211d715cee73490b609a6cad726fed50dfdf",
+   "role": "Road polygons by tile"
+  },
+  {
+   "url": "/data/streets/4_-1.gz",
+   "bytes": 4139,
+   "sha256": "61c891b28fd54d26a925c2e64974273da4ce0dd4087bb1cf791303a129272bc5",
+   "role": "Road polygons by tile"
+  },
+  {
+   "url": "/data/streets/4_0.gz",
+   "bytes": 5244,
+   "sha256": "c02828dbcc856672d366a1b6e32f618d7ae1534985caf4f3807aae1ac3375438",
+   "role": "Road polygons by tile"
+  },
+  {
+   "url": "/data/streets/4_1.gz",
+   "bytes": 8994,
+   "sha256": "fedd0d3e86fd2eecb11ee0e9afb1225eb5ca59b59113f26c34f755f86dff8f90",
+   "role": "Road polygons by tile"
+  },
+  {
+   "url": "/data/streets/5_-1.gz",
+   "bytes": 1674,
+   "sha256": "517c82e957484c9ec2b2c6284593b27c9f7cdc82ca12a405665ee3982289e703",
+   "role": "Road polygons by tile"
+  },
+  {
+   "url": "/data/streets/5_0.gz",
+   "bytes": 10073,
+   "sha256": "4be65d404a6f950728b257d4b574a7ed07255f72baf3593e039992c801f0fb32",
+   "role": "Road polygons by tile"
+  },
+  {
+   "url": "/data/streets/5_1.gz",
+   "bytes": 373,
+   "sha256": "51c4aca3ddd58f5a09f4e45e1fe8821926b702a2eec3f2bfec98611117b724af",
+   "role": "Road polygons by tile"
+  },
+  {
+   "url": "/data/streets/6_0.gz",
+   "bytes": 896,
+   "sha256": "9e27b6da331f53b30e2c06f0776d299f7ebb8a6e0ef711d4591fbc1da64d66eb",
+   "role": "Road polygons by tile"
+  },
+  {
+   "url": "/data/streets/6_1.gz",
+   "bytes": 6938,
+   "sha256": "1564af922e22be4faa92c85c6ef6cfd412cef20f6f60d87934dbf807cddc3239",
+   "role": "Road polygons by tile"
+  },
+  {
+   "url": "/data/streets/6_2.gz",
+   "bytes": 259,
+   "sha256": "2e69cfe84986cd2b015caf229551ab4e71c5740862a0628fdc3782fc7251cf74",
+   "role": "Road polygons by tile"
+  },
+  {
+   "url": "/data/terrain.bin.gz",
+   "bytes": 5489593,
+   "sha256": "a55b6127d0a3b324ddae7ef2803cdef93646f9fe026abd7bb0485bf6edf96a9a",
+   "role": "terrain layer or register"
+  },
+  {
+   "url": "/data/tiles.json",
+   "bytes": 60593,
+   "sha256": "b6ccbfeffb70f83a4a6c813eed3d617dd0c730ed1ed4405647f4d03313037e36",
+   "role": "tiles layer or register"
+  },
+  {
+   "url": "/data/tiles/-1_-1.gz",
+   "bytes": 41710,
+   "sha256": "9ac5499ff613e981a3afd466e860a01a5d9685c8e945446ef901f9fe7d19b4bd",
+   "role": "Building footprint, time and height records"
+  },
+  {
+   "url": "/data/tiles/-1_-2.gz",
+   "bytes": 146201,
+   "sha256": "4d3c5e8531788f11f22c15f0869b29fd76af38dfa0f658393a1e8b29b0930d3c",
+   "role": "Building footprint, time and height records"
+  },
+  {
+   "url": "/data/tiles/-1_-3.gz",
+   "bytes": 130490,
+   "sha256": "b59a13b06e7b63fc00ce2b5c2056430947b6f3c8c55f6fdda696f73c6840c057",
+   "role": "Building footprint, time and height records"
+  },
+  {
+   "url": "/data/tiles/-1_-4.gz",
+   "bytes": 94393,
+   "sha256": "1b6f8342c4fa5e63b44577e13b5525b5e041258f27b9491b94163a84e89a933d",
+   "role": "Building footprint, time and height records"
+  },
+  {
+   "url": "/data/tiles/-1_-5.gz",
+   "bytes": 54020,
+   "sha256": "68e2b153f50e0b42493ec266c993e6799fab10de87f1d9e680ec9dc8d18ec614",
+   "role": "Building footprint, time and height records"
+  },
+  {
+   "url": "/data/tiles/-1_-6.gz",
+   "bytes": 748,
+   "sha256": "f20c0befb8fd1dce60452d9a90f7be722f7eec5d8607f76146348e205bfde268",
+   "role": "Building footprint, time and height records"
+  },
+  {
+   "url": "/data/tiles/-1_0.gz",
+   "bytes": 47157,
+   "sha256": "92cf7586004321fe0122fd0c575886e17920df61b5a63ef91b1d3419c6a962e3",
+   "role": "Building footprint, time and height records"
+  },
+  {
+   "url": "/data/tiles/-1_1.gz",
+   "bytes": 185684,
+   "sha256": "4ee01045b4897718c84068c03f3d5c14a1ea6b128cdc7bc5fd9bb28afd75e7c7",
+   "role": "Building footprint, time and height records"
+  },
+  {
+   "url": "/data/tiles/-1_2.gz",
+   "bytes": 206598,
+   "sha256": "92c25c815a1eadcabf57bd560637e6ddb68d2cbf14f1ed4193dca927224e69e0",
+   "role": "Building footprint, time and height records"
+  },
+  {
+   "url": "/data/tiles/-1_3.gz",
+   "bytes": 137768,
+   "sha256": "898e46b292fc108d77e9caa6f035a178c4d9375b07def47cf4fc973f4c9e6378",
+   "role": "Building footprint, time and height records"
+  },
+  {
+   "url": "/data/tiles/-1_4.gz",
+   "bytes": 230707,
+   "sha256": "6faf9127dd97d4713724c550a48c519c13fbb5fed3095f95aef9b753b24dc7b9",
+   "role": "Building footprint, time and height records"
+  },
+  {
+   "url": "/data/tiles/-1_5.gz",
+   "bytes": 173904,
+   "sha256": "120dd8e7c24aef618e7fb181b9dfd16464947b8b946279cbf05baa14a3655d66",
+   "role": "Building footprint, time and height records"
+  },
+  {
+   "url": "/data/tiles/-1_6.gz",
+   "bytes": 202711,
+   "sha256": "9daeca625d5d26299b9ee1260d53865f5291234b8e992703d4755f9e19503a3d",
+   "role": "Building footprint, time and height records"
+  },
+  {
+   "url": "/data/tiles/-1_7.gz",
+   "bytes": 6712,
+   "sha256": "c6e4cc2c612b7c46d12a9789c435d5135ecc51f97d65d602adfea09f21b531b4",
+   "role": "Building footprint, time and height records"
+  },
+  {
+   "url": "/data/tiles/-2_-1.gz",
+   "bytes": 73982,
+   "sha256": "a0d2ccd516946f12865a0a938e137c11cfd7f730582d7a2027ebbfe0ed79311a",
+   "role": "Building footprint, time and height records"
+  },
+  {
+   "url": "/data/tiles/-2_-2.gz",
+   "bytes": 280485,
+   "sha256": "c4d8466ac7413280d97c2eea9ed3ee5eca9f8b63dfe242fff2bd4aff566201e1",
+   "role": "Building footprint, time and height records"
+  },
+  {
+   "url": "/data/tiles/-2_-3.gz",
+   "bytes": 220548,
+   "sha256": "c775d0739bba902ad73c6a355e4179cacee6a82126309f1964bf8d8ca17e6660",
+   "role": "Building footprint, time and height records"
+  },
+  {
+   "url": "/data/tiles/-2_-4.gz",
+   "bytes": 75625,
+   "sha256": "1984030d90777c4af67e662f02343d9126f69776784c1eb9a3899d1fbf1ed811",
+   "role": "Building footprint, time and height records"
+  },
+  {
+   "url": "/data/tiles/-2_-5.gz",
+   "bytes": 5539,
+   "sha256": "ca560622b9ad6812a1fe5c0f752e39921e5eb89e84f3519a6dcff54ed1167b27",
+   "role": "Building footprint, time and height records"
+  },
+  {
+   "url": "/data/tiles/-2_0.gz",
+   "bytes": 6146,
+   "sha256": "4039452f9d2f721b75ecc0dd329e1cdd99b42cba77070f570883208ee53aaf01",
+   "role": "Building footprint, time and height records"
+  },
+  {
+   "url": "/data/tiles/-2_1.gz",
+   "bytes": 111219,
+   "sha256": "2864ac0d7d9d5230680e934b21e8621fb8d3b0aa582b00ddf83df0b24ed2fc18",
+   "role": "Building footprint, time and height records"
+  },
+  {
+   "url": "/data/tiles/-2_2.gz",
+   "bytes": 177896,
+   "sha256": "ed8e833742a106169ac260565c26f2f07971a64ff4ccd0d8886755a3101fc001",
+   "role": "Building footprint, time and height records"
+  },
+  {
+   "url": "/data/tiles/-2_3.gz",
+   "bytes": 134129,
+   "sha256": "a752b27abbab0dd8a051629a0cb4108302eaf3ac615e79eaa5c6db69b1beec5e",
+   "role": "Building footprint, time and height records"
+  },
+  {
+   "url": "/data/tiles/-2_4.gz",
+   "bytes": 57455,
+   "sha256": "9f6c8d14c272a6ddb0a037b74069c03d9ce690238274fa01f40e37679e15dc2a",
+   "role": "Building footprint, time and height records"
+  },
+  {
+   "url": "/data/tiles/-2_5.gz",
+   "bytes": 20375,
+   "sha256": "721055b8288357b8f8b25335ab4bb5a145c08a1003705c22ac7dd5db33e022fb",
+   "role": "Building footprint, time and height records"
+  },
+  {
+   "url": "/data/tiles/-2_6.gz",
+   "bytes": 1333,
+   "sha256": "44e0ea151b59a8f58da8761f27af59c28d8e50a1b55c0e7cc63e2215cf306641",
+   "role": "Building footprint, time and height records"
+  },
+  {
+   "url": "/data/tiles/-2_7.gz",
+   "bytes": 1282,
+   "sha256": "f78043fa7a8e741c465c7987ec677a612367be6e7145477b823f9ff88ec62cce",
+   "role": "Building footprint, time and height records"
+  },
+  {
+   "url": "/data/tiles/-3_-1.gz",
+   "bytes": 6243,
+   "sha256": "84b611b3f781261585ef7c711ff62a712f428767b684490f92756a6dd63e404a",
+   "role": "Building footprint, time and height records"
+  },
+  {
+   "url": "/data/tiles/-3_-2.gz",
+   "bytes": 96785,
+   "sha256": "0dc57f8bd97bb9a59a3f50aa8c57edb2457d45b23b39115eef798a6c88f5d8f3",
+   "role": "Building footprint, time and height records"
+  },
+  {
+   "url": "/data/tiles/-3_-3.gz",
+   "bytes": 193373,
+   "sha256": "e4a44c93728f519dab6e8b385246883f2eade7301e326e5568ba217c8cc80f3c",
+   "role": "Building footprint, time and height records"
+  },
+  {
+   "url": "/data/tiles/-3_-4.gz",
+   "bytes": 106339,
+   "sha256": "d49eeb98ac627e81913d3e5a4a7759f35531f91ec8984996655f7f3e9daaa7d9",
+   "role": "Building footprint, time and height records"
+  },
+  {
+   "url": "/data/tiles/-3_-5.gz",
+   "bytes": 4415,
+   "sha256": "839d56942afc9d44c3ff84fff55f21a263a41c1e4bef6a45c82fb57ead02a721",
+   "role": "Building footprint, time and height records"
+  },
+  {
+   "url": "/data/tiles/-3_0.gz",
+   "bytes": 76541,
+   "sha256": "6961d06b7b1a0866d922002a43aabf366994d6c0c12521d80080be81bbbc6b87",
+   "role": "Building footprint, time and height records"
+  },
+  {
+   "url": "/data/tiles/-3_1.gz",
+   "bytes": 66890,
+   "sha256": "799f8db6d3740218bff614a5eb9bb8ee744fffe9d0ed2022455d71f734504ad8",
+   "role": "Building footprint, time and height records"
+  },
+  {
+   "url": "/data/tiles/-3_2.gz",
+   "bytes": 59677,
+   "sha256": "a250c5543c5adfaf4743264ecd49581165060c30b2619cf3fd2f2a1af09df551",
+   "role": "Building footprint, time and height records"
+  },
+  {
+   "url": "/data/tiles/-3_3.gz",
+   "bytes": 16610,
+   "sha256": "ac8880474659c3d9877488e8a608f7ad94dead6f948477ef81321c060c4418dc",
+   "role": "Building footprint, time and height records"
+  },
+  {
+   "url": "/data/tiles/-3_4.gz",
+   "bytes": 3336,
+   "sha256": "0dec6af690fdc8a07ad924cfc8c32fd4293ebbb2415814645f1074ee0f0f2a49",
+   "role": "Building footprint, time and height records"
+  },
+  {
+   "url": "/data/tiles/-3_5.gz",
+   "bytes": 2263,
+   "sha256": "20a07332383967918f227497711c0ac267dc0123b1390c3476ea53342f64f83e",
+   "role": "Building footprint, time and height records"
+  },
+  {
+   "url": "/data/tiles/-3_6.gz",
+   "bytes": 1437,
+   "sha256": "fea96e7c461b21015bfc923d8121262aa7d733cf0afc6ce840ba281b998d6c0a",
+   "role": "Building footprint, time and height records"
+  },
+  {
+   "url": "/data/tiles/-3_7.gz",
+   "bytes": 1127,
+   "sha256": "fb6cfb612c7d9ae73e0ae7a619f8689b6db1b292a48bfa81dffcbf6374b096b6",
+   "role": "Building footprint, time and height records"
+  },
+  {
+   "url": "/data/tiles/-4_-2.gz",
+   "bytes": 14561,
+   "sha256": "f317e5c29bab80ea67125d02be2911d4355b5f7fc701b4a0ce190169d5912c42",
+   "role": "Building footprint, time and height records"
+  },
+  {
+   "url": "/data/tiles/-4_-3.gz",
+   "bytes": 66974,
+   "sha256": "ad8a225ab033fbce37194557e50928c2e289b37910952e88b665f5c6ff447097",
+   "role": "Building footprint, time and height records"
+  },
+  {
+   "url": "/data/tiles/-4_0.gz",
+   "bytes": 863,
+   "sha256": "e6ceca2191054cd9994b282e25b71dbdc1bb6546117253e4a86addf093098657",
+   "role": "Building footprint, time and height records"
+  },
+  {
+   "url": "/data/tiles/-4_1.gz",
+   "bytes": 3238,
+   "sha256": "82b84de21f679b119f6bd37e76479fe892a3ab4986f0929e166542e5e55c730c",
+   "role": "Building footprint, time and height records"
+  },
+  {
+   "url": "/data/tiles/-4_2.gz",
+   "bytes": 770,
+   "sha256": "c781298ada4376c92e18b625ddcb8c5182faaa4ad93aa9eaf121e9c52ef5a300",
+   "role": "Building footprint, time and height records"
+  },
+  {
+   "url": "/data/tiles/-4_3.gz",
+   "bytes": 307,
+   "sha256": "4ed8a5d66ed24ac06983c4c6de758a8a66370b21941579777467ddefc8e07458",
+   "role": "Building footprint, time and height records"
+  },
+  {
+   "url": "/data/tiles/-4_4.gz",
+   "bytes": 2275,
+   "sha256": "e9ef35ca432a9b48f2079db3ed6017e0eff755af1da1d8527abd98ff1ab54e2e",
+   "role": "Building footprint, time and height records"
+  },
+  {
+   "url": "/data/tiles/-4_5.gz",
+   "bytes": 943,
+   "sha256": "007c3ebe09f24b29da87b97e339cc2d9942d7f824d623eca916584477ca72645",
+   "role": "Building footprint, time and height records"
+  },
+  {
+   "url": "/data/tiles/-4_6.gz",
+   "bytes": 972,
+   "sha256": "7d2ce2706d121b84b7e8aaab00894bbba8b276e60e82744dad6a6ae9e4d6430a",
+   "role": "Building footprint, time and height records"
+  },
+  {
+   "url": "/data/tiles/-4_7.gz",
+   "bytes": 1495,
+   "sha256": "eda094a93e7e54f30cbbb98849748ecf6ee5205453cb23f838d9c281b43cc406",
+   "role": "Building footprint, time and height records"
+  },
+  {
+   "url": "/data/tiles/-5_-1.gz",
+   "bytes": 345,
+   "sha256": "6baa97555a4d8a3b24b962419f78526cc0701ab5a02d1d74121eb37c7b2bb7ea",
+   "role": "Building footprint, time and height records"
+  },
+  {
+   "url": "/data/tiles/-5_-2.gz",
+   "bytes": 1603,
+   "sha256": "44bbc75ddce37bb28c7d732ba365fbbbf68c4e6e975158e8a35e6bb6340e32e2",
+   "role": "Building footprint, time and height records"
+  },
+  {
+   "url": "/data/tiles/-5_0.gz",
+   "bytes": 757,
+   "sha256": "b7a12085eb0adae1713eaf0fef6893c8ff3771a44b092b1a626d665b34361c39",
+   "role": "Building footprint, time and height records"
+  },
+  {
+   "url": "/data/tiles/-5_1.gz",
+   "bytes": 4394,
+   "sha256": "3fd1773cb15803ffa44727aa2ffbf15c7d0df3159e2b5a227273a68edbb97733",
+   "role": "Building footprint, time and height records"
+  },
+  {
+   "url": "/data/tiles/-5_2.gz",
+   "bytes": 1224,
+   "sha256": "320ab619e81e356476c37e954bd9d5db7d289d43a69357949a2704b4a34a2287",
+   "role": "Building footprint, time and height records"
+  },
+  {
+   "url": "/data/tiles/-5_3.gz",
+   "bytes": 1053,
+   "sha256": "f291bb37127fb036a3bb0a02320e09e5e93b00eeb94a185e92bc72a78b21e71c",
+   "role": "Building footprint, time and height records"
+  },
+  {
+   "url": "/data/tiles/-5_4.gz",
+   "bytes": 958,
+   "sha256": "e760d6dbf1caa1dae7d03f7e8446f6617ce6e520e8934b548aea2e43ee0aadf3",
+   "role": "Building footprint, time and height records"
+  },
+  {
+   "url": "/data/tiles/-5_5.gz",
+   "bytes": 2697,
+   "sha256": "95bf924ddead621f9f36519e450ed3948d7afa74d5ff38e72dae9fea39e118d8",
+   "role": "Building footprint, time and height records"
+  },
+  {
+   "url": "/data/tiles/-5_6.gz",
+   "bytes": 789,
+   "sha256": "80cb11aec025ff4f919684a6820dd4b4d008580d3646769d75bf6cda6b755973",
+   "role": "Building footprint, time and height records"
+  },
+  {
+   "url": "/data/tiles/-5_7.gz",
+   "bytes": 257,
+   "sha256": "a6ba4883d2e9703496a9bde2959f05ec6324313d4afed41f3466a35e1a6c56ad",
+   "role": "Building footprint, time and height records"
+  },
+  {
+   "url": "/data/tiles/-6_-1.gz",
+   "bytes": 491,
+   "sha256": "2268a770bec3dd50653b0d39afdd5ecb4559f9dc52b23ac413537cccf51d1123",
+   "role": "Building footprint, time and height records"
+  },
+  {
+   "url": "/data/tiles/-6_0.gz",
+   "bytes": 8108,
+   "sha256": "bb9a6760e8fb32af249c8f985b1ba3664fba1ced9a34c230c5724f2b23ea8515",
+   "role": "Building footprint, time and height records"
+  },
+  {
+   "url": "/data/tiles/-6_1.gz",
+   "bytes": 390,
+   "sha256": "17d0bc937b2bfb6f1a9e07cd1d2a5a1065de9adcc69eac14948ac21684bebad2",
+   "role": "Building footprint, time and height records"
+  },
+  {
+   "url": "/data/tiles/-6_2.gz",
+   "bytes": 607,
+   "sha256": "3d57e64e32a4a7c7094c33a29072a44668c26f2b979afcba38c59be13d0438d7",
+   "role": "Building footprint, time and height records"
+  },
+  {
+   "url": "/data/tiles/-6_3.gz",
+   "bytes": 1395,
+   "sha256": "d8a3ac79b0b0174a7293ddec6a448875543ae450c9a8c8ea9703879dcd4e7419",
+   "role": "Building footprint, time and height records"
+  },
+  {
+   "url": "/data/tiles/-6_4.gz",
+   "bytes": 959,
+   "sha256": "1c88048a0b2433999c5be04b048e22e28e635951516b808fd6ce371e2dd7c0c6",
+   "role": "Building footprint, time and height records"
+  },
+  {
+   "url": "/data/tiles/-6_5.gz",
+   "bytes": 261,
+   "sha256": "3e3ad09541b0fc5a67b6a86c714578f8b689785301b276daea5eb30e2dcaa398",
+   "role": "Building footprint, time and height records"
+  },
+  {
+   "url": "/data/tiles/-6_6.gz",
+   "bytes": 624,
+   "sha256": "e6974ea4c86d7f388068820c070a75b732fb375298fa64d9c719dd8cf6ae03e1",
+   "role": "Building footprint, time and height records"
+  },
+  {
+   "url": "/data/tiles/-6_7.gz",
+   "bytes": 1035,
+   "sha256": "9ea9b8464380bbb93fdef99081ea898f6b43f95f0fbc083a4c68f04c0adad26a",
+   "role": "Building footprint, time and height records"
+  },
+  {
+   "url": "/data/tiles/-6_8.gz",
+   "bytes": 40,
+   "sha256": "d7cf5a1261e5d7a61c8f5b0522a76acd98d47a8cb43610a3f8de1684448f1784",
+   "role": "Building footprint, time and height records"
+  },
+  {
+   "url": "/data/tiles/0_-1.gz",
+   "bytes": 173777,
+   "sha256": "af3214bb20c13d41f68fb87b83bf50b2ac2ce216973d815fa203168dc2f71f8b",
+   "role": "Building footprint, time and height records"
+  },
+  {
+   "url": "/data/tiles/0_-2.gz",
+   "bytes": 141497,
+   "sha256": "286a53231e5b2202cdb3befbb78f127309545cd1751b2892f55908795a335799",
+   "role": "Building footprint, time and height records"
+  },
+  {
+   "url": "/data/tiles/0_-3.gz",
+   "bytes": 90929,
+   "sha256": "32ed42fc32df4c84afd19595949f8688183ef8bbdb5485790f6e1131b170f129",
+   "role": "Building footprint, time and height records"
+  },
+  {
+   "url": "/data/tiles/0_-4.gz",
+   "bytes": 213706,
+   "sha256": "cba72b59150ad6a1846574b340d69bbf214bcb560265bf29dc021fb4f531778a",
+   "role": "Building footprint, time and height records"
+  },
+  {
+   "url": "/data/tiles/0_-5.gz",
+   "bytes": 199898,
+   "sha256": "4bacf1d259ea298f83505be646b39889da8afc5e782c0613843998f5b1cecb85",
+   "role": "Building footprint, time and height records"
+  },
+  {
+   "url": "/data/tiles/0_-6.gz",
+   "bytes": 2725,
+   "sha256": "425cf1dfe6f9008083f6f77cbeb48ac30ec57f85e19c1cf2313ac429af6b5224",
+   "role": "Building footprint, time and height records"
+  },
+  {
+   "url": "/data/tiles/0_0.gz",
+   "bytes": 62590,
+   "sha256": "44129b1ad936ef45dde4a89404ed58aff88b789d0a9b2623d93330687e23f764",
+   "role": "Building footprint, time and height records"
+  },
+  {
+   "url": "/data/tiles/0_1.gz",
+   "bytes": 172544,
+   "sha256": "b1dbb26a928515273442028200a239129724932c67b3937bdfad997667cdac71",
+   "role": "Building footprint, time and height records"
+  },
+  {
+   "url": "/data/tiles/0_2.gz",
+   "bytes": 72928,
+   "sha256": "406d6161fee6500975bb054f0a4a3db3ded83f8fa9f61dfcbdcb2ea8b6039e2b",
+   "role": "Building footprint, time and height records"
+  },
+  {
+   "url": "/data/tiles/0_3.gz",
+   "bytes": 40575,
+   "sha256": "f17e29fdef0d092157035429b396eec0118103338892fcb60f18e4f9d4afe4ed",
+   "role": "Building footprint, time and height records"
+  },
+  {
+   "url": "/data/tiles/0_4.gz",
+   "bytes": 152278,
+   "sha256": "09e17c0cc65e025c3189a8cfd83d639d2aa55ba18659c52804288bf936cd5616",
+   "role": "Building footprint, time and height records"
+  },
+  {
+   "url": "/data/tiles/0_5.gz",
+   "bytes": 124224,
+   "sha256": "72fa3ccb2ddc6a6a53fff463dd7e7d916be5a3caac5c912691f39428fde652e0",
+   "role": "Building footprint, time and height records"
+  },
+  {
+   "url": "/data/tiles/0_6.gz",
+   "bytes": 28053,
+   "sha256": "c67b401931f69e54f20c6f4f08616f84e07a627f3d6dc683c816b8c5b4d9ee19",
+   "role": "Building footprint, time and height records"
+  },
+  {
+   "url": "/data/tiles/1_-1.gz",
+   "bytes": 159041,
+   "sha256": "08a11ebb0e8fa2593b04b735695d6c830e0d98cd37c55fdf6716d04a8e6f34de",
+   "role": "Building footprint, time and height records"
+  },
+  {
+   "url": "/data/tiles/1_-2.gz",
+   "bytes": 211403,
+   "sha256": "50f71a4b612b87108e6e0ce537772d0997abe365712e268d8f6fa07e055bcebc",
+   "role": "Building footprint, time and height records"
+  },
+  {
+   "url": "/data/tiles/1_-3.gz",
+   "bytes": 75377,
+   "sha256": "4128d2c8537c97dced52f26680d717922dfacf0c3419df2810a8d008ff2de6f8",
+   "role": "Building footprint, time and height records"
+  },
+  {
+   "url": "/data/tiles/1_-4.gz",
+   "bytes": 157129,
+   "sha256": "1d02f570f14d9ee79a71295659b939a59c189e7e0b47f8f2e73603fce0493cb9",
+   "role": "Building footprint, time and height records"
+  },
+  {
+   "url": "/data/tiles/1_-5.gz",
+   "bytes": 163013,
+   "sha256": "0af4f83d54248c45555ca750b777b95e6c5b90a327fb764fe0a81f27f46e2fc3",
+   "role": "Building footprint, time and height records"
+  },
+  {
+   "url": "/data/tiles/1_0.gz",
+   "bytes": 101618,
+   "sha256": "734c37086d768d74b4d36400c921a75e219bdb926d50efbfdf71841cd1a8f614",
+   "role": "Building footprint, time and height records"
+  },
+  {
+   "url": "/data/tiles/1_1.gz",
+   "bytes": 160279,
+   "sha256": "3a37541c5952df5035f7c30e7c69bd9d0c6a2d75fd5f9dce45d9894bfd038196",
+   "role": "Building footprint, time and height records"
+  },
+  {
+   "url": "/data/tiles/1_2.gz",
+   "bytes": 32510,
+   "sha256": "4211d5a89244292372c107d832774cbbc77c69af366b47a8a5bf48a5c17f4a86",
+   "role": "Building footprint, time and height records"
+  },
+  {
+   "url": "/data/tiles/1_3.gz",
+   "bytes": 11153,
+   "sha256": "2a19a311cf2195c8ec03ff713b1404abaea9402d8c414a534ed107c24349062e",
+   "role": "Building footprint, time and height records"
+  },
+  {
+   "url": "/data/tiles/1_4.gz",
+   "bytes": 13646,
+   "sha256": "8999ec01e3148dfd0e165b8438cb8c9263b6d129381f7fa6d2a8246aa2cb83f6",
+   "role": "Building footprint, time and height records"
+  },
+  {
+   "url": "/data/tiles/1_7.gz",
+   "bytes": 249,
+   "sha256": "6e36bd2f93f2272411a566c05ef088c978515b670d0bc40672c99dca1dedb536",
+   "role": "Building footprint, time and height records"
+  },
+  {
+   "url": "/data/tiles/2_-1.gz",
+   "bytes": 980,
+   "sha256": "ea729497ada6d7ed6032eb122a005abe94d67423e81901e828e7b28a5297dd2d",
+   "role": "Building footprint, time and height records"
+  },
+  {
+   "url": "/data/tiles/2_-2.gz",
+   "bytes": 4046,
+   "sha256": "94c0c9c1d041f584d35b6d18361919849d84f2059f267a411dfc2a53e9994be6",
+   "role": "Building footprint, time and height records"
+  },
+  {
+   "url": "/data/tiles/2_-3.gz",
+   "bytes": 5049,
+   "sha256": "a5bdbefcf1aa05e28eeca8ffde9e22de53856dc5d7c2057d6ae9b88ecf65fe10",
+   "role": "Building footprint, time and height records"
+  },
+  {
+   "url": "/data/tiles/2_0.gz",
+   "bytes": 23072,
+   "sha256": "04b6f51f9acf09c80fb43018394648c5f75f53db2a7a45bb508bcc4e2b87f44e",
+   "role": "Building footprint, time and height records"
+  },
+  {
+   "url": "/data/tiles/2_1.gz",
+   "bytes": 30046,
+   "sha256": "b82a6919f6c3ede68eac7ec68fabf5ca02ab17f5e03f4921f11e2b8a2645340e",
+   "role": "Building footprint, time and height records"
+  },
+  {
+   "url": "/data/tiles/2_2.gz",
+   "bytes": 4943,
+   "sha256": "1b1a192f6bb27d93a0f008cbc4cfcfb9d69e8ef976dda0186f912b559189c02e",
+   "role": "Building footprint, time and height records"
+  },
+  {
+   "url": "/data/tiles/2_3.gz",
+   "bytes": 744,
+   "sha256": "7e25068da73a51c9b987380bd17a999caebb14139060f30b64b16ebdf540afc0",
+   "role": "Building footprint, time and height records"
+  },
+  {
+   "url": "/data/tiles/3_-2.gz",
+   "bytes": 558,
+   "sha256": "f3c202c13d82a3c23dca6b2e183c6969184b91a637b15012ab3699a961a6d756",
+   "role": "Building footprint, time and height records"
+  },
+  {
+   "url": "/data/tiles/3_0.gz",
+   "bytes": 698,
+   "sha256": "dae09bf85e2914df150c7ce1b93efef754cb512421d23507401d765defce300b",
+   "role": "Building footprint, time and height records"
+  },
+  {
+   "url": "/data/tiles/3_1.gz",
+   "bytes": 1586,
+   "sha256": "83ab6cab85d9a758eba476345b448456448fe6c1db88faeb01f01e4d96155abc",
+   "role": "Building footprint, time and height records"
+  },
+  {
+   "url": "/data/tiles/3_2.gz",
+   "bytes": 12137,
+   "sha256": "bf595ef211e92b82e9393ee7c56b4bbb4747d5f2e85d748c767c7aaf048d874d",
+   "role": "Building footprint, time and height records"
+  },
+  {
+   "url": "/data/tiles/4_-1.gz",
+   "bytes": 571,
+   "sha256": "b65320c7d8b0e30af1430d574e66370a65d59cb3630ab1fa98020a9fff4387ed",
+   "role": "Building footprint, time and height records"
+  },
+  {
+   "url": "/data/tiles/4_0.gz",
+   "bytes": 661,
+   "sha256": "022efa019e510dc3fa34da32fcad464182912186e1ab60cfe96b876451b55c14",
+   "role": "Building footprint, time and height records"
+  },
+  {
+   "url": "/data/tiles/4_1.gz",
+   "bytes": 1116,
+   "sha256": "e62a25da75dd52d1a84e44e227dde18a7dbb2a0d382cd9a8a01534cbdaf6fd15",
+   "role": "Building footprint, time and height records"
+  },
+  {
+   "url": "/data/tiles/5_-1.gz",
+   "bytes": 345,
+   "sha256": "5ffa7ace192269bf3cd650f0f4f15bfc8319d9ed387e5f8d2a3e89d85ca21f42",
+   "role": "Building footprint, time and height records"
+  },
+  {
+   "url": "/data/tiles/5_0.gz",
+   "bytes": 1201,
+   "sha256": "c291569d2ee747cb8b6c59d7584b0a1066686e0fdaaf187f64af973f0950bcfb",
+   "role": "Building footprint, time and height records"
+  },
+  {
+   "url": "/data/tiles/6_1.gz",
+   "bytes": 1557,
+   "sha256": "7a20ad8200d05ff17be8dbb1550402ef47410dac42c34cadf15dda455e78c7cb",
+   "role": "Building footprint, time and height records"
+  },
+  {
+   "url": "/data/valley.bin.gz",
+   "bytes": 3038121,
+   "sha256": "4bdfb7a9d456860046fb00e4894c749d14db031d96f1a2ea696f66abf3cbdc78",
+   "role": "valley layer or register"
+  },
+  {
+   "url": "/data/water.json.gz",
+   "bytes": 51816,
+   "sha256": "fdb9d55c25dec0c3d941ceaed976094f1e7ef7af44a5cafc1eb77b0b6884fa37",
+   "role": "water layer or register"
+  }
+ ]
+}

@@ -1,0 +1,1111 @@
+{
+  "tour": {
+    "frames": 11520,
+    "minimumGroundClearance": 1.8,
+    "groundCameraGuardFrames": 16,
+    "peakViewRotationDegSec": 59.31,
+    "angularAt": 338.833,
+    "peakLogRangeRate": 3.282,
+    "zoomAt": 430.75,
+    "maximumSpeed": 18308.075,
+    "largestRelativeVerticalChange": 0.089,
+    "peakTargetRangesPerSec": 1.664,
+    "motion": [
+      {
+        "name": "country",
+        "arrival": 0,
+        "departure": 12.6,
+        "minClearance": 1030.821,
+        "maxAngle": 0,
+        "maxZoom": 0.014,
+        "maxTargetSpeed": 0.002
+      },
+      {
+        "name": "river",
+        "arrival": 18.36,
+        "departure": 22.21,
+        "minClearance": 447.266,
+        "maxAngle": 16.586,
+        "maxZoom": 0.211,
+        "maxTargetSpeed": 0.129
+      },
+      {
+        "name": "banks",
+        "arrival": 28.88,
+        "departure": 33.03,
+        "minClearance": 19.933,
+        "maxAngle": 27.283,
+        "maxZoom": 1.062,
+        "maxTargetSpeed": 0.541
+      },
+      {
+        "name": "plain",
+        "arrival": 38.06,
+        "departure": 50.41,
+        "minClearance": 19.935,
+        "maxAngle": 24.289,
+        "maxZoom": 0.98,
+        "maxTargetSpeed": 0.491
+      },
+      {
+        "name": "canberry",
+        "arrival": 57.35,
+        "departure": 62.27,
+        "minClearance": 18.543,
+        "maxAngle": 24.009,
+        "maxZoom": 0.771,
+        "maxTargetSpeed": 0.398
+      },
+      {
+        "name": "duntroon",
+        "arrival": 68.5,
+        "departure": 70.98,
+        "minClearance": 18.549,
+        "maxAngle": 21.18,
+        "maxZoom": 1.739,
+        "maxTargetSpeed": 0.883
+      },
+      {
+        "name": "johns",
+        "arrival": 76.16,
+        "departure": 80.67,
+        "minClearance": 17.263,
+        "maxAngle": 22.876,
+        "maxZoom": 1.848,
+        "maxTargetSpeed": 0.943
+      },
+      {
+        "name": "blundells",
+        "arrival": 86.21,
+        "departure": 91.57,
+        "minClearance": 14.031,
+        "maxAngle": 12.269,
+        "maxZoom": 1.264,
+        "maxTargetSpeed": 0.655
+      },
+      {
+        "name": "spire",
+        "arrival": 96.35,
+        "departure": 98.51,
+        "minClearance": 14.032,
+        "maxAngle": 18.713,
+        "maxZoom": 1.451,
+        "maxTargetSpeed": 0.745
+      },
+      {
+        "name": "site",
+        "arrival": 102.93,
+        "departure": 108.6,
+        "minClearance": 30.108,
+        "maxAngle": 31.042,
+        "maxZoom": 1.22,
+        "maxTargetSpeed": 0.368
+      },
+      {
+        "name": "design",
+        "arrival": 116.25,
+        "departure": 124.13,
+        "minClearance": 2268.141,
+        "maxAngle": 23.169,
+        "maxZoom": 0.014,
+        "maxTargetSpeed": 0.01
+      },
+      {
+        "name": "naming",
+        "arrival": 130.35,
+        "departure": 136.2,
+        "minClearance": 12.146,
+        "maxAngle": 13.348,
+        "maxZoom": 0.873,
+        "maxTargetSpeed": 0.207
+      },
+      {
+        "name": "powerhouse",
+        "arrival": 143.12,
+        "departure": 151.73,
+        "minClearance": 12.146,
+        "maxAngle": 14.067,
+        "maxZoom": 1.271,
+        "maxTargetSpeed": 0.648
+      },
+      {
+        "name": "railway",
+        "arrival": 156.77,
+        "departure": 159.96,
+        "minClearance": 17.971,
+        "maxAngle": 16.362,
+        "maxZoom": 1.195,
+        "maxTargetSpeed": 0.625
+      },
+      {
+        "name": "westlake",
+        "arrival": 163.63,
+        "departure": 165.71,
+        "minClearance": 18.038,
+        "maxAngle": 39.214,
+        "maxZoom": 2.354,
+        "maxTargetSpeed": 1.197
+      },
+      {
+        "name": "civic",
+        "arrival": 169.55,
+        "departure": 172.61,
+        "minClearance": 26.691,
+        "maxAngle": 21.057,
+        "maxZoom": 2.043,
+        "maxTargetSpeed": 1.054
+      },
+      {
+        "name": "old",
+        "arrival": 177.82,
+        "departure": 185.3,
+        "minClearance": 26.698,
+        "maxAngle": 33.891,
+        "maxZoom": 1.625,
+        "maxTargetSpeed": 0.831
+      },
+      {
+        "name": "suburbs",
+        "arrival": 190.15,
+        "departure": 192.96,
+        "minClearance": 45.418,
+        "maxAngle": 25.608,
+        "maxZoom": 1.212,
+        "maxTargetSpeed": 0.618
+      },
+      {
+        "name": "memorial",
+        "arrival": 197.38,
+        "departure": 201.46,
+        "minClearance": 56.002,
+        "maxAngle": 27.523,
+        "maxZoom": 0.76,
+        "maxTargetSpeed": 0.395
+      },
+      {
+        "name": "valley",
+        "arrival": 207.72,
+        "departure": 208.94,
+        "minClearance": 56.046,
+        "maxAngle": 37.387,
+        "maxZoom": 0.797,
+        "maxTargetSpeed": 0.373
+      },
+      {
+        "name": "racecourse",
+        "arrival": 212.53,
+        "departure": 214.29,
+        "minClearance": 468.361,
+        "maxAngle": 35.374,
+        "maxZoom": 0.734,
+        "maxTargetSpeed": 0.344
+      },
+      {
+        "name": "excavation",
+        "arrival": 218.81,
+        "departure": 223.58,
+        "minClearance": 5.709,
+        "maxAngle": 25.807,
+        "maxZoom": 1.352,
+        "maxTargetSpeed": 0.518
+      },
+      {
+        "name": "kings",
+        "arrival": 228.03,
+        "departure": 231.67,
+        "minClearance": 5.709,
+        "maxAngle": 34.573,
+        "maxZoom": 1.484,
+        "maxTargetSpeed": 0.755
+      },
+      {
+        "name": "scrivener",
+        "arrival": 236.83,
+        "departure": 242,
+        "minClearance": 91.64,
+        "maxAngle": 24.882,
+        "maxZoom": 1.569,
+        "maxTargetSpeed": 0.806
+      },
+      {
+        "name": "commonwealth",
+        "arrival": 246.95,
+        "departure": 248.72,
+        "minClearance": 91.746,
+        "maxAngle": 32.95,
+        "maxZoom": 1.645,
+        "maxTargetSpeed": 0.843
+      },
+      {
+        "name": "fill",
+        "arrival": 253.65,
+        "departure": 267.66,
+        "minClearance": 120.577,
+        "maxAngle": 29.473,
+        "maxZoom": 0.602,
+        "maxTargetSpeed": 0.073
+      },
+      {
+        "name": "sailing",
+        "arrival": 270.5,
+        "departure": 272.21,
+        "minClearance": 114.016,
+        "maxAngle": 15.04,
+        "maxZoom": 0.826,
+        "maxTargetSpeed": 0.103
+      },
+      {
+        "name": "inauguration",
+        "arrival": 274.97,
+        "departure": 278.31,
+        "minClearance": 114.095,
+        "maxAngle": 8.798,
+        "maxZoom": 0.184,
+        "maxTargetSpeed": 0.054
+      },
+      {
+        "name": "parade",
+        "arrival": 281.18,
+        "departure": 282.08,
+        "minClearance": 221.2,
+        "maxAngle": 16.75,
+        "maxZoom": 0.763,
+        "maxTargetSpeed": 0.464
+      },
+      {
+        "name": "valleys",
+        "arrival": 285.59,
+        "departure": 287.75,
+        "minClearance": 240.402,
+        "maxAngle": 33.679,
+        "maxZoom": 0.943,
+        "maxTargetSpeed": 0.49
+      },
+      {
+        "name": "library",
+        "arrival": 291.96,
+        "departure": 293.4,
+        "minClearance": 57.869,
+        "maxAngle": 37.039,
+        "maxZoom": 1.255,
+        "maxTargetSpeed": 0.577
+      },
+      {
+        "name": "carillon",
+        "arrival": 297.14,
+        "departure": 298.94,
+        "minClearance": 49.509,
+        "maxAngle": 37.468,
+        "maxZoom": 1.556,
+        "maxTargetSpeed": 0.83
+      },
+      {
+        "name": "jet",
+        "arrival": 300.64,
+        "departure": 301.42,
+        "minClearance": 49.554,
+        "maxAngle": 16.749,
+        "maxZoom": 2.304,
+        "maxTargetSpeed": 1.59
+      },
+      {
+        "name": "embassy",
+        "arrival": 304.79,
+        "departure": 306.6,
+        "minClearance": 2.292,
+        "maxAngle": 37.13,
+        "maxZoom": 2.147,
+        "maxTargetSpeed": 1.088
+      },
+      {
+        "name": "protest",
+        "arrival": 309.66,
+        "departure": 312.46,
+        "minClearance": 2.293,
+        "maxAngle": 23.866,
+        "maxZoom": 0.782,
+        "maxTargetSpeed": 0.083
+      },
+      {
+        "name": "dismissal",
+        "arrival": 315.77,
+        "departure": 319.52,
+        "minClearance": 19.15,
+        "maxAngle": 23.03,
+        "maxZoom": 0.322,
+        "maxTargetSpeed": 0.268
+      },
+      {
+        "name": "tuggeranong",
+        "arrival": 323.98,
+        "departure": 325.31,
+        "minClearance": 19.161,
+        "maxAngle": 30.554,
+        "maxZoom": 2.102,
+        "maxTargetSpeed": 1.065
+      },
+      {
+        "name": "tower",
+        "arrival": 330.47,
+        "departure": 333.09,
+        "minClearance": 186.684,
+        "maxAngle": 25.489,
+        "maxZoom": 1.478,
+        "maxTargetSpeed": 0.751
+      },
+      {
+        "name": "high-court",
+        "arrival": 336.58,
+        "departure": 337.8,
+        "minClearance": 42.366,
+        "maxAngle": 38.075,
+        "maxZoom": 2.368,
+        "maxTargetSpeed": 1.211
+      },
+      {
+        "name": "hill",
+        "arrival": 341.24,
+        "departure": 343,
+        "minClearance": 42.437,
+        "maxAngle": 59.31,
+        "maxZoom": 1.623,
+        "maxTargetSpeed": 0.842
+      },
+      {
+        "name": "gallery",
+        "arrival": 345.98,
+        "departure": 347.5,
+        "minClearance": 124.119,
+        "maxAngle": 16.282,
+        "maxZoom": 1.645,
+        "maxTargetSpeed": 0.901
+      },
+      {
+        "name": "construction",
+        "arrival": 351.23,
+        "departure": 360.04,
+        "minClearance": 124.219,
+        "maxAngle": 11.925,
+        "maxZoom": 1.258,
+        "maxTargetSpeed": 0.677
+      },
+      {
+        "name": "parliament",
+        "arrival": 365.28,
+        "departure": 369.13,
+        "minClearance": 110.93,
+        "maxAngle": 4.601,
+        "maxZoom": 0.115,
+        "maxTargetSpeed": 0.036
+      },
+      {
+        "name": "assembly",
+        "arrival": 372.74,
+        "departure": 373.73,
+        "minClearance": 84.267,
+        "maxAngle": 40.896,
+        "maxZoom": 1.919,
+        "maxTargetSpeed": 0.994
+      },
+      {
+        "name": "gungahlin",
+        "arrival": 376.87,
+        "departure": 377.63,
+        "minClearance": 84.296,
+        "maxAngle": 36.03,
+        "maxZoom": 2.479,
+        "maxTargetSpeed": 1.337
+      },
+      {
+        "name": "soldier",
+        "arrival": 380.62,
+        "departure": 382.03,
+        "minClearance": 80.106,
+        "maxAngle": 28.365,
+        "maxZoom": 2.611,
+        "maxTargetSpeed": 1.414
+      },
+      {
+        "name": "hospital",
+        "arrival": 385.45,
+        "departure": 389.16,
+        "minClearance": 80.121,
+        "maxAngle": 40.717,
+        "maxZoom": 2.129,
+        "maxTargetSpeed": 1.095
+      },
+      {
+        "name": "museum",
+        "arrival": 395.38,
+        "departure": 398.05,
+        "minClearance": 114.438,
+        "maxAngle": 24.007,
+        "maxZoom": 0.135,
+        "maxTargetSpeed": 0.006
+      },
+      {
+        "name": "stromlo",
+        "arrival": 403.48,
+        "departure": 408.42,
+        "minClearance": 38.467,
+        "maxAngle": 30.957,
+        "maxZoom": 2.107,
+        "maxTargetSpeed": 1.069
+      },
+      {
+        "name": "duffy",
+        "arrival": 412.92,
+        "departure": 414.73,
+        "minClearance": 38.518,
+        "maxAngle": 35.127,
+        "maxZoom": 1.312,
+        "maxTargetSpeed": 0.668
+      },
+      {
+        "name": "planting",
+        "arrival": 419.29,
+        "departure": 420.83,
+        "minClearance": 583.329,
+        "maxAngle": 23.484,
+        "maxZoom": 0.928,
+        "maxTargetSpeed": 0.519
+      },
+      {
+        "name": "apology",
+        "arrival": 424.25,
+        "departure": 427.11,
+        "minClearance": 24.223,
+        "maxAngle": 30.507,
+        "maxZoom": 2.302,
+        "maxTargetSpeed": 1.17
+      },
+      {
+        "name": "owl",
+        "arrival": 431.71,
+        "departure": 434.47,
+        "minClearance": 1.8,
+        "maxAngle": 44.044,
+        "maxZoom": 3.282,
+        "maxTargetSpeed": 1.664
+      },
+      {
+        "name": "arboretum",
+        "arrival": 438.46,
+        "departure": 439.47,
+        "minClearance": 2.361,
+        "maxAngle": 46.922,
+        "maxZoom": 2.879,
+        "maxTargetSpeed": 1.636
+      },
+      {
+        "name": "centenary",
+        "arrival": 442.28,
+        "departure": 444.04,
+        "minClearance": 149.508,
+        "maxAngle": 29.492,
+        "maxZoom": 2.489,
+        "maxTargetSpeed": 1.348
+      },
+      {
+        "name": "northbourne",
+        "arrival": 446.91,
+        "departure": 447.61,
+        "minClearance": 234.169,
+        "maxAngle": 35.918,
+        "maxZoom": 1.225,
+        "maxTargetSpeed": 0.666
+      },
+      {
+        "name": "tram",
+        "arrival": 450.46,
+        "departure": 454.07,
+        "minClearance": 32.569,
+        "maxAngle": 25.68,
+        "maxZoom": 1.513,
+        "maxTargetSpeed": 0.69
+      },
+      {
+        "name": "balloon",
+        "arrival": 458.87,
+        "departure": 463.45,
+        "minClearance": 32.575,
+        "maxAngle": 37.924,
+        "maxZoom": 1.387,
+        "maxTargetSpeed": 0.707
+      },
+      {
+        "name": "molonglo-bridge",
+        "arrival": 468.66,
+        "departure": 470.99,
+        "minClearance": 116.187,
+        "maxAngle": 36.802,
+        "maxZoom": 1.663,
+        "maxTargetSpeed": 0.85
+      },
+      {
+        "name": "today",
+        "arrival": 475.43,
+        "departure": 480,
+        "minClearance": 116.196,
+        "maxAngle": 36.038,
+        "maxZoom": 1.499,
+        "maxTargetSpeed": 0.762
+      }
+    ]
+  },
+  "long": {
+    "frames": 19200,
+    "minimumGroundClearance": 1.8,
+    "groundCameraGuardFrames": 26,
+    "peakViewRotationDegSec": 40.299,
+    "angularAt": 338.825,
+    "peakLogRangeRate": 2.071,
+    "zoomAt": 430.749,
+    "maximumSpeed": 11701.317,
+    "largestRelativeVerticalChange": 0.058,
+    "peakTargetRangesPerSec": 1.08,
+    "motion": [
+      {
+        "name": "country",
+        "arrival": 0,
+        "departure": 12.6,
+        "minClearance": 1030.821,
+        "maxAngle": 0,
+        "maxZoom": 0.009,
+        "maxTargetSpeed": 0.001
+      },
+      {
+        "name": "river",
+        "arrival": 18.36,
+        "departure": 22.21,
+        "minClearance": 447.266,
+        "maxAngle": 10.242,
+        "maxZoom": 0.13,
+        "maxTargetSpeed": 0.08
+      },
+      {
+        "name": "banks",
+        "arrival": 28.88,
+        "departure": 33.03,
+        "minClearance": 19.933,
+        "maxAngle": 16.831,
+        "maxZoom": 0.656,
+        "maxTargetSpeed": 0.334
+      },
+      {
+        "name": "plain",
+        "arrival": 38.06,
+        "departure": 50.41,
+        "minClearance": 19.939,
+        "maxAngle": 15.001,
+        "maxZoom": 0.605,
+        "maxTargetSpeed": 0.303
+      },
+      {
+        "name": "canberry",
+        "arrival": 57.35,
+        "departure": 62.27,
+        "minClearance": 18.543,
+        "maxAngle": 14.83,
+        "maxZoom": 0.476,
+        "maxTargetSpeed": 0.246
+      },
+      {
+        "name": "duntroon",
+        "arrival": 68.5,
+        "departure": 70.98,
+        "minClearance": 18.551,
+        "maxAngle": 13.083,
+        "maxZoom": 1.073,
+        "maxTargetSpeed": 0.546
+      },
+      {
+        "name": "johns",
+        "arrival": 76.16,
+        "departure": 80.67,
+        "minClearance": 17.263,
+        "maxAngle": 14.128,
+        "maxZoom": 1.141,
+        "maxTargetSpeed": 0.582
+      },
+      {
+        "name": "blundells",
+        "arrival": 86.21,
+        "departure": 91.57,
+        "minClearance": 14.031,
+        "maxAngle": 7.576,
+        "maxZoom": 0.781,
+        "maxTargetSpeed": 0.405
+      },
+      {
+        "name": "spire",
+        "arrival": 96.35,
+        "departure": 98.51,
+        "minClearance": 14.033,
+        "maxAngle": 11.56,
+        "maxZoom": 0.896,
+        "maxTargetSpeed": 0.46
+      },
+      {
+        "name": "site",
+        "arrival": 102.93,
+        "departure": 108.6,
+        "minClearance": 30.099,
+        "maxAngle": 19.178,
+        "maxZoom": 0.753,
+        "maxTargetSpeed": 0.173
+      },
+      {
+        "name": "design",
+        "arrival": 116.25,
+        "departure": 124.13,
+        "minClearance": 2267.958,
+        "maxAngle": 10.824,
+        "maxZoom": 0.007,
+        "maxTargetSpeed": 0.005
+      },
+      {
+        "name": "naming",
+        "arrival": 130.35,
+        "departure": 136.2,
+        "minClearance": 12.146,
+        "maxAngle": 6.225,
+        "maxZoom": 0.407,
+        "maxTargetSpeed": 0.097
+      },
+      {
+        "name": "powerhouse",
+        "arrival": 143.12,
+        "departure": 151.73,
+        "minClearance": 12.147,
+        "maxAngle": 6.564,
+        "maxZoom": 0.593,
+        "maxTargetSpeed": 0.302
+      },
+      {
+        "name": "railway",
+        "arrival": 156.77,
+        "departure": 159.96,
+        "minClearance": 17.971,
+        "maxAngle": 7.638,
+        "maxZoom": 0.558,
+        "maxTargetSpeed": 0.292
+      },
+      {
+        "name": "westlake",
+        "arrival": 163.63,
+        "departure": 165.71,
+        "minClearance": 17.972,
+        "maxAngle": 18.333,
+        "maxZoom": 1.098,
+        "maxTargetSpeed": 0.559
+      },
+      {
+        "name": "civic",
+        "arrival": 169.55,
+        "departure": 172.61,
+        "minClearance": 26.691,
+        "maxAngle": 9.818,
+        "maxZoom": 0.953,
+        "maxTargetSpeed": 0.492
+      },
+      {
+        "name": "old",
+        "arrival": 177.82,
+        "departure": 185.3,
+        "minClearance": 26.693,
+        "maxAngle": 15.836,
+        "maxZoom": 0.758,
+        "maxTargetSpeed": 0.388
+      },
+      {
+        "name": "suburbs",
+        "arrival": 190.15,
+        "departure": 192.96,
+        "minClearance": 45.382,
+        "maxAngle": 11.958,
+        "maxZoom": 0.565,
+        "maxTargetSpeed": 0.289
+      },
+      {
+        "name": "memorial",
+        "arrival": 197.38,
+        "departure": 201.46,
+        "minClearance": 56.002,
+        "maxAngle": 18.674,
+        "maxZoom": 0.516,
+        "maxTargetSpeed": 0.263
+      },
+      {
+        "name": "valley",
+        "arrival": 207.72,
+        "departure": 208.94,
+        "minClearance": 56.003,
+        "maxAngle": 25.407,
+        "maxZoom": 0.541,
+        "maxTargetSpeed": 0.254
+      },
+      {
+        "name": "racecourse",
+        "arrival": 212.53,
+        "departure": 214.29,
+        "minClearance": 468.35,
+        "maxAngle": 24.051,
+        "maxZoom": 0.499,
+        "maxTargetSpeed": 0.234
+      },
+      {
+        "name": "excavation",
+        "arrival": 218.81,
+        "departure": 223.58,
+        "minClearance": 5.709,
+        "maxAngle": 17.508,
+        "maxZoom": 0.918,
+        "maxTargetSpeed": 0.352
+      },
+      {
+        "name": "kings",
+        "arrival": 228.03,
+        "departure": 231.67,
+        "minClearance": 5.709,
+        "maxAngle": 23.483,
+        "maxZoom": 1.007,
+        "maxTargetSpeed": 0.513
+      },
+      {
+        "name": "scrivener",
+        "arrival": 236.83,
+        "departure": 242,
+        "minClearance": 91.64,
+        "maxAngle": 16.903,
+        "maxZoom": 1.065,
+        "maxTargetSpeed": 0.548
+      },
+      {
+        "name": "commonwealth",
+        "arrival": 246.95,
+        "departure": 248.72,
+        "minClearance": 91.664,
+        "maxAngle": 22.383,
+        "maxZoom": 1.117,
+        "maxTargetSpeed": 0.572
+      },
+      {
+        "name": "fill",
+        "arrival": 253.65,
+        "departure": 267.66,
+        "minClearance": 120.508,
+        "maxAngle": 20.026,
+        "maxZoom": 0.408,
+        "maxTargetSpeed": 0.05
+      },
+      {
+        "name": "sailing",
+        "arrival": 270.5,
+        "departure": 272.21,
+        "minClearance": 114.016,
+        "maxAngle": 10.211,
+        "maxZoom": 0.561,
+        "maxTargetSpeed": 0.07
+      },
+      {
+        "name": "inauguration",
+        "arrival": 274.97,
+        "departure": 278.31,
+        "minClearance": 114.025,
+        "maxAngle": 5.977,
+        "maxZoom": 0.125,
+        "maxTargetSpeed": 0.037
+      },
+      {
+        "name": "parade",
+        "arrival": 281.18,
+        "departure": 282.08,
+        "minClearance": 221.189,
+        "maxAngle": 11.37,
+        "maxZoom": 0.519,
+        "maxTargetSpeed": 0.315
+      },
+      {
+        "name": "valleys",
+        "arrival": 285.59,
+        "departure": 287.75,
+        "minClearance": 240.525,
+        "maxAngle": 22.879,
+        "maxZoom": 0.64,
+        "maxTargetSpeed": 0.333
+      },
+      {
+        "name": "library",
+        "arrival": 291.96,
+        "departure": 293.4,
+        "minClearance": 57.869,
+        "maxAngle": 25.125,
+        "maxZoom": 0.852,
+        "maxTargetSpeed": 0.393
+      },
+      {
+        "name": "carillon",
+        "arrival": 297.14,
+        "departure": 298.94,
+        "minClearance": 49.509,
+        "maxAngle": 25.418,
+        "maxZoom": 1.057,
+        "maxTargetSpeed": 0.564
+      },
+      {
+        "name": "jet",
+        "arrival": 300.64,
+        "departure": 301.42,
+        "minClearance": 49.52,
+        "maxAngle": 11.367,
+        "maxZoom": 1.566,
+        "maxTargetSpeed": 1.08
+      },
+      {
+        "name": "embassy",
+        "arrival": 304.79,
+        "departure": 306.6,
+        "minClearance": 2.292,
+        "maxAngle": 25.21,
+        "maxZoom": 1.458,
+        "maxTargetSpeed": 0.74
+      },
+      {
+        "name": "protest",
+        "arrival": 309.66,
+        "departure": 312.46,
+        "minClearance": 2.293,
+        "maxAngle": 16.206,
+        "maxZoom": 0.531,
+        "maxTargetSpeed": 0.056
+      },
+      {
+        "name": "dismissal",
+        "arrival": 315.77,
+        "departure": 319.52,
+        "minClearance": 19.15,
+        "maxAngle": 15.628,
+        "maxZoom": 0.219,
+        "maxTargetSpeed": 0.182
+      },
+      {
+        "name": "tuggeranong",
+        "arrival": 323.98,
+        "departure": 325.31,
+        "minClearance": 19.157,
+        "maxAngle": 20.758,
+        "maxZoom": 1.427,
+        "maxTargetSpeed": 0.723
+      },
+      {
+        "name": "tower",
+        "arrival": 330.47,
+        "departure": 333.09,
+        "minClearance": 186.684,
+        "maxAngle": 17.294,
+        "maxZoom": 1.003,
+        "maxTargetSpeed": 0.51
+      },
+      {
+        "name": "high-court",
+        "arrival": 336.58,
+        "departure": 337.8,
+        "minClearance": 42.367,
+        "maxAngle": 25.842,
+        "maxZoom": 1.608,
+        "maxTargetSpeed": 0.823
+      },
+      {
+        "name": "hill",
+        "arrival": 341.24,
+        "departure": 343,
+        "minClearance": 42.369,
+        "maxAngle": 40.299,
+        "maxZoom": 1.103,
+        "maxTargetSpeed": 0.571
+      },
+      {
+        "name": "gallery",
+        "arrival": 345.98,
+        "departure": 347.5,
+        "minClearance": 124.119,
+        "maxAngle": 10.278,
+        "maxZoom": 1.099,
+        "maxTargetSpeed": 0.57
+      },
+      {
+        "name": "construction",
+        "arrival": 351.23,
+        "departure": 360.04,
+        "minClearance": 124.149,
+        "maxAngle": 7.531,
+        "maxZoom": 0.795,
+        "maxTargetSpeed": 0.427
+      },
+      {
+        "name": "parliament",
+        "arrival": 365.28,
+        "departure": 369.13,
+        "minClearance": 110.93,
+        "maxAngle": 2.904,
+        "maxZoom": 0.073,
+        "maxTargetSpeed": 0.023
+      },
+      {
+        "name": "assembly",
+        "arrival": 372.74,
+        "departure": 373.73,
+        "minClearance": 84.263,
+        "maxAngle": 25.853,
+        "maxZoom": 1.212,
+        "maxTargetSpeed": 0.628
+      },
+      {
+        "name": "gungahlin",
+        "arrival": 376.87,
+        "departure": 377.63,
+        "minClearance": 84.269,
+        "maxAngle": 22.774,
+        "maxZoom": 1.565,
+        "maxTargetSpeed": 0.846
+      },
+      {
+        "name": "soldier",
+        "arrival": 380.62,
+        "departure": 382.03,
+        "minClearance": 80.105,
+        "maxAngle": 17.899,
+        "maxZoom": 1.648,
+        "maxTargetSpeed": 0.892
+      },
+      {
+        "name": "hospital",
+        "arrival": 385.45,
+        "departure": 389.16,
+        "minClearance": 80.15,
+        "maxAngle": 25.669,
+        "maxZoom": 1.344,
+        "maxTargetSpeed": 0.692
+      },
+      {
+        "name": "museum",
+        "arrival": 395.38,
+        "departure": 398.05,
+        "minClearance": 114.442,
+        "maxAngle": 15.157,
+        "maxZoom": 0.085,
+        "maxTargetSpeed": 0.004
+      },
+      {
+        "name": "stromlo",
+        "arrival": 403.48,
+        "departure": 408.42,
+        "minClearance": 38.467,
+        "maxAngle": 19.524,
+        "maxZoom": 1.33,
+        "maxTargetSpeed": 0.675
+      },
+      {
+        "name": "duffy",
+        "arrival": 412.92,
+        "departure": 414.73,
+        "minClearance": 38.468,
+        "maxAngle": 22.191,
+        "maxZoom": 0.828,
+        "maxTargetSpeed": 0.421
+      },
+      {
+        "name": "planting",
+        "arrival": 419.29,
+        "departure": 420.83,
+        "minClearance": 583.186,
+        "maxAngle": 14.836,
+        "maxZoom": 0.586,
+        "maxTargetSpeed": 0.327
+      },
+      {
+        "name": "apology",
+        "arrival": 424.25,
+        "departure": 427.11,
+        "minClearance": 24.223,
+        "maxAngle": 19.249,
+        "maxZoom": 1.453,
+        "maxTargetSpeed": 0.739
+      },
+      {
+        "name": "owl",
+        "arrival": 431.71,
+        "departure": 434.47,
+        "minClearance": 1.8,
+        "maxAngle": 27.785,
+        "maxZoom": 2.071,
+        "maxTargetSpeed": 1.05
+      },
+      {
+        "name": "arboretum",
+        "arrival": 438.46,
+        "departure": 439.47,
+        "minClearance": 2.352,
+        "maxAngle": 29.643,
+        "maxZoom": 1.817,
+        "maxTargetSpeed": 1.031
+      },
+      {
+        "name": "centenary",
+        "arrival": 442.28,
+        "departure": 444.04,
+        "minClearance": 149.315,
+        "maxAngle": 18.607,
+        "maxZoom": 1.572,
+        "maxTargetSpeed": 0.852
+      },
+      {
+        "name": "northbourne",
+        "arrival": 446.91,
+        "departure": 447.61,
+        "minClearance": 234.286,
+        "maxAngle": 22.689,
+        "maxZoom": 0.774,
+        "maxTargetSpeed": 0.42
+      },
+      {
+        "name": "tram",
+        "arrival": 450.46,
+        "departure": 454.07,
+        "minClearance": 32.569,
+        "maxAngle": 16.213,
+        "maxZoom": 0.955,
+        "maxTargetSpeed": 0.437
+      },
+      {
+        "name": "balloon",
+        "arrival": 458.87,
+        "departure": 463.45,
+        "minClearance": 32.569,
+        "maxAngle": 23.919,
+        "maxZoom": 0.875,
+        "maxTargetSpeed": 0.446
+      },
+      {
+        "name": "molonglo-bridge",
+        "arrival": 468.66,
+        "departure": 470.99,
+        "minClearance": 116.185,
+        "maxAngle": 23.25,
+        "maxZoom": 1.05,
+        "maxTargetSpeed": 0.537
+      },
+      {
+        "name": "today",
+        "arrival": 475.43,
+        "departure": 480,
+        "minClearance": 116.218,
+        "maxAngle": 22.717,
+        "maxZoom": 0.946,
+        "maxTargetSpeed": 0.481
+      }
+    ]
+  },
+  "envelope": {}
+}

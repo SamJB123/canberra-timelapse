@@ -1,0 +1,142 @@
+{
+  "bridge decks": {
+    "count": 1391,
+    "first": 1958.0,
+    "last": 2024.7
+  },
+  "community paths": {
+    "count": 66072,
+    "first": 1950.0,
+    "last": 2026.0
+  },
+  "cycle lanes": {
+    "count": 2286,
+    "first": 1999.0,
+    "last": 2026.0
+  },
+  "extra apron": {
+    "count": 4,
+    "first": 1998,
+    "last": 1998
+  },
+  "extra parking": {
+    "count": 217,
+    "first": 1926,
+    "last": 2026
+  },
+  "extra pitch": {
+    "count": 472,
+    "first": 1926,
+    "last": 2026
+  },
+  "extra rail": {
+    "count": 54,
+    "first": 1914,
+    "last": 1914
+  },
+  "extra runway": {
+    "count": 4,
+    "first": 1940,
+    "last": 1940
+  },
+  "extra taxiway": {
+    "count": 111,
+    "first": 1998,
+    "last": 1998
+  },
+  "extra tram": {
+    "count": 129,
+    "first": 2019.3,
+    "last": 2019.3
+  },
+  "lane markings": {
+    "count": 8618,
+    "first": 1914.0,
+    "last": 2024.8
+  },
+  "modern trees": {
+    "count": 1541200,
+    "first": 1913,
+    "last": 2024
+  },
+  "natural woodland": {
+    "count": 1642530,
+    "first": 0,
+    "last": 0
+  },
+  "ordinary buildings": {
+    "count": 164679,
+    "first": 1898.9,
+    "last": 2026.8
+  },
+  "other impoundments": {
+    "count": 119,
+    "first": 1915,
+    "last": 2011
+  },
+  "paved vertices": {
+    "count": 1055254,
+    "first": 1912.0,
+    "last": 2025.4
+  },
+  "pavement assets": {
+    "count": 2327,
+    "first": 1950.0,
+    "last": 2026.0
+  },
+  "precinct bed": {
+    "count": 609,
+    "first": 1934,
+    "last": 2019
+  },
+  "precinct hedge": {
+    "count": 285,
+    "first": 1934,
+    "last": 1971
+  },
+  "precinct lawn": {
+    "count": 629,
+    "first": 1927,
+    "last": 2019
+  },
+  "precinct path": {
+    "count": 1070,
+    "first": 1945,
+    "last": 2019
+  },
+  "precinct pond": {
+    "count": 18,
+    "first": 1945,
+    "last": 2019
+  },
+  "precinct sand": {
+    "count": 2,
+    "first": 1965,
+    "last": 1970
+  },
+  "precinct walk": {
+    "count": 4147,
+    "first": 1934,
+    "last": 2019
+  },
+  "road sections": {
+    "count": 49794,
+    "first": 1912.0,
+    "last": 2023.8
+  },
+  "service aisles": {
+    "count": 4818,
+    "first": 1946.0,
+    "last": 2026.0
+  },
+  "street lighting": {
+    "count": 73813,
+    "first": 1950.0,
+    "last": 2026.0
+  },
+  "woodland changes": {
+    "count": 773687,
+    "first": 1824,
+    "last": 2025
+  }
+}

@@ -1,0 +1,849 @@
+[
+  {
+    "name": "Lyneham",
+    "start": 1949,
+    "end": 1966,
+    "x": 875,
+    "z": -6290
+  },
+  {
+    "name": "Dickson",
+    "start": 1949,
+    "end": 1966,
+    "x": 1842,
+    "z": -4823
+  },
+  {
+    "name": "O'Connor",
+    "start": 1949,
+    "end": 1966,
+    "x": -538,
+    "z": -4450
+  },
+  {
+    "name": "Ainslie",
+    "start": 1925,
+    "end": 1966,
+    "x": 2390,
+    "z": -3768
+  },
+  {
+    "name": "Turner",
+    "start": 1949,
+    "end": 1966,
+    "x": 246,
+    "z": -3070
+  },
+  {
+    "name": "Braddon",
+    "start": 1925,
+    "end": 1966,
+    "x": 1259,
+    "z": -2833
+  },
+  {
+    "name": "Acton",
+    "start": 1911,
+    "end": 1970,
+    "x": -847,
+    "z": -1282
+  },
+  {
+    "name": "City",
+    "start": 1926,
+    "end": 1969,
+    "x": 640,
+    "z": -1687
+  },
+  {
+    "name": "Reid",
+    "start": 1926,
+    "end": 1958,
+    "x": 1728,
+    "z": -1516
+  },
+  {
+    "name": "Campbell",
+    "start": 1956,
+    "end": 1972,
+    "x": 3256,
+    "z": -510
+  },
+  {
+    "name": "Russell",
+    "start": 1959,
+    "end": 1971,
+    "x": 2513,
+    "z": 209
+  },
+  {
+    "name": "Downer",
+    "start": 1959,
+    "end": 1969,
+    "x": 2032,
+    "z": -5809
+  },
+  {
+    "name": "Watson",
+    "start": 1959,
+    "end": 1969,
+    "x": 3501,
+    "z": -6779
+  },
+  {
+    "name": "Hackett",
+    "start": 1959,
+    "end": 1969,
+    "x": 3836,
+    "z": -5138
+  },
+  {
+    "name": "Parkes",
+    "start": 1924,
+    "end": 1976,
+    "x": 1140,
+    "z": -49
+  },
+  {
+    "name": "Yarralumla",
+    "start": 1947,
+    "end": 1970,
+    "x": -2168,
+    "z": 614
+  },
+  {
+    "name": "Capital Hill",
+    "start": 1980,
+    "end": 1988,
+    "x": 144,
+    "z": 1289
+  },
+  {
+    "name": "Barton",
+    "start": 1926,
+    "end": 1966,
+    "x": 1602,
+    "z": 1224
+  },
+  {
+    "name": "Deakin",
+    "start": 1947,
+    "end": 1970,
+    "x": -1816,
+    "z": 2469
+  },
+  {
+    "name": "Forrest",
+    "start": 1926,
+    "end": 1966,
+    "x": 158,
+    "z": 2292
+  },
+  {
+    "name": "Kingston",
+    "start": 1922,
+    "end": 1967,
+    "x": 2142,
+    "z": 2115
+  },
+  {
+    "name": "Narrabundah",
+    "start": 1947,
+    "end": 1965,
+    "x": 2333,
+    "z": 4390
+  },
+  {
+    "name": "Griffith",
+    "start": 1926,
+    "end": 1966,
+    "x": 1258,
+    "z": 3216
+  },
+  {
+    "name": "Red Hill",
+    "start": 1952,
+    "end": 1972,
+    "x": -268,
+    "z": 4083
+  },
+  {
+    "name": "Pialligo",
+    "start": 1914,
+    "end": 1994,
+    "x": 6148,
+    "z": 1792
+  },
+  {
+    "name": "Canberra Airport",
+    "start": 1939,
+    "end": 2014,
+    "x": 6482,
+    "z": 1015
+  },
+  {
+    "name": "Hughes",
+    "start": 1962,
+    "end": 1972,
+    "x": -2602,
+    "z": 3947
+  },
+  {
+    "name": "Curtin",
+    "start": 1962,
+    "end": 1972,
+    "x": -4174,
+    "z": 3023
+  },
+  {
+    "name": "Lyons",
+    "start": 1962,
+    "end": 1972,
+    "x": -4522,
+    "z": 4783
+  },
+  {
+    "name": "Garran",
+    "start": 1962,
+    "end": 1972,
+    "x": -1387,
+    "z": 4951
+  },
+  {
+    "name": "Pearce",
+    "start": 1965,
+    "end": 1973,
+    "x": -3720,
+    "z": 7204
+  },
+  {
+    "name": "Torrens",
+    "start": 1965,
+    "end": 1973,
+    "x": -3349,
+    "z": 8301
+  },
+  {
+    "name": "Mawson",
+    "start": 1965,
+    "end": 1973,
+    "x": -2340,
+    "z": 7358
+  },
+  {
+    "name": "Farrer",
+    "start": 1965,
+    "end": 1973,
+    "x": -1792,
+    "z": 8852
+  },
+  {
+    "name": "O'Malley",
+    "start": 1976,
+    "end": 1998,
+    "x": -1017,
+    "z": 6194
+  },
+  {
+    "name": "Isaacs",
+    "start": 1986,
+    "end": 1994,
+    "x": -805,
+    "z": 7981
+  },
+  {
+    "name": "Chifley",
+    "start": 1965,
+    "end": 1973,
+    "x": -4289,
+    "z": 6210
+  },
+  {
+    "name": "Phillip",
+    "start": 1966,
+    "end": 1981,
+    "x": -2995,
+    "z": 5530
+  },
+  {
+    "name": "Weston",
+    "start": 1968,
+    "end": 1979,
+    "x": -5885,
+    "z": 3860
+  },
+  {
+    "name": "Waramanga",
+    "start": 1968,
+    "end": 1979,
+    "x": -5625,
+    "z": 6129
+  },
+  {
+    "name": "Fisher",
+    "start": 1968,
+    "end": 1979,
+    "x": -6120,
+    "z": 7045
+  },
+  {
+    "name": "Chapman",
+    "start": 1968,
+    "end": 1979,
+    "x": -7877,
+    "z": 6450
+  },
+  {
+    "name": "Rivett",
+    "start": 1968,
+    "end": 1979,
+    "x": -7812,
+    "z": 5439
+  },
+  {
+    "name": "Duffy",
+    "start": 1968,
+    "end": 1979,
+    "x": -8331,
+    "z": 4040
+  },
+  {
+    "name": "Holder",
+    "start": 1968,
+    "end": 1979,
+    "x": -7034,
+    "z": 4056
+  },
+  {
+    "name": "Stirling",
+    "start": 1968,
+    "end": 1979,
+    "x": -6781,
+    "z": 5745
+  },
+  {
+    "name": "Uriarra Village",
+    "start": 1928,
+    "end": 1960,
+    "x": -18000,
+    "z": -392
+  },
+  {
+    "name": "Giralang",
+    "start": 1974,
+    "end": 1985,
+    "x": -2220,
+    "z": -9560
+  },
+  {
+    "name": "Kaleen",
+    "start": 1974,
+    "end": 1985,
+    "x": -1054,
+    "z": -7664
+  },
+  {
+    "name": "Bruce",
+    "start": 1968,
+    "end": 2018,
+    "x": -2692,
+    "z": -5744
+  },
+  {
+    "name": "Aranda",
+    "start": 1966,
+    "end": 1972,
+    "x": -3742,
+    "z": -4356
+  },
+  {
+    "name": "Cook",
+    "start": 1966,
+    "end": 1972,
+    "x": -5027,
+    "z": -4156
+  },
+  {
+    "name": "Macquarie",
+    "start": 1966,
+    "end": 1972,
+    "x": -5285,
+    "z": -5158
+  },
+  {
+    "name": "Belconnen",
+    "start": 1968,
+    "end": 1988,
+    "x": -4849,
+    "z": -6881
+  },
+  {
+    "name": "Florey",
+    "start": 1978,
+    "end": 1987,
+    "x": -6420,
+    "z": -7993
+  },
+  {
+    "name": "Page",
+    "start": 1968,
+    "end": 1976,
+    "x": -6470,
+    "z": -6578
+  },
+  {
+    "name": "Weetangera",
+    "start": 1968,
+    "end": 1976,
+    "x": -6515,
+    "z": -5296
+  },
+  {
+    "name": "Hawker",
+    "start": 1968,
+    "end": 1976,
+    "x": -7697,
+    "z": -5662
+  },
+  {
+    "name": "Scullin",
+    "start": 1968,
+    "end": 1976,
+    "x": -7450,
+    "z": -7043
+  },
+  {
+    "name": "Latham",
+    "start": 1968,
+    "end": 1976,
+    "x": -8085,
+    "z": -9070
+  },
+  {
+    "name": "Higgins",
+    "start": 1968,
+    "end": 1976,
+    "x": -8522,
+    "z": -7302
+  },
+  {
+    "name": "Holt",
+    "start": 1968,
+    "end": 1976,
+    "x": -9898,
+    "z": -8217
+  },
+  {
+    "name": "Macgregor",
+    "start": 1972,
+    "end": 1981,
+    "x": -9948,
+    "z": -9839
+  },
+  {
+    "name": "Charnwood",
+    "start": 1972,
+    "end": 1981,
+    "x": -7822,
+    "z": -10863
+  },
+  {
+    "name": "Flynn",
+    "start": 1972,
+    "end": 1981,
+    "x": -6923,
+    "z": -10224
+  },
+  {
+    "name": "Melba",
+    "start": 1972,
+    "end": 1981,
+    "x": -6022,
+    "z": -9727
+  },
+  {
+    "name": "Evatt",
+    "start": 1972,
+    "end": 1981,
+    "x": -4677,
+    "z": -9507
+  },
+  {
+    "name": "Mckellar",
+    "start": 1981,
+    "end": 1991,
+    "x": -3953,
+    "z": -8862
+  },
+  {
+    "name": "Spence",
+    "start": 1972,
+    "end": 1981,
+    "x": -5065,
+    "z": -10967
+  },
+  {
+    "name": "Fraser",
+    "start": 1972,
+    "end": 1981,
+    "x": -6782,
+    "z": -11783
+  },
+  {
+    "name": "Dunlop",
+    "start": 1994,
+    "end": 2013,
+    "x": -9112,
+    "z": -11575
+  },
+  {
+    "name": "Lawson",
+    "start": 2014,
+    "end": 2025,
+    "x": -2954,
+    "z": -8008
+  },
+  {
+    "name": "Kambah",
+    "start": 1974,
+    "end": 1983,
+    "x": -6082,
+    "z": 9818
+  },
+  {
+    "name": "Wanniassa",
+    "start": 1974,
+    "end": 1983,
+    "x": -3125,
+    "z": 11158
+  },
+  {
+    "name": "Monash",
+    "start": 1978,
+    "end": 1988,
+    "x": -3181,
+    "z": 13157
+  },
+  {
+    "name": "Gowrie",
+    "start": 1978,
+    "end": 1988,
+    "x": -1501,
+    "z": 12761
+  },
+  {
+    "name": "Fadden",
+    "start": 1978,
+    "end": 1988,
+    "x": -704,
+    "z": 11671
+  },
+  {
+    "name": "Macarthur",
+    "start": 1978,
+    "end": 1988,
+    "x": 564,
+    "z": 12061
+  },
+  {
+    "name": "Richardson",
+    "start": 1981,
+    "end": 1992,
+    "x": -1103,
+    "z": 14549
+  },
+  {
+    "name": "Gilmore",
+    "start": 1981,
+    "end": 1992,
+    "x": 1143,
+    "z": 13173
+  },
+  {
+    "name": "Chisholm",
+    "start": 1981,
+    "end": 1992,
+    "x": -95,
+    "z": 13918
+  },
+  {
+    "name": "Theodore",
+    "start": 1981,
+    "end": 1992,
+    "x": -623,
+    "z": 16970
+  },
+  {
+    "name": "Calwell",
+    "start": 1981,
+    "end": 1992,
+    "x": -1743,
+    "z": 15923
+  },
+  {
+    "name": "Isabella Plains",
+    "start": 1981,
+    "end": 1992,
+    "x": -2909,
+    "z": 14523
+  },
+  {
+    "name": "Conder",
+    "start": 1989,
+    "end": 2003,
+    "x": -2047,
+    "z": 18013
+  },
+  {
+    "name": "Banks",
+    "start": 1989,
+    "end": 2003,
+    "x": -2495,
+    "z": 19406
+  },
+  {
+    "name": "Greenway",
+    "start": 1985,
+    "end": 2017,
+    "x": -5527,
+    "z": 13119
+  },
+  {
+    "name": "Gordon",
+    "start": 1988,
+    "end": 2002,
+    "x": -3786,
+    "z": 17685
+  },
+  {
+    "name": "Bonython",
+    "start": 1988,
+    "end": 2002,
+    "x": -4348,
+    "z": 15074
+  },
+  {
+    "name": "Oxley",
+    "start": 1981,
+    "end": 1992,
+    "x": -4260,
+    "z": 12440
+  },
+  {
+    "name": "Tharwa",
+    "start": 1862,
+    "end": 1994,
+    "x": -5876,
+    "z": 23650
+  },
+  {
+    "name": "Mitchell",
+    "start": 1970,
+    "end": 2013,
+    "x": 1441,
+    "z": -8592
+  },
+  {
+    "name": "Taylor",
+    "start": 2017,
+    "end": 2026,
+    "x": -1041,
+    "z": -16645
+  },
+  {
+    "name": "Moncrieff",
+    "start": 2015,
+    "end": 2023,
+    "x": -242,
+    "z": -15295
+  },
+  {
+    "name": "Casey",
+    "start": 2009,
+    "end": 2019,
+    "x": -2228,
+    "z": -14429
+  },
+  {
+    "name": "Ngunnawal",
+    "start": 1992,
+    "end": 2012,
+    "x": -716,
+    "z": -13755
+  },
+  {
+    "name": "Amaroo",
+    "start": 1992,
+    "end": 2012,
+    "x": 800,
+    "z": -14078
+  },
+  {
+    "name": "Nicholls",
+    "start": 1992,
+    "end": 2012,
+    "x": -2114,
+    "z": -12190
+  },
+  {
+    "name": "Palmerston",
+    "start": 1990,
+    "end": 1996,
+    "x": -43,
+    "z": -11336
+  },
+  {
+    "name": "Gungahlin",
+    "start": 1996,
+    "end": 2023,
+    "x": 1503,
+    "z": -12159
+  },
+  {
+    "name": "Harrison",
+    "start": 2004,
+    "end": 2018,
+    "x": 3290,
+    "z": -10750
+  },
+  {
+    "name": "Crace",
+    "start": 2009,
+    "end": 2018,
+    "x": -1150,
+    "z": -10425
+  },
+  {
+    "name": "Franklin",
+    "start": 2006,
+    "end": 2016,
+    "x": 2119,
+    "z": -10734
+  },
+  {
+    "name": "Kenny",
+    "start": 2023,
+    "end": 2026,
+    "x": 3733,
+    "z": -8756
+  },
+  {
+    "name": "Forde",
+    "start": 2006,
+    "end": 2016,
+    "x": 2447,
+    "z": -14194
+  },
+  {
+    "name": "Throsby",
+    "start": 2016,
+    "end": 2024,
+    "x": 3826,
+    "z": -11863
+  },
+  {
+    "name": "Jacka",
+    "start": 2012,
+    "end": 2026,
+    "x": 1069,
+    "z": -16299
+  },
+  {
+    "name": "Bonner",
+    "start": 2009,
+    "end": 2018,
+    "x": 2193,
+    "z": -15559
+  },
+  {
+    "name": "Oaks Estate",
+    "start": 1884,
+    "end": 1972,
+    "x": 9495,
+    "z": 5032
+  },
+  {
+    "name": "Hume",
+    "start": 1972,
+    "end": 2010,
+    "x": 3712,
+    "z": 9947
+  },
+  {
+    "name": "Symonston",
+    "start": 1940,
+    "end": 1999,
+    "x": 3280,
+    "z": 5876
+  },
+  {
+    "name": "Beard",
+    "start": 2009,
+    "end": 2025,
+    "x": 7882,
+    "z": 5181
+  },
+  {
+    "name": "Hall",
+    "start": 1882,
+    "end": 1977,
+    "x": -4779,
+    "z": -14127
+  },
+  {
+    "name": "Wright",
+    "start": 2011,
+    "end": 2020,
+    "x": -8141,
+    "z": 2346
+  },
+  {
+    "name": "Coombs",
+    "start": 2013,
+    "end": 2024,
+    "x": -7331,
+    "z": 2084
+  },
+  {
+    "name": "Macnamara",
+    "start": 2022,
+    "end": 2026,
+    "x": -13050,
+    "z": -8855
+  },
+  {
+    "name": "Denman Prospect",
+    "start": 2015,
+    "end": 2026,
+    "x": -8915,
+    "z": -185
+  },
+  {
+    "name": "Molonglo",
+    "start": 2023,
+    "end": 2026,
+    "x": -7504,
+    "z": 142
+  },
+  {
+    "name": "Whitlam",
+    "start": 2020,
+    "end": 2026,
+    "x": -7833,
+    "z": -2332
+  },
+  {
+    "name": "Strathnairn",
+    "start": 2018,
+    "end": 2026,
+    "x": -12154,
+    "z": -7479
+  },
+  {
+    "name": "Fyshwick",
+    "start": 1949,
+    "end": 1980,
+    "x": 4331,
+    "z": 2878
+  }
+]

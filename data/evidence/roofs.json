@@ -1,0 +1,12 @@
+{
+  "pitched": 138230,
+  "hipped": 137427,
+  "gables": 782,
+  "complex": 85367,
+  "quadrangles": 52842,
+  "peakVertices": 551925,
+  "triangles": 1655764,
+  "rejected": 21,
+  "maxAreaDelta": 0.009884860700775879,
+  "bytes": 5073257
+}

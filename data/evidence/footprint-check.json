@@ -1,0 +1,823 @@
+{
+  "all": {
+    "n": 63088,
+    "noOverlap": 5348,
+    "aboveHalf": 30459,
+    "aboveThreeQuarters": 9533,
+    "median": 0.483
+  },
+  "byDivision": {
+    "ACTON": {
+      "n": 154,
+      "noOverlap": 34,
+      "aboveHalf": 69,
+      "aboveThreeQuarters": 35,
+      "median": 0.301
+    },
+    "AINSLIE": {
+      "n": 417,
+      "noOverlap": 9,
+      "aboveHalf": 320,
+      "aboveThreeQuarters": 168,
+      "median": 0.713
+    },
+    "AMAROO": {
+      "n": 551,
+      "noOverlap": 20,
+      "aboveHalf": 350,
+      "aboveThreeQuarters": 145,
+      "median": 0.642
+    },
+    "ARANDA": {
+      "n": 121,
+      "noOverlap": 17,
+      "aboveHalf": 48,
+      "aboveThreeQuarters": 7,
+      "median": 0.434
+    },
+    "BANKS": {
+      "n": 1427,
+      "noOverlap": 30,
+      "aboveHalf": 690,
+      "aboveThreeQuarters": 94,
+      "median": 0.493
+    },
+    "BARTON": {
+      "n": 83,
+      "noOverlap": 4,
+      "aboveHalf": 56,
+      "aboveThreeQuarters": 37,
+      "median": 0.702
+    },
+    "BEARD": {
+      "n": 33,
+      "noOverlap": 1,
+      "aboveHalf": 6,
+      "aboveThreeQuarters": 4,
+      "median": 0.104
+    },
+    "BELCONNEN": {
+      "n": 1139,
+      "noOverlap": 53,
+      "aboveHalf": 352,
+      "aboveThreeQuarters": 157,
+      "median": 0.278
+    },
+    "BONNER": {
+      "n": 118,
+      "noOverlap": 0,
+      "aboveHalf": 111,
+      "aboveThreeQuarters": 103,
+      "median": 0.839
+    },
+    "BONYTHON": {
+      "n": 900,
+      "noOverlap": 38,
+      "aboveHalf": 422,
+      "aboveThreeQuarters": 62,
+      "median": 0.473
+    },
+    "BRADDON": {
+      "n": 420,
+      "noOverlap": 8,
+      "aboveHalf": 255,
+      "aboveThreeQuarters": 140,
+      "median": 0.639
+    },
+    "BRUCE": {
+      "n": 1299,
+      "noOverlap": 68,
+      "aboveHalf": 737,
+      "aboveThreeQuarters": 319,
+      "median": 0.613
+    },
+    "CALWELL": {
+      "n": 934,
+      "noOverlap": 19,
+      "aboveHalf": 454,
+      "aboveThreeQuarters": 62,
+      "median": 0.492
+    },
+    "CAMPBELL": {
+      "n": 538,
+      "noOverlap": 30,
+      "aboveHalf": 368,
+      "aboveThreeQuarters": 255,
+      "median": 0.734
+    },
+    "CANBERRA AIRPORT": {
+      "n": 185,
+      "noOverlap": 76,
+      "aboveHalf": 82,
+      "aboveThreeQuarters": 51,
+      "median": 0.356
+    },
+    "CAPITAL HILL": {
+      "n": 9,
+      "noOverlap": 0,
+      "aboveHalf": 4,
+      "aboveThreeQuarters": 2,
+      "median": 0.028
+    },
+    "CASEY": {
+      "n": 522,
+      "noOverlap": 47,
+      "aboveHalf": 22,
+      "aboveThreeQuarters": 8,
+      "median": 0.134
+    },
+    "CHAPMAN": {
+      "n": 175,
+      "noOverlap": 19,
+      "aboveHalf": 56,
+      "aboveThreeQuarters": 6,
+      "median": 0.347
+    },
+    "CHARNWOOD": {
+      "n": 1282,
+      "noOverlap": 46,
+      "aboveHalf": 415,
+      "aboveThreeQuarters": 30,
+      "median": 0.42
+    },
+    "CHIFLEY": {
+      "n": 367,
+      "noOverlap": 7,
+      "aboveHalf": 278,
+      "aboveThreeQuarters": 179,
+      "median": 0.742
+    },
+    "CHISHOLM": {
+      "n": 507,
+      "noOverlap": 22,
+      "aboveHalf": 234,
+      "aboveThreeQuarters": 36,
+      "median": 0.476
+    },
+    "CITY": {
+      "n": 131,
+      "noOverlap": 7,
+      "aboveHalf": 85,
+      "aboveThreeQuarters": 56,
+      "median": 0.685
+    },
+    "CONDER": {
+      "n": 1446,
+      "noOverlap": 24,
+      "aboveHalf": 831,
+      "aboveThreeQuarters": 82,
+      "median": 0.534
+    },
+    "COOK": {
+      "n": 661,
+      "noOverlap": 74,
+      "aboveHalf": 169,
+      "aboveThreeQuarters": 45,
+      "median": 0.344
+    },
+    "COOMBS": {
+      "n": 441,
+      "noOverlap": 210,
+      "aboveHalf": 59,
+      "aboveThreeQuarters": 32,
+      "median": 0.043
+    },
+    "CRACE": {
+      "n": 196,
+      "noOverlap": 25,
+      "aboveHalf": 33,
+      "aboveThreeQuarters": 3,
+      "median": 0.176
+    },
+    "CURTIN": {
+      "n": 427,
+      "noOverlap": 7,
+      "aboveHalf": 291,
+      "aboveThreeQuarters": 121,
+      "median": 0.62
+    },
+    "DEAKIN": {
+      "n": 569,
+      "noOverlap": 16,
+      "aboveHalf": 325,
+      "aboveThreeQuarters": 128,
+      "median": 0.567
+    },
+    "DENMAN PROSPECT": {
+      "n": 365,
+      "noOverlap": 277,
+      "aboveHalf": 62,
+      "aboveThreeQuarters": 33,
+      "median": 0.0
+    },
+    "DICKSON": {
+      "n": 284,
+      "noOverlap": 7,
+      "aboveHalf": 203,
+      "aboveThreeQuarters": 107,
+      "median": 0.687
+    },
+    "DOWNER": {
+      "n": 198,
+      "noOverlap": 3,
+      "aboveHalf": 130,
+      "aboveThreeQuarters": 84,
+      "median": 0.719
+    },
+    "DUFFY": {
+      "n": 285,
+      "noOverlap": 51,
+      "aboveHalf": 95,
+      "aboveThreeQuarters": 25,
+      "median": 0.35
+    },
+    "DUNLOP": {
+      "n": 504,
+      "noOverlap": 17,
+      "aboveHalf": 378,
+      "aboveThreeQuarters": 124,
+      "median": 0.652
+    },
+    "EVATT": {
+      "n": 583,
+      "noOverlap": 28,
+      "aboveHalf": 192,
+      "aboveThreeQuarters": 35,
+      "median": 0.402
+    },
+    "FADDEN": {
+      "n": 241,
+      "noOverlap": 17,
+      "aboveHalf": 131,
+      "aboveThreeQuarters": 34,
+      "median": 0.514
+    },
+    "FARRER": {
+      "n": 268,
+      "noOverlap": 33,
+      "aboveHalf": 82,
+      "aboveThreeQuarters": 15,
+      "median": 0.359
+    },
+    "FISHER": {
+      "n": 319,
+      "noOverlap": 16,
+      "aboveHalf": 111,
+      "aboveThreeQuarters": 21,
+      "median": 0.363
+    },
+    "FLOREY": {
+      "n": 2323,
+      "noOverlap": 62,
+      "aboveHalf": 1321,
+      "aboveThreeQuarters": 154,
+      "median": 0.534
+    },
+    "FLYNN": {
+      "n": 247,
+      "noOverlap": 9,
+      "aboveHalf": 83,
+      "aboveThreeQuarters": 14,
+      "median": 0.422
+    },
+    "FORDE": {
+      "n": 242,
+      "noOverlap": 2,
+      "aboveHalf": 228,
+      "aboveThreeQuarters": 181,
+      "median": 0.804
+    },
+    "FORREST": {
+      "n": 319,
+      "noOverlap": 7,
+      "aboveHalf": 178,
+      "aboveThreeQuarters": 72,
+      "median": 0.557
+    },
+    "FRANKLIN": {
+      "n": 409,
+      "noOverlap": 29,
+      "aboveHalf": 94,
+      "aboveThreeQuarters": 19,
+      "median": 0.105
+    },
+    "FRASER": {
+      "n": 159,
+      "noOverlap": 18,
+      "aboveHalf": 84,
+      "aboveThreeQuarters": 35,
+      "median": 0.535
+    },
+    "FYSHWICK": {
+      "n": 943,
+      "noOverlap": 74,
+      "aboveHalf": 623,
+      "aboveThreeQuarters": 378,
+      "median": 0.683
+    },
+    "GARRAN": {
+      "n": 378,
+      "noOverlap": 25,
+      "aboveHalf": 148,
+      "aboveThreeQuarters": 42,
+      "median": 0.405
+    },
+    "GILMORE": {
+      "n": 94,
+      "noOverlap": 5,
+      "aboveHalf": 42,
+      "aboveThreeQuarters": 8,
+      "median": 0.368
+    },
+    "GIRALANG": {
+      "n": 259,
+      "noOverlap": 27,
+      "aboveHalf": 83,
+      "aboveThreeQuarters": 19,
+      "median": 0.332
+    },
+    "GORDON": {
+      "n": 2707,
+      "noOverlap": 83,
+      "aboveHalf": 1584,
+      "aboveThreeQuarters": 506,
+      "median": 0.558
+    },
+    "GOWRIE": {
+      "n": 341,
+      "noOverlap": 3,
+      "aboveHalf": 215,
+      "aboveThreeQuarters": 48,
+      "median": 0.58
+    },
+    "GREENWAY": {
+      "n": 747,
+      "noOverlap": 95,
+      "aboveHalf": 293,
+      "aboveThreeQuarters": 108,
+      "median": 0.351
+    },
+    "GRIFFITH": {
+      "n": 492,
+      "noOverlap": 8,
+      "aboveHalf": 274,
+      "aboveThreeQuarters": 109,
+      "median": 0.557
+    },
+    "GUNGAHLIN": {
+      "n": 289,
+      "noOverlap": 19,
+      "aboveHalf": 134,
+      "aboveThreeQuarters": 53,
+      "median": 0.441
+    },
+    "HACKETT": {
+      "n": 241,
+      "noOverlap": 15,
+      "aboveHalf": 75,
+      "aboveThreeQuarters": 13,
+      "median": 0.356
+    },
+    "HALL": {
+      "n": 49,
+      "noOverlap": 1,
+      "aboveHalf": 18,
+      "aboveThreeQuarters": 6,
+      "median": 0.399
+    },
+    "HARRISON": {
+      "n": 409,
+      "noOverlap": 52,
+      "aboveHalf": 114,
+      "aboveThreeQuarters": 39,
+      "median": 0.126
+    },
+    "HAWKER": {
+      "n": 478,
+      "noOverlap": 14,
+      "aboveHalf": 244,
+      "aboveThreeQuarters": 47,
+      "median": 0.505
+    },
+    "HIGGINS": {
+      "n": 1366,
+      "noOverlap": 183,
+      "aboveHalf": 784,
+      "aboveThreeQuarters": 143,
+      "median": 0.537
+    },
+    "HOLDER": {
+      "n": 436,
+      "noOverlap": 82,
+      "aboveHalf": 155,
+      "aboveThreeQuarters": 37,
+      "median": 0.358
+    },
+    "HOLT": {
+      "n": 2144,
+      "noOverlap": 262,
+      "aboveHalf": 966,
+      "aboveThreeQuarters": 327,
+      "median": 0.444
+    },
+    "HUGHES": {
+      "n": 270,
+      "noOverlap": 12,
+      "aboveHalf": 98,
+      "aboveThreeQuarters": 21,
+      "median": 0.414
+    },
+    "HUME": {
+      "n": 339,
+      "noOverlap": 96,
+      "aboveHalf": 187,
+      "aboveThreeQuarters": 129,
+      "median": 0.581
+    },
+    "ISAACS": {
+      "n": 887,
+      "noOverlap": 39,
+      "aboveHalf": 538,
+      "aboveThreeQuarters": 93,
+      "median": 0.563
+    },
+    "ISABELLA PLAINS": {
+      "n": 791,
+      "noOverlap": 88,
+      "aboveHalf": 513,
+      "aboveThreeQuarters": 113,
+      "median": 0.607
+    },
+    "JACKA": {
+      "n": 94,
+      "noOverlap": 0,
+      "aboveHalf": 84,
+      "aboveThreeQuarters": 75,
+      "median": 0.816
+    },
+    "KALEEN": {
+      "n": 1185,
+      "noOverlap": 173,
+      "aboveHalf": 588,
+      "aboveThreeQuarters": 152,
+      "median": 0.497
+    },
+    "KAMBAH": {
+      "n": 1082,
+      "noOverlap": 104,
+      "aboveHalf": 471,
+      "aboveThreeQuarters": 110,
+      "median": 0.412
+    },
+    "KINGSTON": {
+      "n": 259,
+      "noOverlap": 13,
+      "aboveHalf": 170,
+      "aboveThreeQuarters": 107,
+      "median": 0.69
+    },
+    "LATHAM": {
+      "n": 925,
+      "noOverlap": 178,
+      "aboveHalf": 423,
+      "aboveThreeQuarters": 70,
+      "median": 0.466
+    },
+    "LAWSON": {
+      "n": 342,
+      "noOverlap": 36,
+      "aboveHalf": 75,
+      "aboveThreeQuarters": 43,
+      "median": 0.102
+    },
+    "LYNEHAM": {
+      "n": 1168,
+      "noOverlap": 11,
+      "aboveHalf": 495,
+      "aboveThreeQuarters": 177,
+      "median": 0.424
+    },
+    "LYONS": {
+      "n": 292,
+      "noOverlap": 22,
+      "aboveHalf": 228,
+      "aboveThreeQuarters": 126,
+      "median": 0.728
+    },
+    "MACARTHUR": {
+      "n": 128,
+      "noOverlap": 2,
+      "aboveHalf": 71,
+      "aboveThreeQuarters": 17,
+      "median": 0.519
+    },
+    "MACGREGOR": {
+      "n": 674,
+      "noOverlap": 54,
+      "aboveHalf": 267,
+      "aboveThreeQuarters": 46,
+      "median": 0.393
+    },
+    "MACQUARIE": {
+      "n": 458,
+      "noOverlap": 3,
+      "aboveHalf": 224,
+      "aboveThreeQuarters": 87,
+      "median": 0.487
+    },
+    "MAWSON": {
+      "n": 634,
+      "noOverlap": 54,
+      "aboveHalf": 300,
+      "aboveThreeQuarters": 98,
+      "median": 0.45
+    },
+    "MCKELLAR": {
+      "n": 276,
+      "noOverlap": 7,
+      "aboveHalf": 126,
+      "aboveThreeQuarters": 27,
+      "median": 0.462
+    },
+    "MELBA": {
+      "n": 346,
+      "noOverlap": 29,
+      "aboveHalf": 119,
+      "aboveThreeQuarters": 34,
+      "median": 0.39
+    },
+    "MITCHELL": {
+      "n": 324,
+      "noOverlap": 29,
+      "aboveHalf": 192,
+      "aboveThreeQuarters": 147,
+      "median": 0.659
+    },
+    "MONASH": {
+      "n": 630,
+      "noOverlap": 11,
+      "aboveHalf": 340,
+      "aboveThreeQuarters": 51,
+      "median": 0.573
+    },
+    "MONCRIEFF": {
+      "n": 319,
+      "noOverlap": 125,
+      "aboveHalf": 29,
+      "aboveThreeQuarters": 18,
+      "median": 0.078
+    },
+    "NARRABUNDAH": {
+      "n": 839,
+      "noOverlap": 37,
+      "aboveHalf": 440,
+      "aboveThreeQuarters": 139,
+      "median": 0.518
+    },
+    "NGUNNAWAL": {
+      "n": 2084,
+      "noOverlap": 65,
+      "aboveHalf": 1010,
+      "aboveThreeQuarters": 247,
+      "median": 0.469
+    },
+    "NICHOLLS": {
+      "n": 1224,
+      "noOverlap": 38,
+      "aboveHalf": 860,
+      "aboveThreeQuarters": 290,
+      "median": 0.664
+    },
+    "O'CONNOR": {
+      "n": 672,
+      "noOverlap": 23,
+      "aboveHalf": 335,
+      "aboveThreeQuarters": 128,
+      "median": 0.5
+    },
+    "O'MALLEY": {
+      "n": 292,
+      "noOverlap": 6,
+      "aboveHalf": 197,
+      "aboveThreeQuarters": 30,
+      "median": 0.595
+    },
+    "OAKS ESTATE": {
+      "n": 47,
+      "noOverlap": 0,
+      "aboveHalf": 6,
+      "aboveThreeQuarters": 2,
+      "median": 0.314
+    },
+    "OXLEY": {
+      "n": 161,
+      "noOverlap": 0,
+      "aboveHalf": 147,
+      "aboveThreeQuarters": 15,
+      "median": 0.644
+    },
+    "PAGE": {
+      "n": 1021,
+      "noOverlap": 149,
+      "aboveHalf": 398,
+      "aboveThreeQuarters": 116,
+      "median": 0.395
+    },
+    "PALMERSTON": {
+      "n": 2038,
+      "noOverlap": 72,
+      "aboveHalf": 1209,
+      "aboveThreeQuarters": 464,
+      "median": 0.609
+    },
+    "PARKES": {
+      "n": 41,
+      "noOverlap": 7,
+      "aboveHalf": 22,
+      "aboveThreeQuarters": 16,
+      "median": 0.57
+    },
+    "PEARCE": {
+      "n": 516,
+      "noOverlap": 78,
+      "aboveHalf": 139,
+      "aboveThreeQuarters": 36,
+      "median": 0.339
+    },
+    "PHILLIP": {
+      "n": 1042,
+      "noOverlap": 298,
+      "aboveHalf": 209,
+      "aboveThreeQuarters": 107,
+      "median": 0.116
+    },
+    "PIALLIGO": {
+      "n": 81,
+      "noOverlap": 12,
+      "aboveHalf": 41,
+      "aboveThreeQuarters": 11,
+      "median": 0.505
+    },
+    "RED HILL": {
+      "n": 340,
+      "noOverlap": 23,
+      "aboveHalf": 151,
+      "aboveThreeQuarters": 45,
+      "median": 0.452
+    },
+    "REID": {
+      "n": 179,
+      "noOverlap": 8,
+      "aboveHalf": 82,
+      "aboveThreeQuarters": 24,
+      "median": 0.458
+    },
+    "RICHARDSON": {
+      "n": 343,
+      "noOverlap": 26,
+      "aboveHalf": 144,
+      "aboveThreeQuarters": 9,
+      "median": 0.436
+    },
+    "RIVETT": {
+      "n": 453,
+      "noOverlap": 45,
+      "aboveHalf": 147,
+      "aboveThreeQuarters": 49,
+      "median": 0.39
+    },
+    "RUSSELL": {
+      "n": 13,
+      "noOverlap": 2,
+      "aboveHalf": 11,
+      "aboveThreeQuarters": 7,
+      "median": 0.76
+    },
+    "SCULLIN": {
+      "n": 1384,
+      "noOverlap": 90,
+      "aboveHalf": 969,
+      "aboveThreeQuarters": 226,
+      "median": 0.606
+    },
+    "SPENCE": {
+      "n": 252,
+      "noOverlap": 20,
+      "aboveHalf": 90,
+      "aboveThreeQuarters": 15,
+      "median": 0.407
+    },
+    "STIRLING": {
+      "n": 248,
+      "noOverlap": 15,
+      "aboveHalf": 80,
+      "aboveThreeQuarters": 17,
+      "median": 0.396
+    },
+    "STRATHNAIRN": {
+      "n": 157,
+      "noOverlap": 0,
+      "aboveHalf": 42,
+      "aboveThreeQuarters": 28,
+      "median": 0.203
+    },
+    "SYMONSTON": {
+      "n": 303,
+      "noOverlap": 61,
+      "aboveHalf": 113,
+      "aboveThreeQuarters": 18,
+      "median": 0.403
+    },
+    "TAYLOR": {
+      "n": 212,
+      "noOverlap": 181,
+      "aboveHalf": 26,
+      "aboveThreeQuarters": 21,
+      "median": 0.0
+    },
+    "THEODORE": {
+      "n": 567,
+      "noOverlap": 17,
+      "aboveHalf": 327,
+      "aboveThreeQuarters": 57,
+      "median": 0.546
+    },
+    "THROSBY": {
+      "n": 204,
+      "noOverlap": 136,
+      "aboveHalf": 25,
+      "aboveThreeQuarters": 4,
+      "median": 0.0
+    },
+    "TORRENS": {
+      "n": 196,
+      "noOverlap": 35,
+      "aboveHalf": 66,
+      "aboveThreeQuarters": 7,
+      "median": 0.352
+    },
+    "TURNER": {
+      "n": 405,
+      "noOverlap": 16,
+      "aboveHalf": 216,
+      "aboveThreeQuarters": 81,
+      "median": 0.553
+    },
+    "WANNIASSA": {
+      "n": 499,
+      "noOverlap": 39,
+      "aboveHalf": 270,
+      "aboveThreeQuarters": 87,
+      "median": 0.545
+    },
+    "WARAMANGA": {
+      "n": 316,
+      "noOverlap": 25,
+      "aboveHalf": 104,
+      "aboveThreeQuarters": 18,
+      "median": 0.38
+    },
+    "WATSON": {
+      "n": 703,
+      "noOverlap": 161,
+      "aboveHalf": 205,
+      "aboveThreeQuarters": 89,
+      "median": 0.231
+    },
+    "WEETANGERA": {
+      "n": 272,
+      "noOverlap": 6,
+      "aboveHalf": 76,
+      "aboveThreeQuarters": 17,
+      "median": 0.375
+    },
+    "WESTON": {
+      "n": 492,
+      "noOverlap": 34,
+      "aboveHalf": 138,
+      "aboveThreeQuarters": 43,
+      "median": 0.371
+    },
+    "WHITLAM": {
+      "n": 59,
+      "noOverlap": 25,
+      "aboveHalf": 4,
+      "aboveThreeQuarters": 4,
+      "median": 0.032
+    },
+    "WRIGHT": {
+      "n": 93,
+      "noOverlap": 27,
+      "aboveHalf": 38,
+      "aboveThreeQuarters": 24,
+      "median": 0.374
+    },
+    "YARRALUMLA": {
+      "n": 746,
+      "noOverlap": 50,
+      "aboveHalf": 338,
+      "aboveThreeQuarters": 98,
+      "median": 0.457
+    }
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "name": "canberra-through-time",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "packageManager": "pnpm@11.8.0",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1 --port 5189",
+    "build": "pnpm notes && tsc --noEmit && vite build && node scripts/site.mjs",
+    "check": "tsc --noEmit",
+    "test": "node --import tsx --test tests/*.test.ts",
+    "preview": "vite preview --host 127.0.0.1 --port 4190",
+    "smoke": "node scripts/smoke.mjs",
+    "film": "node scripts/film.mjs",
+    "notes": "node --import tsx scripts/notes.ts && node scripts/site.mjs --data",
+    "build:site": "pnpm build && node scripts/site.mjs --with-tour-audio",
+    "edition": "node --import tsx scripts/edition.ts && node scripts/upload.mjs",
+    "preview:worker": "wrangler dev --local --ip 127.0.0.1 --port 8788",
+    "check:worker": "wrangler deploy --dry-run",
+    "check:media": "node scripts/check_media.mjs",
+    "check:public": "node scripts/verify_public.mjs",
+    "review": "node scripts/review.mjs",
+    "deploy:site": "pnpm test && pnpm run build:site && node scripts/deploy.mjs"
+  },
+  "dependencies": {
+    "@fontsource-variable/dm-sans": "^5.2.8",
+    "@fontsource-variable/newsreader": "^5.2.8",
+    "@solidjs/web": "2.0.3",
+    "fflate": "0.8.2",
+    "solid-js": "2.0.3",
+    "three": "0.187.0"
+  },
+  "devDependencies": {
+    "@solidjs/vite-plugin": "3.0.1",
+    "@types/node": "26.6.6",
+    "@types/three": "0.187.0",
+    "@webgpu/types": "0.1.74",
+    "playwright": "1.63.0",
+    "prettier": "^3.6.2",
+    "straight-skeleton": "3.0.0",
+    "tsx": "4.23.0",
+    "typescript": "7.0.2",
+    "vite": "8.3.0",
+    "wrangler": "4.173.1"
+  }
+}

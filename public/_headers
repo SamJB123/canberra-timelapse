@@ -1,0 +1,17 @@
+/*
+  Referrer-Policy: strict-origin-when-cross-origin
+  X-Content-Type-Options: nosniff
+  Permissions-Policy: geolocation=(), camera=(), microphone=()
+  Content-Security-Policy: default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; worker-src 'self' blob:; media-src 'self' blob:; font-src 'self'; connect-src 'self'; base-uri 'none'; object-src 'none'; form-action 'self'
+/assets/*
+  Cache-Control: public, max-age=31536000, immutable
+/type/*
+  Cache-Control: public, max-age=604800
+/score/*
+  Cache-Control: public, max-age=31536000, immutable
+  Cross-Origin-Resource-Policy: same-origin
+  X-Robots-Tag: noindex, noarchive
+/data/*
+  Cache-Control: public, max-age=1800, must-revalidate
+/
+  Cache-Control: public, max-age=0, must-revalidate
